@@ -1,0 +1,27 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2015,
+  "paper_title": "GATE CSE 2015 Official Question Paper",
+  "test_id": "GATE-CSE-2015",
+  "questions": [
+    {
+      "id": "GATE-2015-CS-01",
+      "question_text": "A concurrent schedule S of transactions T1, T2, and T3 is conflict serializable if and only if its precedence (conflict) serialization graph satisfies which of the following properties?",
+      "question_type": "MCQ",
+      "options": [
+        "It is strongly connected",
+        "It contains at least one Hamiltonian cycle",
+        "It contains no cycles (it is a directed acyclic graph)",
+        "It is bipartite"
+      ],
+      "correct_answer": "C",
+      "explanation": "A schedule S is conflict serializable if and only if its precedence graph has no cycles. An acyclic precedence graph allows a topological sort that gives an equivalent serial schedule.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.33",
+      "subject": "Database Management Systems",
+      "topic": "Transactions & Concurrency Control"
+    }
+  ]
+}
+

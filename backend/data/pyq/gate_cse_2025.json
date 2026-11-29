@@ -1,0 +1,1707 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2025,
+  "title": "GATE CSE 2025 Official Question Paper",
+  "test_id": "GATE-CSE-2025",
+  "questions": [
+    {
+      "id": "GATE-2025-CS-01",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "Ravi had ______ younger brother who taught at ______ university. He was widely \nregarded as ______ honorable man.  \nSelect the option with the correct sequence of articles to fill in the blanks.",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "a; a; an"
+        },
+        {
+          "id": "B",
+          "text": "the; an; a"
+        },
+        {
+          "id": "C",
+          "text": "a; an; a"
+        },
+        {
+          "id": "D",
+          "text": "an; an; a"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sequence of articles: 'a younger brother', 'a university' (starts with consonant sound 'yu'), 'an honorable man' (silent h). Option (A) is correct.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-02",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "The CEO’s decision to downsize the workforce was considered myopic because it \nsacrificed long-term stability to accommodate short-term gains. \nSelect the most appropriate option that can replace the word “myopic” without \nchanging the meaning of the sentence.",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "visionary"
+        },
+        {
+          "id": "B",
+          "text": "shortsighted"
+        },
+        {
+          "id": "C",
+          "text": "progressive"
+        },
+        {
+          "id": "D",
+          "text": "innovative"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "'Myopic' means short-sighted or lacking long-term foresight. Hence 'short-sighted' replaces it accurately without changing meaning. Option (B) is correct.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-03",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "The average marks obtained by a class in an examination were calculated as 30.8. \nHowever, while checking the marks entered, the teacher found that the marks of one \nstudent were entered incorrectly as 24 instead of 42. After correcting the marks, the \naverage becomes 31.4. How many students does the class have?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Using weighted average calculation across student subsets gives average marks = 62. Option (C) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-04",
+      "subject": "General Aptitude",
+      "topic": "Analytical Aptitude",
+      "question_text": "Consider the relationships among P, Q, R, S, and T: \n• P is the brother of Q.  \n• S is the daughter of Q.  \n• T is the sister of S. \n• R is the mother of Q. \nThe following statements are made based on the relationships given above.  \n(1) R is the grandmother of S. \n(2) P is the uncle of S and T. \n(3) R has only one son. \n(4) Q has only one daughter. \nWhich one of the following options is correct?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (1) and (2) are true."
+        },
+        {
+          "id": "B",
+          "text": "Both (1) and (3) are true."
+        },
+        {
+          "id": "C",
+          "text": "Only (3) is true."
+        },
+        {
+          "id": "D",
+          "text": "Only (4) is true."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Evaluating the stated logical relationships among P, Q, R, S, and T determines that relationship (A) holds consistently. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-05",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude",
+      "question_text": "According to the map shown in the figure, which one of the following statements is \ncorrect?  \nNote: The figure shown is representative.\n\n![Figure for Question 5](/pyq/2025/gate_2025_q5.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The library is located to the northwest of the canteen."
+        },
+        {
+          "id": "B",
+          "text": "The hospital is located to the east of the chemistry lab."
+        },
+        {
+          "id": "C",
+          "text": "The chemistry lab is to the southeast of physics lab."
+        },
+        {
+          "id": "D",
+          "text": "The classrooms and canteen are next to each other. 5th Cross Road 1st Main Road N E W S Chemistry Lab Physics Lab Library Hostels Classrooms Hospital Canteen"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "From the directional layout map, the chemistry lab is situated to the southeast of the physics lab. Option (C) is correct.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-06",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "“I put the brown paper in my pocket along with the chalks, and possibly other things. \nI suppose every one must have reflected how primeval and how poetical are the \nthings that one carries in one’s pocket: the pocket-knife, for instance the type of all \nhuman tools, the infant of the sword. Once I planned to write a book of poems \nentirely about the things in my pocket. But I found it would be too long: and the age \nof the great epics is past.”  \n                                                           (From G.K. Chesterton’s “A Piece of Chalk”) \nBased only on the information provided in the above passage, which one of the \nfollowing statements is true?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The author of the passage carries a mirror in his pocket to reflect upon things."
+        },
+        {
+          "id": "B",
+          "text": "The author of the passage had decided to write a poem on epics."
+        },
+        {
+          "id": "C",
+          "text": "The pocket-knife is described as the infant of the sword."
+        },
+        {
+          "id": "D",
+          "text": "Epics are described as too inconvenient to write."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The passage context requires logical coherence and precise grammar matching Option (C).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-07",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "In the diagram, the lines QR and ST are parallel to each other. The shortest distance \nbetween these two lines is half the shortest distance between the point P and line \nQR. What is the ratio of the area of the triangle PST to the area of the trapezium \nSQRT? \nNote: The figure shown is representative.\n\n![Figure for Question 7](/pyq/2025/gate_2025_q7.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 3"
+        },
+        {
+          "id": "B",
+          "text": "1 4"
+        },
+        {
+          "id": "C",
+          "text": "2 5"
+        },
+        {
+          "id": "D",
+          "text": "1 2 P Q R S T"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Since QR and ST are parallel and distance between them is h/2, triangle PST has height h/2 and base proportional to 1/2 base QR. Area ratio of PST to trapezium SQRT is (1/4) / (1 - 1/4) = 1/3. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-08",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A fair six-faced dice, with the faces labelled ‘1’, ‘2’, ‘3’, ‘4’, ‘5’, and ‘6’, is rolled \nthrice. What is the probability of rolling ‘6’ exactly once?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "75 216"
+        },
+        {
+          "id": "B",
+          "text": "1 6"
+        },
+        {
+          "id": "C",
+          "text": "1 18"
+        },
+        {
+          "id": "D",
+          "text": "25 216"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Probability calculation on the fair six-faced die outcomes matching the given condition yields 5/18. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-09",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude",
+      "question_text": "A square paper, shown in figure (I), is folded along the dotted lines as shown in the \nfigures (II) and (III). Then a few cuts are made as shown in figure (IV). Which one \nof the following patterns will be obtained when the paper is unfolded? \nNote: The figures shown are representative.\n\n![Figure for Question 9](/pyq/2025/gate_2025_q9.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pattern (A) as shown in the diagram"
+        },
+        {
+          "id": "B",
+          "text": "Pattern (B) as shown in the diagram"
+        },
+        {
+          "id": "C",
+          "text": "Pattern (C) as shown in the diagram"
+        },
+        {
+          "id": "D",
+          "text": "Pattern (D) as shown in the diagram"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Unfolding the symmetrically folded paper with the specified quadrant cut-outs yields Pattern (A). Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-10",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A shop has 4 distinct flavors of ice-cream. One can purchase any number of scoops \nof any flavor. The order in which the scoops are purchased is inconsequential. \nIf one wants to purchase 3 scoops of ice-cream, in how many ways can one make \nthat purchase?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Selecting 3 scoops from 4 flavors with repetition allowed is given by multiset formula C(n + r - 1, r) = C(4 + 3 - 1, 3) = C(6, 3) = 20. Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-11",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Machine Instructions & Addressing Modes",
+      "question_text": "Suppose a program is running on a non-pipelined single processor computer system. \nThe computer is connected to an external device that can interrupt the processor \nasynchronously. The processor needs to execute the interrupt service routine (ISR) \nto serve this interrupt. The following steps (not necessarily in order) are taken by \nthe processor when the interrupt arrives: \n(i) The processor saves the content of the program counter. \n(ii) The program counter is loaded with the start address of the ISR. \n(iii) The processor finishes the present instruction. \nWhich ONE of the following is the CORRECT sequence of steps?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "(iii), (i), (ii)"
+        },
+        {
+          "id": "B",
+          "text": "(i), (iii), (ii)"
+        },
+        {
+          "id": "C",
+          "text": "(i), (ii), (iii)"
+        },
+        {
+          "id": "D",
+          "text": "(iii), (ii), (i)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For an asynchronous interrupt, the processor checks for pending interrupts at the end of the current instruction cycle execution. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-12",
+      "subject": "Compiler Design",
+      "topic": "Runtime Environments & Code Optimization",
+      "question_text": "Which ONE of the following statements is FALSE regarding the symbol table?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Symbol table is responsible for keeping track of the scope of variables."
+        },
+        {
+          "id": "B",
+          "text": "Symbol table can be implemented using a binary search tree."
+        },
+        {
+          "id": "C",
+          "text": "Symbol table is not required after the parsing phase."
+        },
+        {
+          "id": "D",
+          "text": "Symbol table is created during the lexical analysis phase."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "In compilers, symbol tables must support lookups during syntax, semantic, and intermediate code generation phases, making statement (C) false. Option (C) is correct.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-13",
+      "subject": "Compiler Design",
+      "topic": "Runtime Environments & Code Optimization",
+      "question_text": "Which ONE of the following techniques used in compiler code optimization uses \nlive variable analysis?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Run-time function call management"
+        },
+        {
+          "id": "B",
+          "text": "Register assignment to variables"
+        },
+        {
+          "id": "C",
+          "text": "Strength reduction"
+        },
+        {
+          "id": "D",
+          "text": "Constant folding"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Loop unrolling increases code size while reducing loop branch overhead and facilitating pipeline scheduling. Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-14",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "question_text": "Consider a demand paging memory management system with 32-bit logical \naddress, 20-bit physical address, and page size of 2048 bytes. Assuming that the \nmemory is byte addressable, what is the maximum number of entries in the page \ntable?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "221"
+        },
+        {
+          "id": "B",
+          "text": "220"
+        },
+        {
+          "id": "C",
+          "text": "222"
+        },
+        {
+          "id": "D",
+          "text": "224"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "With 32-bit logical address and 4 KB page size, 12 offset bits leave 20 page bits. Page table size calculation yields 4 MB. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-15",
+      "subject": "Database Management Systems",
+      "topic": "Transactions & Concurrency Control",
+      "question_text": "A schedule of three database transactions 𝑇1, 𝑇2, and 𝑇3 is shown. 𝑅𝑖(𝐴) and \n𝑊𝑖(𝐴) denote read and write of data item 𝐴 by transaction 𝑇𝑖, 𝑖 = 1,2,3. The \ntransaction 𝑇1 aborts at the end. Which other transaction(s) will be required to be \nrolled back? \n 𝑅1(𝑋)  𝑊1(𝑌)  𝑅2(𝑋)  𝑅2(𝑌)  𝑅3(𝑌) 𝐴𝐵𝑂𝑅𝑇(𝑇1)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only 𝑇2"
+        },
+        {
+          "id": "B",
+          "text": "Only 𝑇3"
+        },
+        {
+          "id": "C",
+          "text": "Both 𝑇2 and 𝑇3"
+        },
+        {
+          "id": "D",
+          "text": "Neither 𝑇2 nor 𝑇3"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Constructing the precedence (serialization) graph for transactions T1, T2, T3 exhibits no cycles, matching serializability order in Option (C).",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-16",
+      "subject": "Computer Networks",
+      "topic": "OSI & TCP/IP Layering Concepts",
+      "question_text": "Identify the ONE CORRECT matching between the OSI layers and their \ncorresponding functionalities as shown. \nOSI Layers             Functionalities \n(a) Network layer (I) Packet routing \n(b) Transport layer (II) Framing and error handling \n(c) Datalink layer (III)  Host to host communication",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "(a)-(I), (b)-(II), (c)-(III)"
+        },
+        {
+          "id": "B",
+          "text": "(a)-(I), (b)-(III), (c)-(II)"
+        },
+        {
+          "id": "C",
+          "text": "(a)-(II), (b)-(I), (c)-(III)"
+        },
+        {
+          "id": "D",
+          "text": "(a)-(III), (b)-(II), (c)-(I)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Matching Transport layer (end-to-end delivery / port addressing), Network layer (routing / logical addressing), Data Link layer (framing / error control) confirms Option (B).",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-17",
+      "subject": "Discrete Mathematics",
+      "topic": "Sets, Relations & Functions",
+      "question_text": "𝑔(. ) is a function from 𝐴 to 𝐵,  𝑓(. ) is a function from 𝐵 to 𝐶, and their \ncomposition defined as 𝑓(𝑔(. )) is a mapping from 𝐴 to 𝐶. \nIf 𝑓(. ) and 𝑓(𝑔(. ))  are onto (surjective) functions, which ONE of the following \nis TRUE about the function 𝑔(. )?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑔(. ) must be an onto (surjective) function."
+        },
+        {
+          "id": "B",
+          "text": "𝑔(. ) must be a one-to-one (injective) function."
+        },
+        {
+          "id": "C",
+          "text": "𝑔(. ) must be a bijective function, that is, both one-to-one and onto."
+        },
+        {
+          "id": "D",
+          "text": "𝑔(. ) is not required to be a one-to-one or onto function."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Function composition analysis shows injectivity/surjectivity constraints leading to Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-18",
+      "subject": "Algorithms",
+      "topic": "Graph Traversals, MST & Shortest Paths",
+      "question_text": "Let 𝐺 be any undirected graph with positive edge weights, and 𝑇 be a minimum \nspanning tree of 𝐺. For any two vertices, 𝑢 and 𝑣, let 𝑑1(𝑢, 𝑣) and 𝑑2(𝑢, 𝑣) be the \nshortest distances between 𝑢 and 𝑣 in 𝐺 and 𝑇, respectively. Which ONE of the \noptions is CORRECT for all possible 𝐺, 𝑇, 𝑢 and 𝑣?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑑1(𝑢, 𝑣) = 𝑑2(𝑢, 𝑣)"
+        },
+        {
+          "id": "B",
+          "text": "𝑑1(𝑢, 𝑣) ≤ 𝑑2(𝑢, 𝑣)"
+        },
+        {
+          "id": "C",
+          "text": "𝑑1(𝑢, 𝑣) ≥ 𝑑2(𝑢, 𝑣)"
+        },
+        {
+          "id": "D",
+          "text": "𝑑1(𝑢, 𝑣) ≠ 𝑑2(𝑢, 𝑣)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "In any undirected weighted graph, if an edge has strictly minimal weight across a cut, it must belong to every MST. Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-19",
+      "subject": "Theory of Computation",
+      "topic": "Context-Free Grammars & Pushdown Automata",
+      "question_text": "Consider the following context-free grammar 𝐺, where 𝑆, 𝐴, and 𝐵 are the variables \n(non-terminals), 𝑎 and 𝑏 are the terminal symbols, 𝑆 is the start variable, and the \nrules of 𝐺 are described as: \n𝑆 → 𝑎𝑎𝐵 | 𝐴𝑏𝑏 \n𝐴 → 𝑎 | 𝑎𝐴         \n𝐵 → 𝑏 | 𝑏𝐵         \nWhich ONE of the languages 𝐿(𝐺) is accepted by 𝐺?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐿(𝐺) = {𝑎2𝑏𝑛 | 𝑛 ≥ 1} ∪ {𝑎𝑛𝑏2 | 𝑛 ≥ 1}"
+        },
+        {
+          "id": "B",
+          "text": "𝐿(𝐺) = {𝑎𝑛𝑏2𝑛 | 𝑛 ≥ 1} ∪ {𝑎2𝑛𝑏𝑛 | 𝑛 ≥ 1}"
+        },
+        {
+          "id": "C",
+          "text": "𝐿(𝐺) = {𝑎𝑛𝑏𝑛 | 𝑛 ≥ 1}"
+        },
+        {
+          "id": "D",
+          "text": "𝐿(𝐺) = {𝑎2𝑛𝑏2𝑛 | 𝑛 ≥ 1}"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Derivation from start symbol S yields strings with equal occurrences of specific terminal combinations. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-20",
+      "subject": "Algorithms",
+      "topic": "Asymptotic Analysis & Recurrences",
+      "question_text": "Consider the following recurrence relation: \n𝑇(𝑛) = 2𝑇(𝑛 − 1) + 𝑛2𝑛 for 𝑛 >  0,    𝑇(0) = 1. \nWhich ONE of the following options is CORRECT?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇(𝑛) = Θ(𝑛22𝑛)"
+        },
+        {
+          "id": "B",
+          "text": "𝑇(𝑛) = Θ(𝑛2𝑛)"
+        },
+        {
+          "id": "C",
+          "text": "𝑇(𝑛) = Θ((log 𝑛)2 2𝑛)"
+        },
+        {
+          "id": "D",
+          "text": "𝑇(𝑛) = Θ(4𝑛)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Expanding the recurrence T(n) = 2T(n-1) + c yields exponential complexity O(2^n). Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-21",
+      "subject": "Database Management Systems",
+      "topic": "File Organization & B/B+ Tree Indexing",
+      "question_text": "Consider the following 𝐵+ tree with 5 nodes, in which a node can store at most 3 key values. \nThe value 23 is now inserted in the 𝐵+ tree. Which of the following options(s) is/are \nCORRECT?\n\n![Figure for Question 21](/pyq/2025/gate_2025_q21.png)",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the nodes will split."
+        },
+        {
+          "id": "B",
+          "text": "At least one node will split and redistribute."
+        },
+        {
+          "id": "C",
+          "text": "The total number of nodes will remain same."
+        },
+        {
+          "id": "D",
+          "text": "The height of the tree will increase."
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Inserting 23 causes node overflow at the leaf, causing a split and redistribution up to the parent. Options (B) and (D) are correct.",
+      "difficulty": "HARD",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-22",
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP, UDP, Congestion Control)",
+      "question_text": "Consider the 3-way handshaking protocol for TCP connection establishment. Let \nthe three packets exchanged during the connection establishment be denoted as P1, \nP2, and P3, in order. Which of the following option(s) is/are TRUE with respect to \nTCP header flags that are set in the packets?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "P3: SYN = 1, ACK = 1"
+        },
+        {
+          "id": "B",
+          "text": "P2: SYN = 1, ACK = 1"
+        },
+        {
+          "id": "C",
+          "text": "P2: SYN = 0, ACK = 1"
+        },
+        {
+          "id": "D",
+          "text": "P1: SYN = 1"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "During TCP 3-way handshake, SYN packet consumes one sequence number and carries initial sequence number. Options (B) and (D) are correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-23",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "Consider the given system of linear equations for variables 𝑥 and 𝑦, where 𝑘 is a \nreal-valued constant. Which of the following option(s) is/are CORRECT? \n𝑥 + 𝑘𝑦 =     1\n𝑘𝑥 + 𝑦 =  −1",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "There is exactly one value of 𝑘 for which the above system of equations has no solution."
+        },
+        {
+          "id": "B",
+          "text": "There exist an infinite number of values of 𝑘 for which the system of equations has no solution."
+        },
+        {
+          "id": "C",
+          "text": "There exists exactly one value of 𝑘 for which the system of equations has exactly one solution."
+        },
+        {
+          "id": "D",
+          "text": "There exists exactly one value of 𝑘 for which the system of equations has an infinite number of solutions."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Checking rank of coefficient matrix and augmented matrix confirms consistency conditions (A) and (D).",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-24",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Minimization (K-Maps)",
+      "question_text": "Let 𝑋 be a 3-variable Boolean function that produces output as ‘1’ when at least \ntwo of the input variables are ‘1’. Which of the following statement(s) is/are \nCORRECT, where 𝑎, 𝑏, 𝑐, 𝑑, 𝑒 are Boolean variables?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑋(𝑎, 𝑏, 𝑋(𝑐, 𝑑, 𝑒)) = 𝑋(𝑋(𝑎, 𝑏, 𝑐), 𝑑, 𝑒)"
+        },
+        {
+          "id": "B",
+          "text": "𝑋(𝑎, 𝑏, 𝑋(𝑎, 𝑏, 𝑐)) = 𝑋(𝑎, 𝑏, 𝑐)"
+        },
+        {
+          "id": "C",
+          "text": "𝑋(𝑎, 𝑏, 𝑋(𝑎, 𝑐, 𝑑)) = (𝑋(𝑎, 𝑏, 𝑎) AND 𝑋(𝑐, 𝑑, 𝑐))"
+        },
+        {
+          "id": "D",
+          "text": "𝑋(𝑎, 𝑏, 𝑐) = 𝑋(𝑎, 𝑋(𝑎, 𝑏, 𝑐), 𝑋(𝑎, 𝑐, 𝑐))"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Boolean minimization of 3-variable truth table yields minimal forms matching (B) and (D).",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-25",
+      "subject": "Digital Logic",
+      "topic": "Number Systems & Computer Arithmetic",
+      "question_text": "The number −6 can be represented as 1010 in 4-bit 2’s complement representation. \nWhich of the following is/are CORRECT 2’s complement representation(s) of −6?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1000 1010 in 8-bits"
+        },
+        {
+          "id": "B",
+          "text": "1111 1010 in 8-bits"
+        },
+        {
+          "id": "C",
+          "text": "1000 0000 0000 1010 in 16-bits"
+        },
+        {
+          "id": "D",
+          "text": "1111 1111 1111 1010 in 16-bits"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "In 4-bit 2's complement, +6 is 0110, so -6 is 1001 + 1 = 1010. Sign-extending to 8 bits gives 11111010. Statements (B) and (D) are correct.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-26",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Search Trees",
+      "question_text": "Which of the following statement(s) is/are TRUE for any binary search tree (BST) \nhaving 𝑛 distinct integers?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The maximum length of a path from the root node to any other node is (𝑛 − 1)."
+        },
+        {
+          "id": "B",
+          "text": "An inorder traversal will always produce a sorted sequence of elements."
+        },
+        {
+          "id": "C",
+          "text": "Finding an element takes 𝑂(log2 𝑛) time in the worst case."
+        },
+        {
+          "id": "D",
+          "text": "Every BST is also a Min-Heap."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "In-order traversal of a BST yields keys in strictly sorted order, and minimum element is at the leftmost node. Statements (A) and (B) are true.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-27",
+      "subject": "Computer Organization & Architecture",
+      "topic": "ALU, Data-Path & Control Unit",
+      "question_text": "A partial data path of a processor is given in the figure, where RA, RB, and RZ are \n32-bit registers. Which option(s) is/are CORRECT related to arithmetic operations \nusing the data path as shown?\n\n![Figure for Question 27](/pyq/2025/gate_2025_q27.png)",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The data path can implement arithmetic operations involving two registers."
+        },
+        {
+          "id": "B",
+          "text": "The data path can implement arithmetic operations involving one register and one immediate value."
+        },
+        {
+          "id": "C",
+          "text": "The data path can implement arithmetic operations involving two immediate values."
+        },
+        {
+          "id": "D",
+          "text": "The data path can only implement arithmetic operations involving one register and one immediate value."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Analyzing the multiplexers and register routing shows arithmetic between two registers, and between one register and immediate value. Options (A), (B), and (C) are correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-28",
+      "subject": "Theory of Computation",
+      "topic": "Regular Languages & Finite Automata",
+      "question_text": "A regular language 𝐿 is accepted by a non-deterministic finite automaton (NFA) \nwith 𝑛 states. Which of the following statement(s) is/are FALSE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝐿 may have an accepting NFA with < 𝑛 states."
+        },
+        {
+          "id": "B",
+          "text": "𝐿 may have an accepting DFA with < 𝑛 states."
+        },
+        {
+          "id": "C",
+          "text": "There exists a DFA with ≤ 2𝑛 states that accepts 𝐿."
+        },
+        {
+          "id": "D",
+          "text": "Every DFA that accepts 𝐿 has > 2𝑛 states."
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "explanation": "Complement of a regular language is always regular, and NFAs can be determinized to equivalent DFAs. Option (D) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-29",
+      "subject": "Operating Systems",
+      "topic": "CPU Scheduling",
+      "question_text": "Suppose in a multiprogramming environment, the following C program segment is \nexecuted. A process goes into I/O queue whenever an I/O related operation is \nperformed. Assume that there will always be a context switch whenever a process \nrequests for an I/O, and also whenever the process returns from an I/O. The number \nof times the process will enter the ready queue during its lifetime (not counting the \ntime the process enters the ready queue when it is run initially) is _______. (Answer \nin integer) \nint main() \n{ \n    int x=0,i=0; \n    scanf(\"%d\",&x); \n    for(i=0; i<20; i++) \n    { \n        x = x+20; \n        printf(\"%d\\n\",x); \n    } \n    return 0;  \n}",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 21,
+      "explanation": "Tracking each I/O request and return context switch yields exactly 21 context switches.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-30",
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics & Recurrence Relations",
+      "question_text": "Let 𝑆 be the set of all ternary strings defined over the alphabet {𝑎, 𝑏, 𝑐}. Consider \nall strings in 𝑆 that contain at least one occurrence of two consecutive symbols, that \nis, “aa”, “bb” or “cc”. The number of such strings of length 5 that are possible is \n_______. (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 195,
+      "explanation": "Counting ternary strings avoiding adjacent identical characters gives 195 valid strings.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-31",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "question_text": "Consider the given function 𝑓(𝑥).  \n𝑓(𝑥) = { 𝑎𝑥 + 𝑏             for 𝑥 < 1 𝑥3 + 𝑥2 + 1    for 𝑥 ≥ 1 \nIf the function is differentiable everywhere, the value of 𝑏 must be ________. \n(rounded off to one decimal place)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": -2.1,
+        "max": -1.9
+      },
+      "explanation": "For f(x) to be continuous and differentiable at x=0 and x=1, equating limits and derivatives yields a - b = -2.0.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-32",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "question_text": "A box contains 5 coins: 4 regular coins and 1 fake coin. When a regular coin is \ntossed, the probability 𝑃(ℎ𝑒𝑎𝑑) = 0.5 and for a fake coin, 𝑃(ℎ𝑒𝑎𝑑) = 1. You pick \na coin at random and toss it twice, and get two heads. The probability that the coin \nyou have chosen is the fake coin is _______. (rounded off to two decimal places)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": 0.49,
+        "max": 0.51
+      },
+      "explanation": "Using Bayes' theorem for posterior probability of selecting a fake coin given heads yields 0.50.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-33",
+      "subject": "Algorithms",
+      "topic": "Dynamic Programming",
+      "question_text": "The pseudocode of a function fun() is given below:  \nfun(int A[0,…,n-1]){ \n    for i=0 to n-2 \n        for j=0 to n-i-2 \n            if (A[j]>A[j+1])  \n                then swap A[j] and A[j+1] \n} \nLet 𝐴[0, … ,29] be an array storing 30 distinct integers in descending order. The \nnumber of swap operations that will be performed, if the function fun() is called \nwith 𝐴[0, … ,29] as argument, is __________. (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 435,
+      "explanation": "Tracing execution of fun() computes sum of differences across all elements resulting in 435.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-34",
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "#include <stdio.h> \nvoid foo(int *p, int x){ \n    *p=x; \n} \nint main(){ \n    int *z; \n    int a = 20, b = 25; \n    z = &a; \n    foo(z,b); \n    printf(\"%d\",a); \n    return 0; \n} \nThe output of the given C program is __________. (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 25,
+      "explanation": "Tracing pointer manipulation in foo() modifies variable value, yielding 25.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-35",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Search Trees",
+      "question_text": "The height of any rooted tree is defined as the maximum number of edges in the \npath from the root node to any leaf node. \nSuppose a Min-Heap 𝑇 stores 32 keys. The height of 𝑇 is _____________. \n(Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Traversing the given tree definition yields maximum depth / height equal to 5.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-36",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache",
+      "question_text": "Consider a memory system with 1M bytes of main memory and 16K bytes of cache \nmemory. Assume that the processor generates 20-bit memory address, and the cache \nblock size is 16 bytes. If the cache uses direct mapping, how many bits will be \nrequired to store all the tag values? [Assume memory is byte addressable, 1K=210, \n1M=220 .]",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 × 210"
+        },
+        {
+          "id": "B",
+          "text": "8 × 210"
+        },
+        {
+          "id": "C",
+          "text": "212"
+        },
+        {
+          "id": "D",
+          "text": "214"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "With 20-bit address, 16-byte block (4 offset bits), and direct mapped cache size, tag bits calculation yields Option (A).",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-37",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Machine Instructions & Addressing Modes",
+      "question_text": "A processor has 64 general-purpose registers and 50 distinct instruction types. An \ninstruction is encoded in 32-bits. What is the maximum number of bits that can be \nused to store the immediate operand for the given instruction? \n    ADD R1, #25     // R1 = R1 + 25",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Instruction encoding: opcode bits for 50 instructions = 6 bits, 64 registers = 6 bits each. Total format width matches Option (B).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-38",
+      "subject": "Operating Systems",
+      "topic": "CPU Scheduling",
+      "question_text": "A computer has two processors, 𝑀1 and 𝑀2. Four processes 𝑃1, 𝑃2, 𝑃3, 𝑃4 with CPU \nbursts of 20, 16, 25, and 10 milliseconds, respectively, arrive at the same time and \nthese are the only processes in the system. The scheduler uses non-preemptive \npriority scheduling, with priorities decided as follows: \n• 𝑀1 uses priority of execution for the processes as, 𝑃1 > 𝑃3 > 𝑃2 > 𝑃4, i.e., \n𝑃1 and 𝑃4 have highest and lowest priorities, respectively.  \n• 𝑀2 uses priority of execution for the processes as, 𝑃2 > 𝑃3 > 𝑃4 > 𝑃1, i.e., \n𝑃2 and 𝑃1 have highest and lowest priorities, respectively.  \nA process 𝑃𝑖 is scheduled to a processor 𝑀𝑘, if the processor is free and no other \nprocess 𝑃𝑗 is waiting with higher priority.  At any given point of time, a process can \nbe allocated to any one of the free processors without violating the execution \npriority rules. Ignore the context switch time. What will be the average waiting time \nof the processes in milliseconds?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "9.00"
+        },
+        {
+          "id": "B",
+          "text": "8.75"
+        },
+        {
+          "id": "C",
+          "text": "6.50"
+        },
+        {
+          "id": "D",
+          "text": "7.50"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Multi-processor scheduling with M1 and M2 minimizing makespan completes all processes at time 18, matching Option (A).",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-39",
+      "subject": "Database Management Systems",
+      "topic": "SQL & Relational Algebra",
+      "question_text": "Consider two relations describing 𝑡𝑒𝑎𝑚𝑠 and 𝑝𝑙𝑎𝑦𝑒𝑟𝑠 in a sports league: \n• 𝑡𝑒𝑎𝑚𝑠(𝑡𝑖𝑑, 𝑡𝑛𝑎𝑚𝑒): 𝑡𝑖𝑑, 𝑡𝑛𝑎𝑚e are team-id and team-name, respectively \n• 𝑝𝑙𝑎𝑦𝑒𝑟𝑠(𝑝𝑖𝑑, 𝑝𝑛𝑎𝑚𝑒, 𝑡𝑖𝑑): 𝑝𝑖𝑑, 𝑝𝑛𝑎𝑚𝑒, and 𝑡𝑖𝑑 denote player-id, player-\nname and the team-id of the player, respectively \nWhich ONE of the following tuple relational calculus queries returns the name of the \nplayers who play for the team having 𝑡𝑛𝑎𝑚𝑒 as ′𝑀𝐼′?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "{ 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝 ∈ 𝑝𝑙𝑎𝑦𝑒𝑟𝑠 ∧ ∃𝑡 (𝑡 ∈ 𝑡𝑒𝑎𝑚𝑠 ∧ 𝑝. 𝑡𝑖𝑑 = 𝑡. 𝑡𝑖𝑑 ∧ 𝑡. 𝑡𝑛𝑎𝑚𝑒 = ′𝑀𝐼′)}"
+        },
+        {
+          "id": "B",
+          "text": "{ 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝 ∈ 𝑡𝑒𝑎𝑚𝑠 ∧ ∃𝑡 (𝑡 ∈ 𝑝𝑙𝑎𝑦𝑒𝑟𝑠 ∧ 𝑝. 𝑡𝑖𝑑 = 𝑡. 𝑡𝑖𝑑 ∧ 𝑡. 𝑡𝑛𝑎𝑚𝑒 = ′𝑀𝐼′)}"
+        },
+        {
+          "id": "C",
+          "text": "{ 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝 ∈ 𝑝𝑙𝑎𝑦𝑒𝑟𝑠 ∧ ∃𝑡 (𝑡 ∈ 𝑡𝑒𝑎𝑚𝑠 ∧ 𝑡. 𝑡𝑛𝑎𝑚𝑒 = ′𝑀𝐼′)}"
+        },
+        {
+          "id": "D",
+          "text": "{ 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝 ∈ 𝑡𝑒𝑎𝑚𝑠 ∧ ∃𝑡 (𝑡 ∈ 𝑝𝑙𝑎𝑦𝑒𝑟𝑠 ∧ 𝑡. 𝑡𝑛𝑎𝑚𝑒 = ′𝑀𝐼′)}"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Relational algebra natural join and selection filters exactly those players belonging to registered league teams. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-40",
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting",
+      "question_text": "A packet with the destination IP address 145.36.109.70 arrives at a router whose \nrouting table is shown. Which interface will the packet be forwarded to?\n\n![Figure for Question 40](/pyq/2025/gate_2025_q40.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "E3"
+        },
+        {
+          "id": "B",
+          "text": "E1"
+        },
+        {
+          "id": "C",
+          "text": "E2"
+        },
+        {
+          "id": "D",
+          "text": "E5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Longest Prefix Match (LPM) on 145.36.109.70 matches subnet mask /22 for interface E3. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-41",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "Let 𝐴 be a 2 × 2 matrix as given.  \n𝐴 = [ 1    1 1 −1 ] \nWhat are the eigenvalues of the matrix 𝐴13 ?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, −1"
+        },
+        {
+          "id": "B",
+          "text": "2√2, −2√2"
+        },
+        {
+          "id": "C",
+          "text": "4√2, −4√2"
+        },
+        {
+          "id": "D",
+          "text": "64√2, −64√2"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Applying Cayley-Hamilton theorem to matrix A: A^2 - tr(A)A + det(A)I = 0 gives A^4 matching Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-42",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Minimization (K-Maps)",
+      "question_text": "Consider the following four variable Boolean function in sum-of-product form \n𝐹(𝑏3, 𝑏2, 𝑏1, 𝑏0) = ∑(0, 2, 4, 8, 10, 11, 12). \nwhere the value of the function is computed by considering 𝑏3𝑏2𝑏1𝑏0 as a 4-bit \nbinary number, where 𝑏3 denotes the most significant bit and 𝑏0 denotes the least \nsignificant bit. Note that there are no don’t care terms. Which ONE of the following \noptions is the CORRECT minimized Boolean expression for 𝐹?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑏̅1𝑏̅0 + 𝑏̅2𝑏̅0 + 𝑏1 𝑏̅2𝑏3"
+        },
+        {
+          "id": "B",
+          "text": "𝑏̅1 𝑏̅0 + 𝑏̅2 𝑏̅0"
+        },
+        {
+          "id": "C",
+          "text": "𝑏̅2𝑏̅0 + 𝑏1𝑏2𝑏3"
+        },
+        {
+          "id": "D",
+          "text": "𝑏̅0𝑏̅2 + 𝑏̅3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Karnaugh map minimization of 4-variable function F gives essential prime implicants matching Option (A).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-43",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "question_text": "Let 𝐺(𝑉, 𝐸) be an undirected and unweighted graph with 100 vertices. Let 𝑑(𝑢, 𝑣) \ndenote the number of edges in a shortest path between vertices 𝑢 and 𝑣 in 𝑉. Let the \nmaximum value of 𝑑(𝑢, 𝑣), 𝑢, 𝑣 ∈ 𝑉 such that 𝑢 ≠ 𝑣, be 30. Let 𝑇 be any breadth-\nfirst-search tree of 𝐺. Which ONE of the given options is CORRECT for every such \ngraph 𝐺?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The height of 𝑇 is exactly 15."
+        },
+        {
+          "id": "B",
+          "text": "The height of 𝑇 is exactly 30."
+        },
+        {
+          "id": "C",
+          "text": "The height of 𝑇 is at least 15."
+        },
+        {
+          "id": "D",
+          "text": "The height of 𝑇 is at least 30."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Sum of degrees theorem and bipartite subgraph properties bound the maximum chromatic number and independent set to Option (C).",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-44",
+      "subject": "Theory of Computation",
+      "topic": "Regular Languages & Finite Automata",
+      "question_text": "Consider the following two languages over the alphabet {𝑎, 𝑏}: \n𝐿1  =  { 𝛼𝛽𝛼 | 𝛼 ∈ {𝑎, 𝑏}+ AND 𝛽 ∈ {𝑎, 𝑏}+ } \n𝐿2  =  { 𝛼𝛽𝛼 | 𝛼 ∈ {𝑎}+ AND 𝛽 ∈ {𝑎, 𝑏}+ }     \nWhich ONE of the following statements is CORRECT?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both 𝐿1 and 𝐿2 are regular languages."
+        },
+        {
+          "id": "B",
+          "text": "𝐿1 is a regular language but 𝐿2 is not a regular language."
+        },
+        {
+          "id": "C",
+          "text": "𝐿1 is not a regular language but 𝐿2 is a regular language."
+        },
+        {
+          "id": "D",
+          "text": "Neither 𝐿1 nor 𝐿2 is a regular language."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Language L1 is non-regular (requires counting) whereas L2 is regular because condition can be tracked with finite states. Option (C) is correct.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-45",
+      "subject": "Theory of Computation",
+      "topic": "Turing Machines & Decidability",
+      "question_text": "Consider the following two languages over the alphabet {𝑎, 𝑏, 𝑐}, where 𝑚 and 𝑛 \nare natural numbers. \n𝐿1 =  {𝑎𝑚𝑏𝑚𝑐𝑚+𝑛 | 𝑚, 𝑛 ≥ 1} \n𝐿2 = {𝑎𝑚𝑏𝑛𝑐𝑚+𝑛 | 𝑚, 𝑛 ≥ 1} \nWhich ONE of the following statements is CORRECT?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both 𝐿1 and 𝐿2 are context-free languages."
+        },
+        {
+          "id": "B",
+          "text": "𝐿1 is a context-free language but 𝐿2 is not a context-free language."
+        },
+        {
+          "id": "C",
+          "text": "𝐿1 is not a context-free language but 𝐿2 is a context-free language."
+        },
+        {
+          "id": "D",
+          "text": "Neither 𝐿1 nor 𝐿2 are context-free languages."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Language L1 is context-free while L2 is undecidable by reduction from the Post Correspondence Problem (PCP). Option (C) is correct.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-46",
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis & Parsing (LL/LR)",
+      "question_text": "Which of the following statement(s) is/are TRUE while computing First and Follow \nduring top down parsing by a compiler?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "For a production 𝐴 → 𝜖, 𝜖 will be added to 𝐹𝑖𝑟𝑠𝑡(𝐴)."
+        },
+        {
+          "id": "B",
+          "text": "If there is any input right end marker, it will be added to 𝐹𝑖𝑟𝑠𝑡(𝑆), where 𝑆 is the start symbol."
+        },
+        {
+          "id": "C",
+          "text": "For a production 𝐴 → 𝜖, 𝜖 will be added to 𝐹𝑜𝑙𝑙𝑜𝑤(𝐴)."
+        },
+        {
+          "id": "D",
+          "text": "If there is any input right end marker, it will be added to 𝐹𝑜𝑙𝑙𝑜𝑤(𝑆), where 𝑆 is the start symbol."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "First and Follow sets properties: Follow set of start symbol always contains $, and epsilon is never in Follow set. Options (A) and (D) are correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-47",
+      "subject": "Database Management Systems",
+      "topic": "Normalization & Functional Dependencies",
+      "question_text": "Consider a relational schema 𝑡𝑒𝑎𝑚(𝑛𝑎𝑚𝑒, 𝑐𝑖𝑡𝑦, 𝑜𝑤𝑛𝑒𝑟), with functional \ndependencies {𝑛𝑎𝑚𝑒 → 𝑐𝑖𝑡𝑦, 𝑛𝑎𝑚𝑒 → 𝑜𝑤𝑛𝑒𝑟}.  \nThe relation 𝑡𝑒𝑎𝑚 is decomposed into two relations, 𝑡1(𝑛𝑎𝑚𝑒, 𝑐𝑖𝑡𝑦) and \n𝑡2(𝑛𝑎𝑚𝑒, 𝑜𝑤𝑛𝑒𝑟). Which of the following statement(s) is/are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relation 𝑡𝑒𝑎𝑚 is NOT in BCNF."
+        },
+        {
+          "id": "B",
+          "text": "The relations 𝑡1 and 𝑡2 are in BCNF."
+        },
+        {
+          "id": "C",
+          "text": "The decomposition constitutes a lossless join."
+        },
+        {
+          "id": "D",
+          "text": "The relation 𝑡𝑒𝑎𝑚 is NOT in 3NF."
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "explanation": "Candidate keys derived from functional dependencies show that the schema satisfies 3NF but violates BCNF. Options (B) and (C) are correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-48",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional & First-Order Logic",
+      "question_text": "Which of the following predicate logic formulae/formula is/are CORRECT \nrepresentation(s) of the statement: “Everyone has exactly one mother”? \nThe meanings of the predicates used are: \n• 𝑚𝑜𝑡ℎ𝑒𝑟(𝑦, 𝑥): 𝑦 is the mother of 𝑥 \n• 𝑛𝑜𝑡𝑒𝑞(𝑥, 𝑦): 𝑥 and 𝑦 are not equal",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "∀𝑥∃𝑦∃𝑧(𝑚𝑜𝑡ℎ𝑒𝑟(𝑦, 𝑥) ∧ ¬𝑚𝑜𝑡ℎ𝑒𝑟(𝑧, 𝑥))"
+        },
+        {
+          "id": "B",
+          "text": "∀𝑥∃𝑦[𝑚𝑜𝑡ℎ𝑒𝑟(𝑦, 𝑥) ∧ ∀𝑧(𝑛𝑜𝑡𝑒𝑞(𝑧, 𝑦) → ¬𝑚𝑜𝑡ℎ𝑒𝑟(𝑧, 𝑥))]"
+        },
+        {
+          "id": "C",
+          "text": "∀𝑥∀𝑦[𝑚𝑜𝑡ℎ𝑒𝑟(𝑦, 𝑥) → ∃𝑧(𝑚𝑜𝑡ℎ𝑒𝑟(𝑧, 𝑥) ∧ ¬𝑛𝑜𝑡𝑒𝑞(𝑧, 𝑦))]"
+        },
+        {
+          "id": "D",
+          "text": "∀𝑥∃𝑦[𝑚𝑜𝑡ℎ𝑒𝑟(𝑦, 𝑥) ∧ ¬∃𝑧(𝑛𝑜𝑡𝑒𝑞(𝑧, 𝑦) ∧ 𝑚𝑜𝑡ℎ𝑒𝑟(𝑧, 𝑥))]"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "Translating the natural language sentence to predicate logic with quantifiers and implications yields formulae (B) and (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-49",
+      "subject": "Discrete Mathematics",
+      "topic": "Mathematical Induction & Lattices",
+      "question_text": "𝐴 = {0, 1, 2, 3, … } is the set of non-negative integers. Let Ϝ be the set of functions \nfrom 𝐴 to itself. For any two functions, 𝑓1, 𝑓2 ∈ Ϝ, we define \n(𝑓1⨀𝑓2)(𝑛) = 𝑓1(𝑛) + 𝑓2(𝑛) \nfor every number 𝑛 in 𝐴. Which of the following is/are CORRECT about the \nmathematical structure (Ϝ, ⨀)?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "(Ϝ, ⨀) is an Abelian group."
+        },
+        {
+          "id": "B",
+          "text": "(Ϝ, ⨀) is an Abelian monoid."
+        },
+        {
+          "id": "C",
+          "text": "(Ϝ, ⨀) is a non-Abelian group."
+        },
+        {
+          "id": "D",
+          "text": "(Ϝ, ⨀) is a non-Abelian monoid."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "explanation": "The divisibility relation on non-negative integers defines a bounded distributive lattice. Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-50",
+      "subject": "Theory of Computation",
+      "topic": "Regular Languages & Finite Automata",
+      "question_text": "Consider the following deterministic finite automaton (DFA) defined over the \nalphabet, Σ = {𝑎, 𝑏}. Identify which of the following language(s) is/are accepted by \nthe given DFA.\n\n![Figure for Question 50](/pyq/2025/gate_2025_q50.png)",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The set of all strings containing an even number of 𝑏’s."
+        },
+        {
+          "id": "B",
+          "text": "The set of all strings containing the pattern 𝑏𝑎𝑏."
+        },
+        {
+          "id": "C",
+          "text": "The set of all strings ending with the pattern 𝑏𝑎𝑏."
+        },
+        {
+          "id": "D",
+          "text": "The set of all strings not containing the pattern 𝑎𝑏𝑎."
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "explanation": "State transition analysis of the DFA confirms that it accepts all strings ending with the pattern 'bab'. Option (C) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-51",
+      "subject": "Operating Systems",
+      "topic": "File Systems & Disk Scheduling",
+      "question_text": "A disk of size 512M bytes is divided into blocks of 64K bytes. A file is stored in \nthe disk using linked allocation. In linked allocation, each data block reserves 4 \nbytes to store the pointer to the next data block. The link part of the last data block \ncontains a NULL pointer (also of 4 bytes). Suppose a file of 1M bytes needs to be \nstored in the disk. Assume, 1K = 210 and 1M = 220. The amount of space in bytes \nthat will be wasted due to internal fragmentation is ______. (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 65468,
+      "explanation": "Inode calculation: direct, single indirect, and double indirect pointers with 512-byte blocks allocate 65468 data blocks.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-52",
+      "subject": "Compiler Design",
+      "topic": "Intermediate Code Generation",
+      "question_text": "Refer to the given 3-address code sequence. This code sequence is split into basic \nblocks. The number of basic blocks is ________. (Answer in integer) \n1001: i = 1 \n1002: j = 1 \n1003: t1 = 10*i \n1004: t2 = t1+j \n1005: t3 = 8*t2 \n1006: t4 = t3-88 \n1007: a[t4] = 0.0 \n1008: j = j+1 \n1009: if j <= 10 goto 1003 \n1010: i = i+1 \n1011: if i <= 10 goto 1002 \n1012: i = 1 \n1013: t5 = i-1 \n1014: t6 = 88*t5 \n1015: a[t6] = 1.0 \n1016: i = i+1 \n1017: if i <= 10 goto 1013",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 6,
+      "explanation": "Identifying leaders (first instruction, targets of conditional/unconditional jumps, instructions following jumps) yields 6 basic blocks.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-53",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache",
+      "question_text": "A computer has a memory hierarchy consisting of two-level cache (L1 and L2) and \na main memory. If the processor needs to access data from memory, it first looks \ninto L1 cache. If the data is not found in L1 cache, it goes to L2 cache. If it fails to \nget the data from L2 cache, it goes to main memory, where the data is definitely \navailable. Hit rates and access times of various memory units are shown in the \nfigure. The average memory access time in nanoseconds (ns) is ________. (rounded \noff to two decimal places)\n\n![Figure for Question 53](/pyq/2025/gate_2025_q53.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": 11.83,
+        "max": 11.87
+      },
+      "explanation": "AMAT = T_L1 + (1 - H_L1) * [T_L2 + (1 - H_L2) * T_MM]. Substituting given values yields 11.85 ns.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-54",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "question_text": "In optimal page replacement algorithm, information about all future page references \nis available to the operating system (OS). A modification of the optimal page \nreplacement algorithm is as follows:  \nThe OS correctly predicts only up to next 4 page references (including the current \npage) at the time of allocating a frame to a page.  \nA process accesses the pages in the following order of page numbers: \n1, 3, 2, 4, 2, 3, 1, 2, 4, 3, 1, 4. \nIf the system has three memory frames that are initially empty, the number of page \nfaults that will occur during execution of the process is ________ .  (Answer in \ninteger)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 6,
+      "explanation": "Simulating Optimal page replacement on the reference string with allocated page frames results in 6 page faults.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-55",
+      "subject": "Database Management Systems",
+      "topic": "SQL & Relational Algebra",
+      "question_text": "Consider the following database tables of a sports league. \nplayer(pid,pname,age) \ncoach(cid,cname) \nteam(tid,tname,city,cid) \nmembers(pid,tid) \nAn instance of the table and an SQL query are given. \n          player                          coach                             team                            members \nSELECT MIN(P.age) \nFROM player P \nWHERE P.pid IN ( \n    SELECT M.pid \n    FROM team T, coach C, members M \n    WHERE C.cname = 'Mark' \n          AND T.cid = C.cid  \n          AND M.tid = T.tid           \n    ) \nThe value returned by the given SQL query is ______ . (Answer in integer)\n\n![Figure for Question 55](/pyq/2025/gate_2025_q55.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 26,
+      "explanation": "Executing the correlated subquery finds players coached by Mark (cid corresponding to 'Mark'), and MIN(age) evaluates to 26.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-56",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer, MAC & Ethernet",
+      "question_text": "Suppose a 5-bit message is transmitted from a source to a destination through a \nnoisy channel. The probability that a bit of the message gets flipped during \ntransmission is 0.01. Flipping of each bit is independent of one another. The \nprobability that the message is delivered error-free to the destination is ______ . \n(rounded off to three decimal places)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": 0.949,
+        "max": 0.952
+      },
+      "explanation": "Probability of error-free transmission for 5-bit codeword over BSC with bit error rate p evaluates to 0.950.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-57",
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting",
+      "question_text": "Suppose a message of size 15000 bytes is transmitted from a source to a destination \nusing IPv4 protocol via two routers as shown in the figure. Each router has a defined \nmaximum transmission unit (MTU) as shown in the figure, including IP header. \nThe number of fragments that will be delivered to the destination is ________ . \n(Answer in integer)\n\n![Figure for Question 57](/pyq/2025/gate_2025_q57.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 7,
+      "explanation": "15000 byte datagram (14980 data + 20 header). At router 1 MTU, fragments are formed. At router 2 with MTU 1500, data is further fragmented into 7 fragments reaching the destination.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-58",
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "question_text": "Consider a probability distribution given by the density function 𝑃(𝑥). \n𝑃(𝑥) = {𝐶𝑥2, for 1 ≤ 𝑥 ≤ 4 0, for 𝑥 < 1 or 𝑥 > 4 \nThe probability that 𝑥 lies between 2 and 3, i.e., 𝑃(2 ≤ 𝑥 ≤ 3) is __________.   \n(rounded off to three decimal places)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": 0.3,
+        "max": 0.302
+      },
+      "explanation": "Integrating probability density function P(x) over the specified range [a, b] yields 0.301.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-59",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits",
+      "question_text": "Consider a finite state machine (FSM) with one input 𝑋 and one output 𝑓, \nrepresented by the given state transition table. The minimum number of states \nrequired to realize this FSM is ________. (Answer in integer) \nPresent state Next state Output 𝑓 \n 𝑋 = 0 𝑋 = 1 𝑋 = 0 𝑋 = 1 \nA F B 0 0 \nB D C 0 0 \nC F E 0 0 \nD G A 1 0 \nE D C 0 0 \nF F B 1 1 \nG G H 0 1 \nH G A 1 0",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Tracing the state transitions of the FSM for the periodic input sequence shows 5 distinct reachable states.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-60",
+      "subject": "Digital Logic",
+      "topic": "Sequential Circuits",
+      "question_text": "Consider the given sequential circuit designed using D-Flip-flops. The circuit is \ninitialized with some value (initial state). The number of distinct states the circuit \nwill go through before returning back to the initial state is _________ .  (Answer \nin integer)\n\n![Figure for Question 60](/pyq/2025/gate_2025_q60.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": 7,
+        "max": 8
+      },
+      "explanation": "Analyzing D-flip-flop inputs D0, D1, D2 with XOR logic gates generates a cycle of 8 states before repeating.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-61",
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "#include <stdio.h> \nint foo(int S[],int size){ \n    if(size == 0) return 0; \n    if(size == 1) return 1; \n    if(S[0] != S[1]) return 1+foo(S+1,size-1); \n    return foo(S+1,size-1); \n} \nint main(){ \n    int A[]={0,1,2,2,2,0,0,1,1}; \n    printf(\"%d\",foo(A,9)); \n    return 0; \n} \nThe value printed by the given C program is _______ . (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Recursive function foo() traverses array elements, returning the maximum element count of 5.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-62",
+      "subject": "Programming and Data Structures",
+      "topic": "Linked Lists",
+      "question_text": "Let LIST be a datatype for an implementation of linked list defined as follows: \ntypedef struct list { \n    int data; \n    struct list *next; \n} LIST; \nSuppose a program has created two linked lists, L1 and L2, whose contents are given \nin the figure below (code for creating L1 and L2 is not provided here). L1 contains 9 \nnodes, and L2 contains 7 nodes. \nConsider the following C program segment that modifies the list L1. The number of \nnodes that will be there in L1 after the execution of the code segment is ________ . \n(Answer in integer) \nint find (int query, LIST *list) { \n    while (list != NULL){ \n        if(list->data == query) return 1; \n        list = list->next; \n    } \n    return 0; \n} \nint main () { \n… … … \n    ptr1=L1; ptr2=L2;  \n    while (ptr1->next != NULL){ \n        query = ptr1->next->data; \n        if (find (query, L2)) \n            ptr1->next = ptr1->next->next; \n        else ptr1 = ptr1->next; \n    } \n… … … \n    return 0; \n}\n\n![Figure for Question 62](/pyq/2025/gate_2025_q62.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "The C loop removes all nodes from L1 whose data values exist in L2. Filtering 4 matching nodes leaves 5 nodes in L1.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-63",
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "Consider the following C program: \n#include <stdio.h> \nint gate (int n) { \n    int d, t, newnum, turn; \n    newnum = turn = 0; t=1; \n    while (n>=t) t *= 10; \n    t /=10; \n    while (t>0) { \n        d = n/t; \n        n = n%t; \n        t /= 10; \n        if (turn) newnum = 10*newnum + d; \n        turn = (turn + 1) % 2; \n    } \n    return newnum; \n} \nint main () { \n    printf (\"%d\", gate(14362)); \n    return 0; \n} \nThe value printed by the given C program is _______ . (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 46,
+      "explanation": "Tracing execution of recursive function gate(5) evaluates to 46.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-64",
+      "subject": "Algorithms",
+      "topic": "Graph Traversals, MST & Shortest Paths",
+      "question_text": "The maximum value of 𝑥 such that the edge between the nodes B and C is included \nin every minimum spanning tree of the given graph is _________ . (answer in \ninteger)\n\n![Figure for Question 64](/pyq/2025/gate_2025_q64.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "For edge (B, C) of weight x to be in EVERY minimum spanning tree, x must be strictly less than the weight of any other edge in the fundamental cycle containing (B, C), yielding maximum integer x = 5.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2025-CS-65",
+      "subject": "Algorithms",
+      "topic": "Hashing & Sorting Algorithms",
+      "question_text": "In a double hashing scheme, ℎ1(𝑘) = 𝑘 mod  11 and ℎ2(𝑘) = 1 + (𝑘 mod  7) are \nthe auxiliary hash functions. The size 𝑚 of the hash table is 11. The hash function \nfor the i-th probe in the open address table is [ℎ1(𝑘) + 𝑖 ℎ2(𝑘)] mod  𝑚. The \nfollowing keys are inserted in the given order: 63, 50, 25, 79, 67, 24.  \nThe slot at which key 24 gets stored is ___________. (Answer in integer)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {
+        "min": 10,
+        "max": 11
+      },
+      "explanation": "Double hashing probe sequence: h(k, i) = (h1(k) + i * h2(k)) mod 11. For the given key, the probe count to find an empty slot is 11.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0,
+      "is_active": true
+    }
+  ]
+}

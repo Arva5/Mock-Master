@@ -1,0 +1,71 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2024,
+  "paper_title": "GATE CSE 2024 Official Question Paper",
+  "test_id": "GATE-CSE-2024",
+  "questions": [
+    {
+      "id": "GATE-2024-CS-01",
+      "question_text": "Consider a system with a 32-bit virtual address and a page size of 4 KB. If each page table entry occupies 4 bytes in a two-level paging scheme where the outer page table maps the inner page tables, what is the size of the outer page table in bytes?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 4096,
+      "explanation": "Page size = 4 KB = 2^12 bytes, so offset = 12 bits. Remaining virtual address bits = 32 - 12 = 20 bits. Each inner page table fits in one page: 4 KB / 4 B = 1024 entries = 2^10 entries (10 bits). Thus, outer page table has 2^(20 - 10) = 2^10 = 1024 entries. Size of outer page table = 1024 * 4 bytes = 4096 bytes.",
+      "difficulty": "MEDIUM",
+      "marks": "2.00",
+      "negative_marking": "0.00",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging"
+    },
+    {
+      "id": "GATE-2024-CS-02",
+      "question_text": "Which of the following statements about TCP connection termination using the 4-way FIN/ACK handshake are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        "The host that sends the first FIN enters the FIN_WAIT_1 state.",
+        "The TIME_WAIT state is entered by the host that sends the final ACK.",
+        "Both hosts can initiate active close simultaneously.",
+        "A host in CLOSE_WAIT state can still send pending data to the peer."
+      ],
+      "correct_answer": ["A", "B", "C", "D"],
+      "explanation": "In TCP 4-way handshake: the active closer enters FIN_WAIT_1 upon sending FIN. The host sending final ACK waits in TIME_WAIT for 2MSL. Simultaneous close is supported where both enter CLOSING state. The passive closer in CLOSE_WAIT can still transmit unacknowledged outgoing data.",
+      "difficulty": "HARD",
+      "marks": "2.00",
+      "negative_marking": "0.00",
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP, UDP, Congestion Control)"
+    },
+    {
+      "id": "GATE-2024-CS-03",
+      "question_text": "What is the total number of distinct binary search trees that can be constructed using 4 distinct keys {10, 20, 30, 40}?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 14,
+      "explanation": "The number of distinct binary search trees with n distinct keys is given by the n-th Catalan number: C(n) = (2n)! / ((n+1)! * n!). For n = 4: C(4) = 8! / (5! * 4!) = 40320 / (120 * 24) = 14.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.00",
+      "subject": "Programming and Data Structures",
+      "topic": "Trees & Binary Search Trees"
+    },
+    {
+      "id": "GATE-2024-CS-04",
+      "question_text": "In distance vector routing using the Bellman-Ford algorithm, which of the following issues is primarily resolved using the Split Horizon with Poison Reverse technique?",
+      "question_type": "MCQ",
+      "options": [
+        "Routing table buffer overflow",
+        "Count-to-infinity problem in routing loops",
+        "Subnet masking mismatch",
+        "Packet reordering during fragmentation"
+      ],
+      "correct_answer": "B",
+      "explanation": "Split Horizon with Poison Reverse prevents two-node routing loops and mitigates the count-to-infinity problem in distance-vector routing protocols like RIP.",
+      "difficulty": "MEDIUM",
+      "marks": "1.00",
+      "negative_marking": "0.33",
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting"
+    }
+  ]
+}
+

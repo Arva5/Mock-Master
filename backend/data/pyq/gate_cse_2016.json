@@ -1,0 +1,22 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2016,
+  "paper_title": "GATE CSE 2016 Official Question Paper",
+  "test_id": "GATE-CSE-2016",
+  "questions": [
+    {
+      "id": "GATE-2016-CS-01",
+      "question_text": "An instruction pipeline has 5 stages with stage delays of 2 ns, 3 ns, 2 ns, 4 ns, and 3 ns. The pipeline register delay is 1 ns. What is the clock cycle time of this pipeline in nanoseconds?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Clock cycle time for a synchronous pipeline is determined by the maximum stage delay plus the pipeline register delay: Clock Cycle = max(stage delays) + register delay = max(2, 3, 2, 4, 3) + 1 = 4 + 1 = 5 ns.",
+      "difficulty": "MEDIUM",
+      "marks": "2.00",
+      "negative_marking": "0.00",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Instruction Pipelining & Hazards"
+    }
+  ]
+}
+

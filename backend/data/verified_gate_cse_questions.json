@@ -1,0 +1,161 @@
+{
+  "exam": "GATE-CSE",
+  "questions": [
+    {
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "He did not want to attend the seminar, _______ he had to go because of his attendance requirements.",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "because"},
+        {"id": "B", "text": "although"},
+        {"id": "C", "text": "but"},
+        {"id": "D", "text": "so"}
+      ],
+      "correct_answer": "C",
+      "explanation": "The sentence requires an adversative conjunction showing contrast between not wanting to go and having to go. 'but' correctly fits the context.",
+      "difficulty": "Easy",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Theory of Computation",
+      "topic": "Regular Languages & Finite Automata",
+      "question_text": "Which one of the following regular expressions represents the language: the set of all binary strings having an odd number of 1's?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "0*(10*10*)*"},
+        {"id": "B", "text": "0*10*(10*10*)*"},
+        {"id": "C", "text": "(0*10*10*)*0*1"},
+        {"id": "D", "text": "(0*10*)*10*"}
+      ],
+      "correct_answer": "B",
+      "explanation": "0*10*(10*10*)* matches an initial odd '1' surrounded by 0s, followed by zero or more pairs of 1s (each pair surrounded by 0s), guaranteeing the total count of 1s is odd.",
+      "difficulty": "Medium",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache",
+      "question_text": "Consider a 4-way set-associative cache memory consisting of 128 blocks. The main memory address is 16 bits and the block size is 8 bytes. What is the number of bits in the TAG field?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "8"},
+        {"id": "B", "text": "7"},
+        {"id": "C", "text": "9"},
+        {"id": "D", "text": "5"}
+      ],
+      "correct_answer": "A",
+      "explanation": "Total blocks = 128. Sets = 128 / 4 = 32 -> Set index = 5 bits. Block size = 8 bytes -> Offset = 3 bits. Tag = 16 - (5 + 3) = 8 bits.",
+      "difficulty": "Medium",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Operating Systems",
+      "topic": "CPU Scheduling",
+      "question_text": "Which of the following statements is/are TRUE for CPU scheduling?\nI. Round Robin scheduling is pre-emptive.\nII. Shortest Job First scheduling can lead to starvation.\nIII. First-Come First-Served scheduling is always optimal for average turnaround time.",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "I and II only"},
+        {"id": "B", "text": "I only"},
+        {"id": "C", "text": "II and III only"},
+        {"id": "D", "text": "I, II and III"}
+      ],
+      "correct_answer": "A",
+      "explanation": "Statement I is TRUE (Round Robin preempts after time quantum). Statement II is TRUE (SJF can starve longer processes). Statement III is FALSE (FCFS suffers from convoy effect and is not always optimal).",
+      "difficulty": "Medium",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Database Management Systems",
+      "topic": "Normalization & Functional Dependencies",
+      "question_text": "Which of the following statements is/are TRUE regarding relational database normalization?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "Every relation in BCNF is also in 3NF."},
+        {"id": "B", "text": "Lossless-join decomposition into BCNF is always possible."},
+        {"id": "C", "text": "Dependency preservation can always be achieved when decomposing into 3NF."},
+        {"id": "D", "text": "Every relation in 3NF is also in BCNF."}
+      ],
+      "correct_answer": ["A", "C"],
+      "explanation": "A is TRUE because BCNF is strictly stronger than 3NF. Dependency preservation is not always guaranteed in BCNF, but is guaranteed in 3NF (C is TRUE). D is FALSE.",
+      "difficulty": "Hard",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP",
+      "question_text": "Which of the following statements is/are TRUE about IP addressing and routing protocols?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "RIP (Routing Information Protocol) uses hop count as its metric."},
+        {"id": "B", "text": "OSPF (Open Shortest Path First) is a link-state routing protocol."},
+        {"id": "C", "text": "BGP (Border Gateway Protocol) is an exterior gateway protocol using path-vector routing."},
+        {"id": "D", "text": "NAT (Network Address Translation) does not modify the IP header."}
+      ],
+      "correct_answer": ["A", "B", "C"],
+      "explanation": "A, B, and C are true. D is false because NAT explicitly rewrites IP headers (source or destination addresses) and recalculates header checksums.",
+      "difficulty": "Hard",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Data Structures & Algorithms",
+      "topic": "Trees & Binary Search Trees",
+      "question_text": "Consider a binary search tree (BST) constructed by inserting the following elements in order: 40, 20, 60, 10, 30, 50, 70. What is the height of the resulting BST, where the height of a tree with a single root node is 0?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 2,
+      "explanation": "Root = 40 (level 0). Left child = 20, Right child = 60 (level 1). Leaves = 10, 30, 50, 70 (level 2). Maximum depth from root is 2. Height = 2.",
+      "difficulty": "Medium",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "question_text": "Consider a system with 32-bit logical addresses and 4 KB page size. If each page table entry takes 4 bytes, what is the size of the single-level page table in Megabytes (MB)?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 4,
+      "explanation": "Page size = 4 KB = 2^12 bytes -> Offset = 12 bits. Number of pages = 2^(32 - 12) = 2^20 pages. Each PTE = 4 bytes. Table size = 2^20 * 4 bytes = 4 MB.",
+      "difficulty": "Hard",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "question_text": "A connected planar simple graph has 10 vertices and divides the plane into 7 faces (regions). What is the number of edges in this graph?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 15,
+      "explanation": "Euler's planar graph formula states V - E + F = 2. Given V = 10, F = 7: 10 - E + 7 = 2 => 17 - E = 2 => E = 15.",
+      "difficulty": "Medium",
+      "marks": 1.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Compiler Design",
+      "topic": "Lexical Analysis & Parsing",
+      "question_text": "Which of the following compiler phases generates the target machine code or assembly code?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "Lexical Analysis"},
+        {"id": "B", "text": "Syntax Analysis"},
+        {"id": "C", "text": "Semantic Analysis"},
+        {"id": "D", "text": "Code Generation"}
+      ],
+      "correct_answer": "D",
+      "explanation": "Code Generation is the final back-end phase that translates optimized intermediate representation into target assembly or machine instructions.",
+      "difficulty": "Easy",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    }
+  ]
+}
+

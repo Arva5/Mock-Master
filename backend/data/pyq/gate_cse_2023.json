@@ -1,0 +1,53 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2023,
+  "paper_title": "GATE CSE 2023 Official Question Paper",
+  "test_id": "GATE-CSE-2023",
+  "questions": [
+    {
+      "id": "GATE-2023-CS-01",
+      "question_text": "Let relation R(A, B, C, D) have functional dependencies F = {A -> B, B -> C, C -> D, D -> A}. What is the highest normal form satisfied by relation R?",
+      "question_type": "MCQ",
+      "options": [
+        "1NF only",
+        "2NF but not 3NF",
+        "3NF but not BCNF",
+        "BCNF"
+      ],
+      "correct_answer": "D",
+      "explanation": "Since A -> B -> C -> D -> A, candidate keys are A, B, C, and D. For every functional dependency X -> Y in F, the determinant X is a superkey/candidate key. Therefore, relation R is in Boyce-Codd Normal Form (BCNF).",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.33",
+      "subject": "Database Management Systems",
+      "topic": "Normalization & Functional Dependencies"
+    },
+    {
+      "id": "GATE-2023-CS-02",
+      "question_text": "What is the minimum number of states in a minimal deterministic finite automaton (DFA) that accepts the language L = {w in {0, 1}* | number of 1s in w is odd}?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 2,
+      "explanation": "A minimal DFA tracking the parity of 1s requires exactly two states: state q0 (even number of 1s, initial state) and state q1 (odd number of 1s, accepting state). Transitions on 0 stay in the same state, while transitions on 1 toggle between q0 and q1.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.00",
+      "subject": "Theory of Computation",
+      "topic": "Regular Expressions & Finite Automata"
+    },
+    {
+      "id": "GATE-2023-CS-03",
+      "question_text": "Consider a direct-mapped cache of size 32 KB with a block size of 64 bytes. For a 32-bit physical address, what is the size of the TAG field in bits?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 17,
+      "explanation": "Cache size = 32 KB = 2^15 bytes. Block size = 64 bytes = 2^6 bytes (offset = 6 bits). Number of cache lines/blocks = 2^15 / 2^6 = 2^9 = 512 lines (index = 9 bits). Tag bits = 32 - (9 + 6) = 32 - 15 = 17 bits.",
+      "difficulty": "MEDIUM",
+      "marks": "2.00",
+      "negative_marking": "0.00",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache"
+    }
+  ]
+}
+

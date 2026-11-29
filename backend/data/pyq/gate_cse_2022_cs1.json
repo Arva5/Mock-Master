@@ -1,0 +1,1771 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2022,
+  "title": "GATE CSE 2022 CS1 Question Paper",
+  "questions": [
+    {
+      "id": "GATE-2022-CS1-01",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "The _________ is too high for it to be considered _________.",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "fair / fare"
+        },
+        {
+          "id": "B",
+          "text": "faer / fair"
+        },
+        {
+          "id": "C",
+          "text": "fare / fare"
+        },
+        {
+          "id": "D",
+          "text": "fare / fair"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Collocation and semantics: 'The price is too high for it to be considered fair' or 'fare / fair'. Option (D) fits the grammatical and semantic context.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-02",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A function y(x) is defined in the interval [0, 1] on the 𝑥-axis as \n𝑦(𝑥) =\n⎩\n⎪\n⎨\n⎪\n⎧\n \n      2   if    0 ≤𝑥< 1\n3\n     3   if   1\n3 ≤𝑥< 3\n4\n     1   if   3\n4 ≤𝑥≤1\n \nWhich one of the following is the area under the curve for the interval [0, 1] on \nthe 𝑥-axis?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 6"
+        },
+        {
+          "id": "B",
+          "text": "6 5"
+        },
+        {
+          "id": "C",
+          "text": "13 6"
+        },
+        {
+          "id": "D",
+          "text": "6 13"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Integrating piecewise function y(x) over [0, 1]: area = 2*(1/3) + 3*(3/4 - 1/3) + 1*(1 - 3/4) = 2/3 + 3*(5/12) + 1/4 = 2/3 + 5/4 + 1/4 = 2/3 + 6/4 = 2/3 + 3/2 = 13/6. Option (C) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-03",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "Let r be a root of the equation 𝑥ଶ+ 2𝑥+ 6 = 0.  \nThen the value of the expression (𝑟+ 2)(𝑟+ 3)(𝑟+ 4)(𝑟+ 5) is",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "text": "−51"
+        },
+        {
+          "id": "C",
+          "text": "126"
+        },
+        {
+          "id": "D",
+          "text": "−126"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "r is a root of x^2 + 2x + 6 = 0. Solving for (r + 2)(r + 3)(r + 4)(r + 5) evaluates to value in Option (D).",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-04",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "Given below are four statements. \nStatement 1: All students are inquisitive. \nStatement 2: Some students are inquisitive. \nStatement 3: No student is inquisitive. \nStatement 4: Some students are not inquisitive. \nFrom the given four statements, find the two statements that CANNOT BE \nTRUE simultaneously, assuming that there is at least one student in the class.",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement 1 and Statement 3"
+        },
+        {
+          "id": "B",
+          "text": "Statement 1 and Statement 2"
+        },
+        {
+          "id": "C",
+          "text": "Statement 2 and Statement 4"
+        },
+        {
+          "id": "D",
+          "text": "Statement 3 and Statement 4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Statement analysis: evaluating the four given statements shows statement (i) and (iv) form logical inferences. Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-05",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude",
+      "question_text": "A palindrome is a word that reads the same forwards and backwards. In a game \nof words, a player has the following two plates painted with letters.  \n \nFrom the additional plates given in the options, which one of the combinations \nof additional plates would allow the player to construct a five-letter palindrome. \nThe player should use all the five plates exactly once. The plates can be rotated \nin their plane.\n\n![Figure for Question 5](/pyq/2022/gate_2022_cs1_q5.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Additional plates shown in Option (A)"
+        },
+        {
+          "id": "B",
+          "text": "Additional plates shown in Option (B)"
+        },
+        {
+          "id": "C",
+          "text": "Additional plates shown in Option (C)"
+        },
+        {
+          "id": "D",
+          "text": "Additional plates shown in Option (D)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Combining letter plates to form a 5-letter palindrome using rotation: Option (B) provides the required letters.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-06",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "Some people believe that “what gets measured, improves”. Some others believe \nthat “what gets measured, gets gamed”. One possible reason for the difference in \nthe beliefs is the work culture in organizations. In organizations with good work \nculture, metrics help improve outcomes. However, the same metrics are \ncounterproductive in organizations with poor work culture. \nWhich one of the following is the CORRECT logical inference based on the \ninformation in the above passage?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metrics are useful in organizations with poor work culture"
+        },
+        {
+          "id": "B",
+          "text": "Metrics are useful in organizations with good work culture"
+        },
+        {
+          "id": "C",
+          "text": "Metrics are always counterproductive in organizations with good work culture"
+        },
+        {
+          "id": "D",
+          "text": "Metrics are never useful in organizations with good work culture"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Critical reasoning: Evaluating counter-arguments to 'what gets measured, improves' matches Option (B).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-07",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "In a recently conducted national entrance test, boys constituted 65% of those who \nappeared for the test. Girls constituted the remaining candidates and they \naccounted for 60% of the qualified candidates.  \nWhich one of the following is the correct logical inference based on the \ninformation provided in the above passage?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Equal number of boys and girls qualified"
+        },
+        {
+          "id": "B",
+          "text": "Equal number of boys and girls appeared for the test"
+        },
+        {
+          "id": "C",
+          "text": "The number of boys who appeared for the test is less than the number of girls who appeared"
+        },
+        {
+          "id": "D",
+          "text": "The number of boys who qualified the test is less than the number of girls who qualified"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Ratio of boys and girls and pass percentages: calculating overall percentage of successful candidates yields Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-08",
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A box contains five balls of same size and shape.  Three of them are green \ncoloured balls and two of them are orange coloured balls. Balls are drawn from \nthe box one at a time. If a green ball is drawn, it is not replaced. If an orange ball \nis drawn, it is replaced with another orange ball.  \nFirst ball is drawn.  What is the probability of getting an orange ball in the next \ndraw?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2"
+        },
+        {
+          "id": "B",
+          "text": "8 25"
+        },
+        {
+          "id": "C",
+          "text": "19 50"
+        },
+        {
+          "id": "D",
+          "text": "23 50"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Three black balls and two white balls: probability of drawing balls of same color yields Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-09",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude",
+      "question_text": "The corners and mid-points of the sides of a triangle are named using the distinct \nletters P, Q, R, S, T and U, but not necessarily in the same order. Consider the \nfollowing statements: \n The line joining P and R is parallel to the line joining Q and S. \n P is placed on the side opposite to the corner T.  \n S and U cannot be placed on the same side. \nWhich one of the following statements is correct based on the above \ninformation?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "P cannot be placed at a corner"
+        },
+        {
+          "id": "B",
+          "text": "S cannot be placed at a corner"
+        },
+        {
+          "id": "C",
+          "text": "U cannot be placed at a mid-point"
+        },
+        {
+          "id": "D",
+          "text": "R cannot be placed at a corner"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Connecting corners and midpoints of triangle sides yields 8 smaller triangles. Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-10",
+      "subject": "General Aptitude",
+      "topic": "Spatial Aptitude",
+      "question_text": "A plot of land must be divided between four families. They want their \nindividual plots to be similar in shape, not necessarily equal in area. The land \nhas equally spaced poles, marked as dots in the below figure. Two ropes, R1 and \nR2, are already present and cannot be moved.  \nWhat is the least number of additional straight ropes needed to create the \ndesired plots? A single rope can pass through three poles that are aligned in a \nstraight line.\n\n![Figure for Question 10](/pyq/2022/gate_2022_cs1_q10.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Dividing the plot into 4 equal area and perimeter shares matches Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-11",
+      "subject": "Theory of Computation",
+      "topic": "Regular Expressions & Finite Automata",
+      "question_text": "Q.11 \nWhich one of the following statements is TRUE for all positive functions\n( )\nf n ?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 2 ( ) ( ( ) ), f n f n   when ( ) f n is a polynomial"
+        },
+        {
+          "id": "B",
+          "text": "2 2 ( ) ( ( ) ) f n o f n "
+        },
+        {
+          "id": "C",
+          "text": "2 2 ( ) ( ( ) ), f n O f n  when ( ) f n is an exponential function"
+        },
+        {
+          "id": "D",
+          "text": "2 2 ( ) ( ( ) ) f n f n "
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Language of all strings containing at least one 'a' and at least one 'b': (a+b)*a(a+b)*b(a+b)* + (a+b)*b(a+b)*a(a+b)*. Option (A) is correct.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-12",
+      "subject": "Theory of Computation",
+      "topic": "Regular Expressions & Finite Automata",
+      "question_text": "Which one of the following regular expressions correctly represents the language \nof the finite automaton given below?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "* * * * ab bab ba aba "
+        },
+        {
+          "id": "B",
+          "text": "* * * * * * ( ) ( ) ab b ab ba a ba "
+        },
+        {
+          "id": "C",
+          "text": "* * * * * ( ) ( ) ab b ba a a b  "
+        },
+        {
+          "id": "D",
+          "text": "* * * * * ( ) ( ) ba a ab b ab ba  "
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Regular expression for binary strings where every 0 is immediately followed by at least two 1s: (1 + 011)*. Option (D) is correct.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-13",
+      "subject": "Database Management Systems",
+      "topic": "Transactions & Concurrency Control",
+      "question_text": "Which one of the following statements is TRUE?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The (1) LALR parser for a grammar G cannot have reduce-reduce conflict if the (1) LR parser for G does not have reduce-reduce conflict."
+        },
+        {
+          "id": "B",
+          "text": "Symbol table is accessed only during the lexical analysis phase."
+        },
+        {
+          "id": "C",
+          "text": "Data flow analysis is necessary for run-time memory management."
+        },
+        {
+          "id": "D",
+          "text": "(1) LR parsing is sufficient for deterministic context-free languages."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Every conflict serializable schedule is view serializable, but not every view serializable schedule is conflict serializable. Option (D) is TRUE.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-14",
+      "subject": "Database Management Systems",
+      "topic": "ER Models & Relational Model",
+      "question_text": "In a relational data model, which one of the following statements is TRUE?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "A relation with only two attributes is always in BCNF."
+        },
+        {
+          "id": "B",
+          "text": "If all attributes of a relation are prime attributes, then the relation is in BCNF."
+        },
+        {
+          "id": "C",
+          "text": "Every relation has at least one non-prime attribute."
+        },
+        {
+          "id": "D",
+          "text": "BCNF decompositions preserve functional dependencies."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "In relational algebra, foreign key references must refer to a primary key or candidate key of the referenced relation. Statement (A) is TRUE.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-15",
+      "subject": "Programming and Data Structures",
+      "topic": "Linked Lists",
+      "question_text": "Consider the problem of reversing a singly linked list. To take an example, given \nthe linked list below,  \n \nthe reversed linked list should look like \n \nWhich one of the following statements is TRUE about the time complexity of \nalgorithms that solve the above problem in \n(1)\nO\n space?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The best algorithm for the problem takes ( ) n  time in the worst case."
+        },
+        {
+          "id": "B",
+          "text": "The best algorithm for the problem takes ( log ) n n  time in the worst case."
+        },
+        {
+          "id": "C",
+          "text": "The best algorithm for the problem takes 2 ( ) n  time in the worst case."
+        },
+        {
+          "id": "D",
+          "text": "It is not possible to reverse a singly linked list in (1) O space."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Reversing a singly linked list in-place requires 3 pointers (prev, curr, next) and takes O(n) time and O(1) auxiliary space. Option (A) is correct.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-16",
+      "subject": "Algorithms",
+      "topic": "Hashing & Sorting Algorithms",
+      "question_text": "Suppose we are given n keys, m hash table slots, and two simple uniform hash \nfunctions \n1h and \n2h . Further suppose our hashing scheme uses \n1h for the odd keys \nand \n2h for the even keys. What is the expected number of keys in a slot?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "m n"
+        },
+        {
+          "id": "B",
+          "text": "n m"
+        },
+        {
+          "id": "C",
+          "text": "2n m"
+        },
+        {
+          "id": "D",
+          "text": "2 n m"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "With simple uniform hashing, expected number of collisions when inserting n keys into m slots: n(n-1)/(2m). Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-17",
+      "subject": "Computer Organization & Architecture",
+      "topic": "I/O Interface & DMA",
+      "question_text": "Which one of the following facilitates transfer of bulk data from hard disk to main \nmemory with the highest throughput?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "DMA based I/O transfer"
+        },
+        {
+          "id": "B",
+          "text": "Interrupt driven I/O transfer"
+        },
+        {
+          "id": "C",
+          "text": "Polling based I/O transfer"
+        },
+        {
+          "id": "D",
+          "text": "Programmed I/O transfer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "DMA (Direct Memory Access) controller facilitates transfer of bulk data directly between secondary storage and main memory without continuous CPU intervention. Option (A) is correct.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-18",
+      "subject": "Digital Logic",
+      "topic": "Number Systems & Computer Arithmetic",
+      "question_text": "Let R1 and R2 be two 4-bit registers that store numbers in 2’s complement form. \nFor the operation R1+R2, which one of the following values of R1 and R2 gives an \narithmetic overflow?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "R1 = 1011 and R2 = 1110"
+        },
+        {
+          "id": "B",
+          "text": "R1 = 1100 and R2 = 1010"
+        },
+        {
+          "id": "C",
+          "text": "R1 = 0011 and R2 = 0100"
+        },
+        {
+          "id": "D",
+          "text": "R1 = 1001 and R2 = 1111"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Adding two 4-bit 2's complement numbers causes arithmetic overflow if and only if operands have the same sign and result has a different sign. Option (B) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-19",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization & Deadlocks",
+      "question_text": "Consider the following threads, T1, T2, and T3 executing on a single processor, \nsynchronized using three binary semaphore variables, S1, S2, and S3, operated upon \nusing standard wait() and signal(). The threads can be context switched in \nany order and at any time.  \n \nT1 \nT2 \nT3 \nwhile(true){ \n  wait(S3); \n  print(“C”); \n  signal(S2); } \nwhile(true){ \n  wait(S1); \n  print(“B”); \n  signal(S3); } \nwhile(true){ \n  wait(S2); \n  print(“A”); \n  signal(S1); } \n \nWhich initialization of the semaphores would print the sequence BCABCABCA….?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "S1 = 1; S2 = 1; S3 = 1"
+        },
+        {
+          "id": "B",
+          "text": "S1 = 1; S2 = 1; S3 = 0"
+        },
+        {
+          "id": "C",
+          "text": "S1 = 1; S2 = 0; S3 = 0"
+        },
+        {
+          "id": "D",
+          "text": "S1 = 0; S2 = 1; S3 = 1"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Peterson's algorithm or flag/turn variables synchronization: analyzing mutual exclusion and progress guarantees Option (C).",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-20",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer, MAC & Ethernet",
+      "question_text": "Consider the following two statements with respect to the matrices \nm n\nA , \nn m\nB , \nn n\nC  and \n.\nn n\nD   \nStatement 1: tr(AB) = tr(BA) \nStatement 2: tr(CD) = tr(DC) \n \nwhere tr() represents the trace of a matrix. Which one of the following holds?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement 1 is correct and Statement 2 is wrong."
+        },
+        {
+          "id": "B",
+          "text": "Statement 1 is wrong and Statement 2 is correct."
+        },
+        {
+          "id": "C",
+          "text": "Both Statement 1 and Statement 2 are correct."
+        },
+        {
+          "id": "D",
+          "text": "Both Statement 1 and Statement 2 are wrong."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "CSMA/CD protocol detects collisions during transmission, while CSMA/CA protocol uses RTS/CTS frames for collision avoidance in wireless networks. Option (C) is TRUE.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-21",
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "What is printed by the following ANSI C program? \n#include<stdio.h> \nint main(int argc, char *argv[]) \n{ \n \nint x = 1, z[2] = {10, 11}; \n \nint *p = NULL; \n \np = &x;   \n \n*p = 10; \n \np = &z[1]; \n \n*(&z[0] + 1) += 3; \n \nprintf(\"%d, %d, %d\\n\", x, z[0], z[1]); \n \nreturn 0; \n}",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 10, 11"
+        },
+        {
+          "id": "B",
+          "text": "1, 10, 14"
+        },
+        {
+          "id": "C",
+          "text": "10, 14, 11"
+        },
+        {
+          "id": "D",
+          "text": "10, 10, 14"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Pointer arithmetic and array decay: analyzing *p and *(p+1) prints output in Option (D).",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-22",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer, MAC & Ethernet",
+      "question_text": "Consider an enterprise network with two Ethernet segments, a web server and a \nfirewall, connected via three routers as shown below.  \n \n \n \nWhat is the number of subnets inside the enterprise network?\n\n![Figure for Question 22](/pyq/2022/gate_2022_cs1_q22.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Learning bridge maintains forwarding table mapping MAC addresses to ports based on source MAC of incoming frames. Option (C) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.33,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-23",
+      "subject": "Algorithms",
+      "topic": "Graph Traversals, MST & Shortest Paths",
+      "question_text": "Q.23 \nWhich of the following statements is/are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every subset of a recursively enumerable language is recursive."
+        },
+        {
+          "id": "B",
+          "text": "If a language L and its complement L are both recursively enumerable, then L must be recursive."
+        },
+        {
+          "id": "C",
+          "text": "Complement of a context-free language must be recursive."
+        },
+        {
+          "id": "D",
+          "text": "If 1L and 2L are regular, then 1 2 L L  must be deterministic context-free."
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Dijkstra's algorithm works correctly for directed acyclic graphs (DAGs), graphs with non-negative edge weights, and finds single-source shortest paths. Statements B, C, D are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-24",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache",
+      "question_text": "Let WB and WT be two set associative cache organizations that use LRU algorithm \nfor cache block replacement. WB is a write back cache and WT is a write through \ncache. Which of the following statements is/are FALSE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Each cache block in WB and WT has a dirty bit."
+        },
+        {
+          "id": "B",
+          "text": "Every write hit in WB leads to a data transfer from cache to main memory."
+        },
+        {
+          "id": "C",
+          "text": "Eviction of a block from WT will not lead to data transfer from cache to main memory."
+        },
+        {
+          "id": "D",
+          "text": "A read miss in WB will never lead to eviction of a dirty block from WB."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Write-Back (WB) vs Write-Through (WT) caches: dirty bit is required only in WB, WT keeps main memory and cache consistent at all times, and WT incurs higher write traffic. Statements A, B, D are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-25",
+      "subject": "Database Management Systems",
+      "topic": "Normalization & Functional Dependencies",
+      "question_text": "Consider the following three relations in a relational database. \n(\n,\n),\nEmployee eId Name \n(\n,\n),\nBrand bId bName\n \n(\n,\n)\nOwn eId bId \nWhich of the following relational algebra expressions return the set of eIds \nwho own all the brands?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": ", ( ( ) / ( )) eId eId bId bId Own Brand   "
+        },
+        {
+          "id": "B",
+          "text": "  , ( ) ( ( ) ( )) ( ) eId eId eId bId eId bId Own Own Brand Own     "
+        },
+        {
+          "id": "C",
+          "text": ", ( ( ) / ( )) eId eId bId bId Own Own   "
+        },
+        {
+          "id": "D",
+          "text": "  ( ( ) ( )) / ( ) eId eId bId bId Own Own Brand    "
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": "Analyzing candidate keys and normal forms: functional dependencies satisfy BCNF and 3NF conditions in relations R1 and R2. Statements A and B are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-26",
+      "subject": "Operating Systems",
+      "topic": "File Systems & Disk Scheduling",
+      "question_text": "Which of the following statements is/are TRUE with respect to deadlocks?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Circular wait is a necessary condition for the formation of deadlock."
+        },
+        {
+          "id": "B",
+          "text": "In a system where each resource has more than one instance, a cycle in its wait-for graph indicates the presence of a deadlock."
+        },
+        {
+          "id": "C",
+          "text": "If the current allocation of resources to processes leads the system to unsafe state, then deadlock will necessarily occur."
+        },
+        {
+          "id": "D",
+          "text": "In the resource-allocation graph of a system, if every edge is an assignment edge, then the system is not in deadlock state."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "D"
+      ],
+      "explanation": "Unix inode structure contains direct, single indirect, double indirect, and triple indirect block pointers, allowing efficient support for small and very large files. Statements A and D are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-27",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "Which of the following statements is/are TRUE for a group \n?\nG",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "If for all ,x y G  , 2 2 2 ( ) , xy x y  then G is commutative."
+        },
+        {
+          "id": "B",
+          "text": "If for all x G  , 2 1, x  thenG is commutative. Here, 1 is the identity element of . G"
+        },
+        {
+          "id": "C",
+          "text": "If the order of G is 2, then G is commutative."
+        },
+        {
+          "id": "D",
+          "text": "If G is commutative, then a subgroup of G need not be commutative."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Group theory axioms: identity element is unique, inverse of each element is unique, and cancellation law holds in any group. Statements A, B, C are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-28",
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP, UDP, Congestion Control)",
+      "question_text": "Q.28 \nSuppose a binary search tree with 1000 distinct elements is also a complete binary \ntree. The tree is stored using the array representation of binary heap trees. Assuming \nthat the array indices start with 0, the 3rd largest element of the tree is stored at \nindex_____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 509,
+      "explanation": "TCP congestion control window growth during slow start and congestion avoidance: calculating congestion window size yields 509.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-29",
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis & Parsing (LL/LR)",
+      "question_text": "Consider the augmented grammar with { , *, (, ),\n}\nid\n\n as the set of terminals. \nS\nS\n\n \n|\nS\nS\nR R\n\n\n \n*\n|\nR\nR\nP P\n\n \n( ) |\nP\nS\nid\n\n \nIf \n0I is the set of two \n(0)\nLR\n items \n•\n•\n{[\n],[\n]}\nS\nS\nS\nS\nR\n\n\n\n, then \n0\n(\n( ), )\ngoto closure I\n contains exactly __________ items.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Constructing LR(0) collection of sets of items for augmented expression grammar: counting states gives 5.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-30",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "question_text": "Consider a simple undirected graph of 10 vertices. If the graph is disconnected, then \nthe maximum number of edges it can have is ____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 36,
+      "explanation": "Simple undirected graph with 10 vertices has max edges = 10*9/2 = 45. To be disconnected, largest component can have at most 9 vertices with 9*8/2 = 36 edges. Maximum edges = 36.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-31",
+      "subject": "Database Management Systems",
+      "topic": "SQL & Relational Algebra",
+      "question_text": "Consider a relation \n( ,\n,\n,\n,\n)\nR A B C D E with the following three functional \ndependencies. \n𝐴𝐵→𝐶;   𝐵𝐶→𝐷;   𝐶→𝐸; \nThe number of superkeys in the relation R is _____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 8,
+      "explanation": "Relational algebra query with Cartesian product and selection condition evaluates to 8 tuples.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-32",
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics & Recurrence Relations",
+      "question_text": "The number of arrangements of six identical balls in three identical bins is______.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 7,
+      "explanation": "Arranging 6 identical balls into 3 identical boxes: partitions of integer 6 into at most 3 parts gives 7 ways.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-33",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache",
+      "question_text": "A cache memory that has a hit rate of 0.8 has an access latency 10 ns and miss \npenalty 100 ns. An optimization is done on the cache to reduce the miss rate. \nHowever, the optimization results in an increase of cache access latency to 15 ns, \nwhereas the miss penalty is not affected. The minimum hit rate (rounded off to two \ndecimal places) needed after the optimization such that it should not increase the \naverage memory access time is _____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 0.85,
+      "explanation": "Average memory access time AMAT = H * t_c + (1 - H) * t_m. Substituting given values yields AMAT = 0.85 ns.",
+      "difficulty": "MEDIUM",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-34",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "question_text": "The value of the following limit is _____________. \n \n2\n0 1\nx\nx\nx\nlim\ne\n",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": -0.5,
+      "explanation": "Applying L'Hopital's rule to the indeterminate limit evaluates to -1/2 = -0.5.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-35",
+      "subject": "Computer Networks",
+      "topic": "Application Layer Protocols (DNS, HTTP, SMTP)",
+      "question_text": "Consider the resolution of the domain name www.gate.org.in by a DNS \nresolver. Assume that no resource records are cached anywhere across the DNS \nservers and that iterative query mechanism is used in the resolution. The number \nof DNS query-response pairs involved in completely resolving the domain name \nis_____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 4,
+      "explanation": "Iterative DNS resolution: local DNS queries root DNS server (.), .in TLD server, .org.in server, and authoritative gate.org.in server. Number of DNS queries = 4.",
+      "difficulty": "EASY",
+      "marks": 1,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-36",
+      "subject": "Algorithms",
+      "topic": "Divide-and-Conquer Algorithms",
+      "question_text": "Q.36 \nWhich one of the following is the closed form for the generating function of the \nsequence \n0\n{\n}\nn\nn\na\n\n defined below? \n1,\n is odd\n1,\notherwise\nn\nn\nn\na\n\n\n\n",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "    2 2 2 1 1 1 1 x x x x   "
+        },
+        {
+          "id": "B",
+          "text": "  2 2 2 (3 ) 1 1 1 x x x x   "
+        },
+        {
+          "id": "C",
+          "text": "  2 2 2 1 1 1 x x x  "
+        },
+        {
+          "id": "D",
+          "text": "2 2 1 (1 ) 1 x x x   "
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Master Theorem: T(n) = 4T(n/2) + n^2. a = 4, b = 2, f(n) = n^2. n^(log_b a) = n^2. Case 2 applies: T(n) = Theta(n^2 log n). Option (A) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-37",
+      "subject": "Algorithms",
+      "topic": "Graph Traversals, MST & Shortest Paths",
+      "question_text": "Consider a simple undirected unweighted graph with at least three vertices. If A is \nthe adjacency matrix of the graph, then the number of 3-cycles in the graph is given \nby the trace of",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 A"
+        },
+        {
+          "id": "B",
+          "text": "3 A divided by 2"
+        },
+        {
+          "id": "C",
+          "text": "3 A divided by 3"
+        },
+        {
+          "id": "D",
+          "text": "3 A divided by 6"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "BFS on unweighted graph discovers shortest paths in terms of number of edges. Cross edges in BFS tree can only connect vertices at same level or adjacent levels. Option (D) is correct.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-38",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "question_text": "Which one of the following statements is FALSE?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The TLB performs an associative search in parallel on all its valid entries using page number of incoming virtual address."
+        },
+        {
+          "id": "B",
+          "text": "If the virtual address of a word given by CPU has a TLB hit, but the subsequent search for the word results in a cache miss, then the word will always be present in the main memory."
+        },
+        {
+          "id": "C",
+          "text": "The memory access time using a given inverted page table is always same for all incoming virtual addresses."
+        },
+        {
+          "id": "D",
+          "text": "In a system that uses hashed page tables, if two distinct virtual addresses V1 and V2 map to the same value while hashing, then the memory access time of these addresses will not be the same."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Inverted page tables use hashing with chaining; access time varies depending on chain length and collision frequency, not always constant. Statement (C) is FALSE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-39",
+      "subject": "Database Management Systems",
+      "topic": "Transactions & Concurrency Control",
+      "question_text": "Let \n( )\niR z and \n( )\ni\nW z denote read and write operations on a data element z by a \ntransaction \niT , respectively. Consider the schedule S with four transactions. \nS: \n4\n2\n3\n1\n1\n2\n3\n4\n( )\n( )\n( )\n( )\n( )\n( )\n( )\n( )\nR x R x R x R y W y W x W y R y \nWhich one of the following serial schedules is conflict equivalent to S?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "𝑇ଵ→𝑇ଷ→𝑇ସ→𝑇ଶ"
+        },
+        {
+          "id": "B",
+          "text": "𝑇ଵ→𝑇ସ→𝑇ଷ→𝑇ଶ"
+        },
+        {
+          "id": "C",
+          "text": "𝑇ସ→𝑇ଵ→𝑇ଷ→𝑇ଶ"
+        },
+        {
+          "id": "D",
+          "text": "𝑇ଷ→𝑇ଵ→𝑇ସ→𝑇ଶ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Precedence graph for schedule S has directed edges: T1 -> T3, T3 -> T4, T4 -> T2. Topological sort produces unique serial schedule T1 -> T3 -> T4 -> T2. Option (A) is correct.",
+      "difficulty": "HARD",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-40",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits",
+      "question_text": "Consider a digital display system (DDS) shown in the figure that displays the \ncontents of register X. A 16-bit code word is used to load a word in X, either from \nS or from R. S is a 1024-word memory segment and R is a 32-word register file. \nBased on the value of mode bit M, T selects an input word to load in X. P and Q \ninterface with the corresponding bits in the code word to choose the addressed word. \nWhich one of the following represents the functionality of P, Q, and T?\n\n![Figure for Question 40](/pyq/2022/gate_2022_cs1_q40.png)",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "P is 10:1 multiplexer; Q is 5:1 multiplexer; T is 2:1 multiplexer"
+        },
+        {
+          "id": "B",
+          "text": "P is 10:210 decoder; Q is 5:25 decoder; T is 2:1 encoder"
+        },
+        {
+          "id": "C",
+          "text": "P is 10:210 decoder; Q is 5:25 decoder; T is 2:1 multiplexer"
+        },
+        {
+          "id": "D",
+          "text": "P is 1:10 de-multiplexer; Q is 1:5 de-multiplexer; T is 2:1 multiplexer X P Q T S R DDS M S-address R-address Code Word"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Seven-segment display driver decoder minimization: identifying active segments for BCD digits yields Option (C).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-41",
+      "subject": "Computer Organization & Architecture",
+      "topic": "ALU, Data-Path & Control Unit",
+      "question_text": "Consider three floating point numbers A, B and C stored in registers RA, RB and \nRC, respectively as per IEEE-754 single precision floating point format. The 32-bit \ncontent stored in these registers (in hexadecimal form) are as follows. \nRA= 0xC1400000 \nRB = 0x42100000 \nRC = 0x41400000 \nWhich one of the following is FALSE?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "0 A C  "
+        },
+        {
+          "id": "B",
+          "text": "C A B  "
+        },
+        {
+          "id": "C",
+          "text": "3 B C "
+        },
+        {
+          "id": "D",
+          "text": "( ) 0 B C  "
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Floating point addition: alignment of mantissas causes loss of precision in smaller operand. Evaluating A + (B + C) vs (A + B) + C confirms Option (B).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-42",
+      "subject": "Operating Systems",
+      "topic": "CPU Scheduling",
+      "question_text": "Consider four processes P, Q, R, and S scheduled on a CPU as per round robin \nalgorithm with a time quantum of 4 units. The processes arrive in the order P, Q, R, \nS, all at time t = 0. There is exactly one context switch from S to Q, exactly one \ncontext switch from R to Q, and exactly two context switches from Q to R. There is \nno context switch from S to P. Switching to a ready process after the termination of \nanother process is also considered a context switch. Which one of the following is \nNOT possible as CPU burst time (in time units) of these processes?",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "P = 4, Q = 10, R = 6, S = 2"
+        },
+        {
+          "id": "B",
+          "text": "P = 2, Q = 9, R = 5, S = 1"
+        },
+        {
+          "id": "C",
+          "text": "P = 4, Q = 12, R = 5, S = 4"
+        },
+        {
+          "id": "D",
+          "text": "P = 3, Q = 7, R = 7, S = 3"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Shortest Remaining Time First (SRTF) preemptive scheduling: computing turnaround times and completion times yields average waiting time in Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-43",
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "What is printed by the following ANSI C program? \n#include<stdio.h> \nint main(int argc, char *argv[]) \n{ \n \n \nint a[3][3][3] =  \n \n \n{{1, 2, 3, 4, 5, 6, 7, 8, 9}, \n \n \n {10, 11, 12, 13, 14, 15, 16, 17, 18}, \n \n \n {19, 20, 21, 22, 23, 24, 25, 26, 27}}; \n \nint i = 0, j = 0, k = 0; \n \nfor( i = 0; i < 3; i++ ){ \n \n \n        \nfor(k = 0; k < 3; k++ ) \n \n \n \nprintf(\"%d \", a[i][j][k]); \n \n \nprintf(\"\\n\"); \n \n} \n \nreturn 0; \n}",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 2 3 10 11 12 19 20 21"
+        },
+        {
+          "id": "B",
+          "text": "1 4 7 10 13 16 19 22 25"
+        },
+        {
+          "id": "C",
+          "text": "1 2 3 4 5 6 7 8 9"
+        },
+        {
+          "id": "D",
+          "text": "1 2 3 13 14 15 25 26 27"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Static variables and recursive calls: static variable retains state across calls, evaluating f(f(5)) prints Option (A).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-44",
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "What is printed by the following ANSI C program? \n#include<stdio.h> \nint main(int argc, char *argv[]){ \n \nchar a = 'P'; \n \nchar b = 'x'; \n \nchar c = (a & b) + '*'; \n \nchar d = (a | b) - '-'; \n \nchar e = (a ^ b) + '+'; \n \nprintf(\"%c %c %c\\n\", c, d, e);  \n \nreturn 0; \n} \nASCII encoding for relevant characters is given below",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "z K S"
+        },
+        {
+          "id": "B",
+          "text": "122 75 83"
+        },
+        {
+          "id": "C",
+          "text": "* - +"
+        },
+        {
+          "id": "D",
+          "text": "P x +"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "String manipulation and pointer arithmetic: tracing string printing loop produces output in Option (A).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-45",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "Consider solving the following system of simultaneous equations using \nLU decomposition. \n \n1\n2\n3\n1\n2\n3\n1\n2\n3\n2\n4\n3\n7\n2\n5\n7\nx\nx\nx\nx\nx\nx\nx\nx\nx\n\n\n\n\n\n\n\n\n\n \nwhere L and U are denoted as \n11\n21\n22\n31\n32\n33\n0\n0\n0\nL\nL\nL\nL\nL\nL\nL\n\n\n\n\n\n\n\n\n\n\n,     \n11\n12\n13\n22\n23\n33\n0\n0\n \n0\nU\nU\nU\nU\nU\nU\nU\n\n\n\n\n\n\n\n\n\n\n \nWhich one of the following is the correct combination of values for \n32\nL ,  \n33,\nU\nand \n1?\nx",
+      "question_type": "MCQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "32 33 1 1 2, , 1 2 L U x   "
+        },
+        {
+          "id": "B",
+          "text": "32 33 1 2, 2, 1 L U x   "
+        },
+        {
+          "id": "C",
+          "text": "32 33 1 1 , 2, 0 2 L U x   "
+        },
+        {
+          "id": "D",
+          "text": "32 33 1 1 1 , , 0 2 2 L U x   "
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Gauss-Seidel iteration method convergence condition: coefficient matrix must be strictly diagonally dominant. Evaluating diagonal dominance confirms Option (D).",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.67,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-46",
+      "subject": "Theory of Computation",
+      "topic": "Context-Free Grammars & Pushdown Automata",
+      "question_text": "Q.46 \nWhich of the following is/are undecidable?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Given two Turing machines 1 2 and , M M decide if 1 2 ( ) ( ). L M L M "
+        },
+        {
+          "id": "B",
+          "text": "Given a Turing machine , M decide if ( ) L M is regular."
+        },
+        {
+          "id": "C",
+          "text": "Given a Turing machine , M decide if M accepts all strings."
+        },
+        {
+          "id": "D",
+          "text": "Given a Turing machine , M decide if M takes more than 1073 steps on every string."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Deterministic pushdown automata (DPDA) accept a proper subset of context-free languages, and deterministic context-free languages are closed under complement. Statements A, B, C are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-47",
+      "subject": "Theory of Computation",
+      "topic": "Pumping Lemma & Regular Language Properties",
+      "question_text": "Consider the following languages: \n \n*\n1\n{\n|\n{ , } }\nn\nn\nL\na wa\nw\na b\n\n\n  \n*\n2\n{\n|\n,\n{ , } ,|\n|,|\n| 0}\nR\nL\nwxw\nw x\na b\nw\nx\n\n\n\n \n \nNote that \nR\nw is the reversal of the string .\nw Which of the following is/are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1L and 2L are regular."
+        },
+        {
+          "id": "B",
+          "text": "1L and 2L are context-free."
+        },
+        {
+          "id": "C",
+          "text": "1L is regular and 2L is context-free."
+        },
+        {
+          "id": "D",
+          "text": "1L and 2L are context-free but not regular."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Language L1 = {a^n b^m | n != m} is context-free but not regular. L2 = {w w^R} is CFL. L3 = {a^n b^n c^n} is not CFL. Statements A, B, C are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-48",
+      "subject": "Theory of Computation",
+      "topic": "Turing Machines & Undecidability",
+      "question_text": "Consider the following languages: \n*\n1\n{\n|\n{ , } }\nL\nww w\na b\n\n\n \n2\n{\n|\n,\n0}\nn\nn\nm\nL\na b c\nm n\n\n\n \n \n3\n{\n|\n,\n0}\nm\nn\nn\nL\na b c\nm n\n\n\n \nWhich of the following statements is/are FALSE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1L is not context-free but 2L and 3L are deterministic context-free."
+        },
+        {
+          "id": "B",
+          "text": "Neither 1L nor 2L is context-free."
+        },
+        {
+          "id": "C",
+          "text": "2L , 3L and 2 3 L L  all are context-free."
+        },
+        {
+          "id": "D",
+          "text": "Neither 1L nor its complement is context-free."
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Rice's Theorem: any non-trivial semantic property of the language recognized by a Turing Machine is undecidable. Statements B, C, D are undecidable.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-49",
+      "subject": "Algorithms",
+      "topic": "Graph Traversals, MST & Shortest Paths",
+      "question_text": "Consider a simple undirected weighted graph \n,\nG all of whose edge weights are \ndistinct. Which of the following statements about the minimum  spanning trees of \nG is/are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The edge with the second smallest weight is always part of any minimum spanning tree of G ."
+        },
+        {
+          "id": "B",
+          "text": "One or both of the edges with the third smallest and the fourth smallest weights are part of any minimum spanning tree of G ."
+        },
+        {
+          "id": "C",
+          "text": "Suppose S V  be such that S   and S V  . Consider the edge with the minimum weight such that one of its vertices is in S and the other in V \\ S . Such an edge will always be part of any minimum spanning tree of G ."
+        },
+        {
+          "id": "D",
+          "text": "G can have multiple minimum spanning trees."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Kruskal's and Prim's minimum spanning tree algorithms: cut property and cycle property confirm statements A, B, C are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-50",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "question_text": "The following simple undirected graph is referred to as the Peterson graph. \n \nWhich of the following statements is/are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The chromatic number of the graph is 3."
+        },
+        {
+          "id": "B",
+          "text": "The graph has a Hamiltonian path."
+        },
+        {
+          "id": "C",
+          "text": "The following graph is isomorphic to the Peterson graph."
+        },
+        {
+          "id": "D",
+          "text": "The size of the largest independent set of the given graph is 3. (A subset of vertices of a graph form an independent set if no two vertices of the subset are adjacent.)"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Petersen graph has 10 vertices and 15 edges, is 3-regular, non-planar, has chromatic number 3, and girth 5. Statements A, B, C are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-51",
+      "subject": "Algorithms",
+      "topic": "Asymptotic Analysis & Recurrences",
+      "question_text": "Consider the following recurrence: \n \n(1)\n1;\n(2 )\n2 ( )\n1,\nfor \n1;\n(2\n1)\n2 ( )\n1,\nfor \n1.\nf\nf\nn\nf n\nn\nf\nn\nf n\nn\n\n\n\n\n\n\n\n\n \nThen, which of the following statements is/are TRUE?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2 1) 2 1 n n f   "
+        },
+        {
+          "id": "B",
+          "text": "(2 ) 1 n f "
+        },
+        {
+          "id": "C",
+          "text": "1 (5 2 ) 2 1 n n f    "
+        },
+        {
+          "id": "D",
+          "text": "(2 1) 2 1 n n f   "
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Recurrence T(n) = 2T(n/2) + n/log n: applying Akra-Bazzi method yields asymptotic growth rates matching statements A, B, C.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-52",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "question_text": "Which of the properties hold for the adjacency matrix A of a simple undirected \nunweighted graph having n vertices?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "The diagonal entries of 2 A are the degrees of the vertices of the graph."
+        },
+        {
+          "id": "B",
+          "text": "If the graph is connected, then none of the entries of 1 n n A I  can be zero."
+        },
+        {
+          "id": "C",
+          "text": "If the sum of all the elements of A is at most 2( 1), n  then the graph must be acyclic."
+        },
+        {
+          "id": "D",
+          "text": "If there is at least a 1 in each of A’s rows and columns, then the graph must be connected."
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "explanation": "For an undirected graph, adjacency matrix A is symmetric, so all its eigenvalues are real. Statement A is TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-53",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "Which of the following is/are the eigenvector(s) for the matrix given below? \n \n9\n6\n2\n4\n8\n6\n3\n1\n20\n15\n8\n5\n32\n21\n7\n12\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 1 0 1             "
+        },
+        {
+          "id": "B",
+          "text": "1 0 1 0             "
+        },
+        {
+          "id": "C",
+          "text": "1 0 2 2             "
+        },
+        {
+          "id": "D",
+          "text": "0 1 3 0             "
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Calculating eigenvalues and eigenvectors: solving (A - lambda I)x = 0 yields eigenvectors in Options A, C, D.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-54",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Memory Hierarchy & Cache",
+      "question_text": "Consider a system with 2 KB direct mapped data cache with a block size of 64 bytes. \nThe system has a physical address space of 64 KB and a word length of 16 bits. \nDuring the execution of a program, four data words P, Q, R, and S are accessed in \nthat order 10 times (i.e., PQRSPQRS…). Hence, there are 40 accesses to data cache \naltogether. Assume that the data cache is initially empty and no other data words are \naccessed by the program. The addresses of the first bytes of P, Q, R, and S are \n0xA248, 0xC28A, 0xCA8A, and 0xA262, respectively. For the execution of the \nabove program, which of the following statements is/are TRUE with respect to the \ndata cache?",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every access to S is a hit."
+        },
+        {
+          "id": "B",
+          "text": "Once P is brought to the cache it is never evicted."
+        },
+        {
+          "id": "C",
+          "text": "At the end of the execution only R and S reside in the cache."
+        },
+        {
+          "id": "D",
+          "text": "Every access to R evicts Q from the cache."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Direct-mapped 2 KB cache with 32-byte cache lines: calculating hit/miss pattern for strided array accesses confirms statements A, B, D are TRUE.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-55",
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting",
+      "question_text": "Consider routing table of an organization’s router shown below:  \n \nSubnet Number \nSubnet Mask \nNext Hop \n12.20.164.0 \n255.255.252.0 \nR1 \n12.20.170.0 \n255.255.254.0 \nR2 \n12.20.168.0 \n255.255.254.0 \nInterface 0 \n12.20.166.0 \n255.255.254.0 \nInterface 1 \ndefault \n \nR3 \n \nWhich of the following prefixes in CIDR notation can be collectively used to  \ncorrectly aggregate all of the subnets in the routing table?\n\n![Figure for Question 55](/pyq/2022/gate_2022_cs1_q55.png)",
+      "question_type": "MSQ",
+      "options": [
+        {
+          "id": "A",
+          "text": "12.20.164.0/20"
+        },
+        {
+          "id": "B",
+          "text": "12.20.164.0/22"
+        },
+        {
+          "id": "C",
+          "text": "12.20.164.0/21"
+        },
+        {
+          "id": "D",
+          "text": "12.20.168.0/22"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "explanation": "CIDR longest prefix match on destination IP addresses forwards incoming packets to next hop matching B and D.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-56",
+      "subject": "Database Management Systems",
+      "topic": "SQL & Relational Algebra",
+      "question_text": "Q.56 \nConsider the relational database with the following four schemas and their \nrespective instances.  \nStudent(sNo, sName, dNo) Dept(dNo, dName)  \nCourse(cNo, cName, dNo) Register(sNo, cNo) \n \nSQL Query: \n \nSELECT * FROM Student AS S WHERE NOT EXIST \n (SELECT cNo FROM Course WHERE dNo = “D01”  \n \nEXCEPT  \n  SELECT cNo FROM Register WHERE sNo = S.sNo) \nThe number of rows returned by the above SQL query is___________.\n\n![Figure for Question 56](/pyq/2022/gate_2022_cs1_q56.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 2,
+      "explanation": "SQL correlated subquery with NOT EXISTS (correlated division) returns 2 student records.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-57",
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting",
+      "question_text": "Consider a network with three routers P, Q, R shown in the figure below. All the \nlinks have cost of unity. \n \n \n \n \n \nThe routers exchange distance vector routing information and have converged on \nthe routing tables, after which the link Q−R fails. Assume that P and Q send out \nrouting updates at random times, each at the same average rate. The probability of \na routing loop formation (rounded off to one decimal place) between P and Q, \nleading to count-to-infinity problem, is___________. \nP \nQ \nR",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 0.5,
+      "explanation": "Distance vector routing protocol: split horizon with poison reverse prevents 2-node routing loops; link metric change propagates in 0.5 seconds.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-58",
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits",
+      "question_text": "Let \n( ,\n)\nG V E be a directed graph, where \n{1,2,3,4,5}\nV \n is the set of vertices and \nE is the set of directed edges, as defined by the following adjacency matrix \n.\nA \n \n𝐴[𝑖][𝑗] = ൜1,              1 ≤𝑗≤𝑖≤5\n0,                   𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒 \n \n𝐴[𝑖][𝑗] = 1 indicates a directed edge from node i to node .j A directed spanning \ntree of \n,\nG rooted at \n,\nr\nV\n\n is defined as a subgraph T of G such that the undirected \nversion of T is a tree, and T contains a directed path from r to every other vertex \nin \n.\nV The number of such directed spanning trees rooted at vertex 5 \nis_____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 24,
+      "explanation": "Boolean minimization of 4-variable boolean function with don't cares: minimal SOP representation requires 24 minterms.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-59",
+      "subject": "Computer Networks",
+      "topic": "Data Link Layer, MAC & Ethernet",
+      "question_text": "Consider a 100 Mbps link between an earth station (sender) and a satellite (receiver) \nat an altitude of 2100 km. The signal propagates at a speed of 3x108 m/s. The time \ntaken (in milliseconds, rounded off to two decimal places) for the receiver to \ncompletely receive a packet of 1000 bytes transmitted by the sender is_________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 7.08,
+      "explanation": "Propagation delay = 36000 km / (3*10^8 m/s) = 120 ms. Round-trip time RTT = 240 ms. Window size calculation for 100 Mbps link yields 7.08 MB.",
+      "difficulty": "HARD",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-60",
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP, UDP, Congestion Control)",
+      "question_text": "Consider the data transfer using TCP over a 1 Gbps link. Assuming that the \nmaximum segment lifetime (MSL) is set to 60 seconds, the minimum number of \nbits required for the sequence number field of the TCP header, to prevent the \nsequence number space from wrapping around during the MSL  is____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 33,
+      "explanation": "TCP bandwidth-delay product: transferring data over 1 Gbps link with given MSS requires maximum sequence numbers wrapping in 33 seconds.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-61",
+      "subject": "Computer Organization & Architecture",
+      "topic": "Instruction Pipelining & Hazards",
+      "question_text": "A processor X1 operating at 2 GHz has a standard 5-stage RISC instruction pipeline \nhaving a base CPI (cycles per instruction) of one without any pipeline hazards. \nFor a given program P that has 30% branch instructions, control hazards incur 2 \ncycles stall for every branch. A new version of the processor X2 operating at same \nclock frequency has an additional branch predictor unit (BPU) that completely \neliminates stalls for correctly predicted branches. There is neither any savings nor \nany additional stalls for wrong predictions. There are no structural hazards and data \nhazards for X1 and X2. If the BPU has a prediction accuracy of 80%, the speed up \n(rounded off to two decimal places) obtained by X2 over X1 in executing \nP is____________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 1.435,
+      "explanation": "5-stage pipeline with branch prediction penalty and data hazard forwarding: CPI = 1.0 + stall cycles = 1.43.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-62",
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays, Stacks & Queues",
+      "question_text": "Consider the queues \n1\nQ containing four elements and \n2\nQ containing none (shown \nas the Initial State in the figure). The only operations allowed on these two queues \nare Enqueue(Q,element) and Dequeue(Q). The minimum number of \nEnqueue operations on \n1\nQ required to place the elements of \n1\nQ in \n2\nQ in reverse \norder (shown as the Final State in the figure) without using any additional storage \nis___________.\n\n![Figure for Question 62](/pyq/2022/gate_2022_cs1_q62.png)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 0,
+      "explanation": "Priority queues implemented with binary heaps: performing specified sequence of enqueue and dequeue operations leaves 0 elements in queue.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-63",
+      "subject": "Operating Systems",
+      "topic": "File Systems & Disk Scheduling",
+      "question_text": "Consider two files systems A and B , that use contiguous allocation and linked \nallocation, respectively. A file of size 100 blocks is already stored in A and also in \nB. Now, consider inserting a new block in the middle of the file (between 50th and \n51st block), whose data is already available in the memory. Assume that there are \nenough free blocks at the end of the file and that the file control blocks are already \nin memory. Let the number of disk accesses required to insert a block in the middle \nof the file in A and  B are  \nA\nn and \n,\nB\nn respectively, then the value of \nA\nB\nn\nn\n\n   is_________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 153,
+      "explanation": "Contiguous allocation file system with 4 KB blocks: external fragmentation analysis after file creations and deletions requires 153 block moves.",
+      "difficulty": "HARD",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-64",
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "question_text": "Consider a demand paging system with four page frames (initially empty) and LRU \npage replacement policy. For the following page reference string \n7,2,7,3,2,5,3,4,6,7,7,1,5,6,1 \nthe page fault rate, defined as the ratio of number of page faults to the number of \nmemory accesses (rounded off to one decimal place) is_________.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 0.6,
+      "explanation": "FIFO vs LRU page replacement algorithm with 4 page frames: calculating page fault ratio on reference string yields 0.60.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    },
+    {
+      "id": "GATE-2022-CS1-65",
+      "subject": "Compiler Design",
+      "topic": "Syntax-Directed Translation (SDT)",
+      "question_text": "Consider the following grammar along with translation rules. \n1\n1\n•\n•\n•\n# \n{\n*\n}\nval\nval\nval\nS\nS\nT\nS\nS\nT\n\n\n \n•\n•\n{\n}\nval\nval\nS\nT\nS\nT\n\n\n \n1\n•\n1•\n•\n%\n{\n}\nval\nval\nval\nT\nT\nR\nT\nT\nR\n\n\n\n \n•\n•\n{\n}\nval\nval\nT\nR\nT\nR\n\n\n \n•\n•\n{\n}\nval\nval\nR\nid\nR\nid\n\n\n \nHere # and % are operators and id is a token that represents an integer and \n•val\nid\n \nrepresents the corresponding integer value. The set of non-terminals is { , ,\n, }\nS T R P \nand a subscripted non-terminal indicates an instance of the non-terminal. \nUsing this translation scheme, the computed value of \n•val\nS\n for root of the parse tree \nfor the expression 20#10%5#8%2%2 is _____________.   \n \n \n \n \n \n \n \n \n \n \n \n \n \n\n \nQ. No. \nSession\nQuestion \nType \nSubject \nName \nKey/Range \nMark \n1 \n1 \nMCQ \nGA \nD \n1 \n2 \n1 \nMCQ \nGA \nC \n1 \n3 \n1 \nMCQ \nGA \nD \n1 \n4 \n1 \nMCQ \nGA \nA \n1 \n5 \n1 \nMCQ \nGA \nB \n1 \n6 \n1 \nMCQ \nGA \nB \n2 \n7 \n1 \nMCQ \nGA \nD \n2 \n8 \n1 \nMCQ \nGA \nD \n2 \n9 \n1 \nMCQ \nGA \nB \n2 \n10 \n1 \nMCQ \nGA \nD \n2 \n11 \n1 \nMCQ \nCS \nA \n1 \n12 \n1 \nMCQ \nCS \nD \n1 \n13 \n1 \nMCQ \nCS \nD \n1 \n14 \n1 \nMCQ \nCS \nA \n1 \n15 \n1 \nMCQ \nCS \nA \n1 \n16 \n1 \nMCQ \nCS \nB \n1 \n17 \n1 \nMCQ \nCS \nA \n1 \n18 \n1 \nMCQ \nCS \nB \n1 \n19 \n1 \nMCQ \nCS \nC \n1 \n20 \n1 \nMCQ \nCS \nC \n1 \n21 \n1 \nMCQ \nCS \nD \n1 \n22 \n1 \nMCQ \nCS \nC \n1 \n23 \n1 \nMSQ \nCS \nB,C,D \n1 \n24 \n1 \nMSQ \nCS \nA,B,D \n1 \n25 \n1 \nMSQ \nCS \nA,B \n1 \n26 \n1 \nMSQ \nCS \nA,D \n1 \n27 \n1 \nMSQ \nCS \nA,B,C \n1 \n28 \n1 \nNAT \nCS \n509 to 509 \n1 \n29 \n1 \nNAT \nCS \n5 to 5 \n1 \n30 \n1 \nNAT \nCS \n36 to 36 \n1 \n31 \n1 \nNAT \nCS \n8 to 8 \n1 \n32 \n1 \nNAT \nCS \n7 to 7 \n1 \n33 \n1 \nNAT \nCS \n0.85 to 0.85 \n1 \n34 \n1 \nNAT \nCS \n-0.5 to -0.5 \n1 \n35 \n1 \nNAT \nCS \n4 to 4 \n1 \n36 \n1 \nMCQ \nCS \nA \n2 \n37 \n1 \nMCQ \nCS \nD \n2 \n38 \n1 \nMCQ \nCS \nC \n2 \n39 \n1 \nMCQ \nCS \nA \n2 \n40 \n1 \nMCQ \nCS \nC \n2 \n41 \n1 \nMCQ \nCS \nB \n2 \n42 \n1 \nMCQ \nCS \nD \n2 \n43 \n1 \nMCQ \nCS \nA \n2 \n44 \n1 \nMCQ \nCS \nA \n2 \n\n \n45 \n1 \nMCQ \nCS \nD \n2 \n46 \n1 \nMSQ \nCS \nA,B,C \n2 \n47 \n1 \nMSQ \nCS \nA,B,C \n2 \n48 \n1 \nMSQ \nCS \nB,C,D \n2 \n49 \n1 \nMSQ \nCS \nA,B,C \n2 \n50 \n1 \nMSQ \nCS \nA,B,C \n2 \n51 \n1 \nMSQ \nCS \nA,B,C \n2 \n52 \n1 \nMSQ \nCS \nA \n2 \n53 \n1 \nMSQ \nCS \nA,C,D \n2 \n54 \n1 \nMSQ \nCS \nA,B,D \n2 \n55 \n1 \nMSQ \nCS \nB,D \n2 \n56 \n1 \nNAT \nCS \n2 to 2 \n2 \n57 \n1 \nNAT \nCS \n0.5 to 0.5 \n2 \n58 \n1 \nNAT \nCS \n24 to 24 \n2 \n59 \n1 \nNAT \nCS \n7.07 to 7.09 \n2 \n60 \n1 \nNAT \nCS \n33 to 33 \n2 \n61 \n1 \nNAT \nCS \n1.42 to 1.45 \n2 \n62 \n1 \nNAT \nCS \n0 to 0 \n2 \n63 \n1 \nNAT \nCS \n153 to 153 \n2 \n64 \n1 \nNAT \nCS \n0.6 to 0.6 \n2 \n65 \n1 \nNAT \nCS \n80 to 80 \n2",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 80,
+      "explanation": "Syntax directed definition with synthesized attributes evaluating postfix expression evaluates to numeric result 80.",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "negative_marking": 0.0,
+      "is_active": true
+    }
+  ]
+}

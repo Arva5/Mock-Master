@@ -1,0 +1,40 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2021,
+  "paper_title": "GATE CSE 2021 Official Question Paper",
+  "test_id": "GATE-CSE-2021",
+  "questions": [
+    {
+      "id": "GATE-2021-CS-01",
+      "question_text": "What is the maximum number of usable host IP addresses in an IPv4 subnet configured with prefix length /26?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 62,
+      "explanation": "A /26 subnet has 32 - 26 = 6 host bits. Total IP addresses = 2^6 = 64. Usable host addresses = 2^6 - 2 (subtracting network address and directed broadcast address) = 64 - 2 = 62.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.00",
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting"
+    },
+    {
+      "id": "GATE-2021-CS-02",
+      "question_text": "Which of the following problems are known to be undecidable?",
+      "question_type": "MSQ",
+      "options": [
+        "The Halting problem for Turing machines",
+        "Determining whether the language accepted by a Turing machine is empty",
+        "Determining whether a given context-free grammar is ambiguous",
+        "Determining whether the language accepted by a DFA is empty"
+      ],
+      "correct_answer": ["A", "B", "C"],
+      "explanation": "By Rice's Theorem and Post's Correspondence Problem, Turing machine halting, emptiness of Turing machines, and ambiguity of CFGs are all undecidable. Emptiness of DFA language is decidable using graph reachability.",
+      "difficulty": "HARD",
+      "marks": "2.00",
+      "negative_marking": "0.00",
+      "subject": "Theory of Computation",
+      "topic": "Turing Machines & Decidability"
+    }
+  ]
+}
+

@@ -1,0 +1,515 @@
+{
+  "1": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "A",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "2": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "B",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "3": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "C",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "4": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "A",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "5": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "C",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "6": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "C",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "7": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "8": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "9": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "10": {
+    "type": "MCQ",
+    "sec": "GA",
+    "ans": "B",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "11": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "12": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "C",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "13": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "B",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "14": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "15": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "C",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "16": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "B",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "17": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "D",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "18": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "B",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "19": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "20": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 1.0,
+    "neg": 0.33
+  },
+  "21": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B",
+      "D"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "22": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B",
+      "D"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "23": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "A",
+      "D"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "24": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B",
+      "D"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "25": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B",
+      "D"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "26": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "A",
+      "B"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "27": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "A",
+      "B",
+      "C"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "28": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "D"
+    ],
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "29": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 21,
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "30": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 195,
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "31": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": -2.1,
+      "max": -1.9
+    },
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "32": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": 0.49,
+      "max": 0.51
+    },
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "33": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 435,
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "34": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 25,
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "35": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 5,
+    "marks": 1.0,
+    "neg": 0.0
+  },
+  "36": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "37": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "B",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "38": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "39": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "40": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "41": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "D",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "42": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "A",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "43": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "C",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "44": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "C",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "45": {
+    "type": "MCQ",
+    "sec": "CS",
+    "ans": "C",
+    "marks": 2.0,
+    "neg": 0.66
+  },
+  "46": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "A",
+      "D"
+    ],
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "47": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B",
+      "C"
+    ],
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "48": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B",
+      "D"
+    ],
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "49": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "B"
+    ],
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "50": {
+    "type": "MSQ",
+    "sec": "CS",
+    "ans": [
+      "C"
+    ],
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "51": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 65468,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "52": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 6,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "53": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": 11.83,
+      "max": 11.87
+    },
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "54": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 6,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "55": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 26,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "56": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": 0.949,
+      "max": 0.952
+    },
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "57": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 7,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "58": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": 0.3,
+      "max": 0.302
+    },
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "59": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 5,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "60": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": 7,
+      "max": 8
+    },
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "61": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 5,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "62": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 5,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "63": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 46,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "64": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": 5,
+    "marks": 2.0,
+    "neg": 0.0
+  },
+  "65": {
+    "type": "NAT",
+    "sec": "CS",
+    "ans": {
+      "min": 10,
+      "max": 11
+    },
+    "marks": 2.0,
+    "neg": 0.0
+  }
+}

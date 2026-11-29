@@ -1,0 +1,58 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2022,
+  "paper_title": "GATE CSE 2022 Official Question Paper",
+  "test_id": "GATE-CSE-2022",
+  "questions": [
+    {
+      "id": "GATE-2022-CS-01",
+      "question_text": "Which of the following conditions must hold simultaneously for a system of processes to enter a deadlock state?",
+      "question_type": "MSQ",
+      "options": [
+        "Mutual Exclusion",
+        "Hold and Wait",
+        "No Preemption",
+        "Circular Wait"
+      ],
+      "correct_answer": ["A", "B", "C", "D"],
+      "explanation": "Coffman's four necessary conditions for deadlock are: 1. Mutual Exclusion, 2. Hold and Wait, 3. No Preemption, and 4. Circular Wait. All four must be satisfied simultaneously for deadlock to occur.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.00",
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization & Deadlocks"
+    },
+    {
+      "id": "GATE-2022-CS-02",
+      "question_text": "How many total edges are present in a connected tree with 25 vertices?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 24,
+      "explanation": "A fundamental theorem of graph theory states that any tree with n vertices has exactly n - 1 edges. For n = 25, the number of edges is 25 - 1 = 24.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.00",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory"
+    },
+    {
+      "id": "GATE-2022-CS-03",
+      "question_text": "Consider the boolean function F(A, B, C) = Sigma m(0, 2, 4, 6). What is the minimal sum-of-products (SOP) expression for F?",
+      "question_type": "MCQ",
+      "options": [
+        "A'C'",
+        "C'",
+        "B'",
+        "A'B'"
+      ],
+      "correct_answer": "B",
+      "explanation": "m(0, 2, 4, 6) corresponds to inputs where C = 0: (0,0,0), (0,1,0), (1,0,0), (1,1,0). The Karnaugh map grouping of these 4 minterms covers all cells where C = 0 regardless of A and B. Hence, the minimal expression is C'.",
+      "difficulty": "MEDIUM",
+      "marks": "2.00",
+      "negative_marking": "0.66",
+      "subject": "Digital Logic",
+      "topic": "Boolean Algebra & Minimization (K-Maps)"
+    }
+  ]
+}
+

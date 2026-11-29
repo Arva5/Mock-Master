@@ -1,0 +1,579 @@
+{
+  "exam": "GATE-CSE",
+  "questions": [
+    {
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "Choose the most appropriate word from the options given below to complete the following sentence:\nThe committee members were in complete _______ regarding the new educational policy proposal.",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "discord"},
+        {"id": "B", "text": "accord"},
+        {"id": "C", "text": "discourse"},
+        {"id": "D", "text": "discordance"}
+      ],
+      "correct_answer": "B",
+      "explanation": "'Accord' signifies unanimous agreement or harmony, correctly fitting the sentence context. 'Discord' and 'discordance' mean disagreement.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "question_text": "Choose the grammatically correct sentence from the options below:",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "Neither the teacher nor the students was present in the auditorium."},
+        {"id": "B", "text": "Neither the teacher nor the students were present in the auditorium."},
+        {"id": "C", "text": "Neither the teacher or the students was present in the auditorium."},
+        {"id": "D", "text": "Neither the teacher nor the students is present in the auditorium."}
+      ],
+      "correct_answer": "B",
+      "explanation": "In a 'neither... nor' sentence with subjects differing in number, the verb agrees with the closer subject ('students', plural), so 'were present' is grammatically correct.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "If the radius of a circle is increased by 50%, what is the percentage increase in the area of the circle?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "50%"},
+        {"id": "B", "text": "100%"},
+        {"id": "C", "text": "125%"},
+        {"id": "D", "text": "225%"}
+      ],
+      "correct_answer": "C",
+      "explanation": "New radius R' = 1.5 R. New area A' = pi*(1.5 R)^2 = 2.25 pi*R^2 = 2.25 A. Percentage increase = ((2.25 - 1) / 1) * 100% = 125%.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "Find the next number in the arithmetic-geometric progression sequence: 2, 6, 12, 20, 30, _______.",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 42,
+      "explanation": "The terms follow the formula n^2 + n for n = 1, 2, 3, 4, 5, 6: 1^2+1=2, 2^2+2=6, 3^2+3=12, 4^2+4=20, 5^2+5=30, 6^2+6=42 (successive differences are +4, +6, +8, +10, +12).",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A train 150 meters long travelling at a uniform speed crosses a stationary telegraph post in 15 seconds. What is the speed of the train in km/h?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "36 km/h"},
+        {"id": "B", "text": "45 km/h"},
+        {"id": "C", "text": "54 km/h"},
+        {"id": "D", "text": "72 km/h"}
+      ],
+      "correct_answer": "A",
+      "explanation": "Speed = Distance / Time = 150 m / 15 s = 10 m/s. Converting to km/h: 10 * (18 / 5) = 36 km/h.",
+      "difficulty": "EASY",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Analytical Aptitude",
+      "question_text": "In a cohort of 60 students, 35 students play football, 30 students play cricket, and 15 students play both football and cricket. How many students play neither football nor cricket?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "5"},
+        {"id": "B", "text": "10"},
+        {"id": "C", "text": "15"},
+        {"id": "D", "text": "20"}
+      ],
+      "correct_answer": "B",
+      "explanation": "By the principle of inclusion-exclusion: N(F or C) = N(F) + N(C) - N(F and C) = 35 + 30 - 15 = 50. Total students = 60. Students playing neither = 60 - 50 = 10.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "If x + (1 / x) = 5, what is the value of x^2 + (1 / x^2)?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 23,
+      "explanation": "Squaring both sides of x + 1/x = 5 gives (x + 1/x)^2 = x^2 + 1/x^2 + 2 = 25. Therefore, x^2 + 1/x^2 = 25 - 2 = 23.",
+      "difficulty": "EASY",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A software testing task can be completed by 12 engineers in 18 days. Working at the same productivity rate, how many days will 9 engineers take to complete the same task?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 24,
+      "explanation": "Total person-days = 12 * 18 = 216. Number of days required by 9 engineers = 216 / 9 = 24 days.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "General Aptitude",
+      "topic": "Quantitative Aptitude",
+      "question_text": "A sum of money invested at simple interest doubles itself in 8 years. In how many years will it become 4 times itself at the same annual interest rate?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "16 years"},
+        {"id": "B", "text": "24 years"},
+        {"id": "C", "text": "32 years"},
+        {"id": "D", "text": "20 years"}
+      ],
+      "correct_answer": "B",
+      "explanation": "In simple interest, doubling means gaining simple interest equal to Principal (P) in 8 years. To become 4 times the principal, interest must equal 3P, which requires 3 * 8 = 24 years.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "The eigenvalues of the 2 x 2 real symmetric matrix M = [[4, 2], [2, 1]] are:",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "0 and 5"},
+        {"id": "B", "text": "1 and 4"},
+        {"id": "C", "text": "2 and 3"},
+        {"id": "D", "text": "0 and 4"}
+      ],
+      "correct_answer": "A",
+      "explanation": "Trace(M) = 4 + 1 = 5, and det(M) = (4 * 1) - (2 * 2) = 0. The sum of eigenvalues equals trace (5) and their product equals determinant (0), so the eigenvalues are 0 and 5.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "question_text": "Let A be an n x n real matrix with rank k where k < n. The homogeneous system of linear equations Ax = 0 has how many linearly independent solutions?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "k"},
+        {"id": "B", "text": "n - k"},
+        {"id": "C", "text": "n"},
+        {"id": "D", "text": "0"}
+      ],
+      "correct_answer": "B",
+      "explanation": "By the Rank-Nullity Theorem, the dimension of the null space (solution space of Ax = 0) is nullity = n - rank(A) = n - k.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "question_text": "Evaluate the limit: lim_{x -> 0} (sin(5x) / x).",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Using standard trigonometric limit lim_{u -> 0} (sin u / u) = 1, lim_{x -> 0} [5 * (sin(5x) / 5x)] = 5 * 1 = 5.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Engineering Mathematics",
+      "topic": "Probability & Statistics",
+      "question_text": "Two fair six-sided dice are rolled simultaneously. What is the probability that the sum of the numbers appearing on the top faces is equal to 7? (Give answer as a decimal rounded to two decimal places, e.g. 0.17)",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": {"min": 0.16, "max": 0.17},
+      "explanation": "The favorable pairs summing to 7 are (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) — exactly 6 out of 36 outcomes. Probability = 6/36 = 1/6 ≈ 0.1667.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional & First-Order Logic",
+      "question_text": "Which one of the following propositional logic formulas is a TAUTOLOGY?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "p -> (q -> p)"},
+        {"id": "B", "text": "(p -> q) -> p"},
+        {"id": "C", "text": "p -> (p and q)"},
+        {"id": "D", "text": "(p or q) -> p"}
+      ],
+      "correct_answer": "A",
+      "explanation": "p -> (q -> p) simplifies to ~p or (~q or p) = (~p or p) or ~q = True or ~q = True. Hence it is always true and is a tautology.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "topic": "Sets, Relations & Functions",
+      "question_text": "Let R be a binary relation on the set of integers Z defined by (a, b) in R if and only if (a - b) is divisible by 5. Which of the following properties are satisfied by R?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "Reflexive"},
+        {"id": "B", "text": "Symmetric"},
+        {"id": "C", "text": "Transitive"},
+        {"id": "D", "text": "Anti-symmetric"}
+      ],
+      "correct_answer": ["A", "B", "C"],
+      "explanation": "For any a in Z, a - a = 0 is divisible by 5 (Reflexive). If 5|(a-b), then 5|(b-a) (Symmetric). If 5|(a-b) and 5|(b-c), then 5|(a-c) (Transitive). Since (1,6) and (6,1) are both in R with 1 != 6, R is not anti-symmetric.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits",
+      "question_text": "How many select input lines are required for a 16-to-1 multiplexer?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "2"},
+        {"id": "B", "text": "3"},
+        {"id": "C", "text": "4"},
+        {"id": "D", "text": "8"}
+      ],
+      "correct_answer": "C",
+      "explanation": "A multiplexer with 2^n data input lines requires n select lines. Since 16 = 2^4, exactly 4 select lines are needed.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Digital Logic",
+      "topic": "Combinational Circuits",
+      "question_text": "What is the minimum number of 2-input NAND gates required to implement a 2-input XOR gate?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "3"},
+        {"id": "B", "text": "4"},
+        {"id": "C", "text": "5"},
+        {"id": "D", "text": "6"}
+      ],
+      "correct_answer": "B",
+      "explanation": "A 2-input XOR function A ^ B = A'B + AB' can be synthesized using exactly 4 two-input NAND gates by computing NAND(NAND(A, NAND(A, B)), NAND(B, NAND(A, B))).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "Computer Organization & Architecture",
+      "topic": "Machine Instructions & Addressing Modes",
+      "question_text": "Which addressing mode is used in assembly instructions where the address field directly specifies the effective memory address of the operand?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "Immediate Addressing"},
+        {"id": "B", "text": "Direct (Absolute) Addressing"},
+        {"id": "C", "text": "Register Indirect Addressing"},
+        {"id": "D", "text": "Base-Index Addressing"}
+      ],
+      "correct_answer": "B",
+      "explanation": "In Direct (or Absolute) addressing, the instruction holds the memory address of the operand directly, without needing index registers or indirection.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Computer Organization & Architecture",
+      "topic": "Instruction Pipelining & Hazards",
+      "question_text": "A non-pipelined processor executes instructions with a clock cycle time of 2.5 ns. A 5-stage pipelined version of the same processor achieves a clock cycle time of 0.5 ns. What is the ideal speedup of the pipelined processor over the non-pipelined processor for a large program?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 5,
+      "explanation": "Ideal speedup for a k-stage pipeline executing a large number of instructions is Cycle time (non-pipelined) / Cycle time (pipelined) = 2.5 ns / 0.5 ns = 5.0.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Computer Organization & Architecture",
+      "topic": "Instruction Pipelining & Hazards",
+      "question_text": "Which of the following pipeline hazards can cause pipeline stalls in a classical RISC 5-stage processor?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "Structural hazard due to simultaneous memory access conflicts"},
+        {"id": "B", "text": "Data hazard due to Read-After-Write (RAW) register dependencies"},
+        {"id": "C", "text": "Control hazard caused by conditional branch instructions"},
+        {"id": "D", "text": "Data hazard due to Write-After-Write (WAW) in strictly in-order pipelines"}
+      ],
+      "correct_answer": ["A", "B", "C"],
+      "explanation": "In a classical in-order 5-stage RISC pipeline, Structural, RAW Data, and Branch Control hazards can introduce stalls (bubbles). WAW hazards cannot cause stalls because writebacks occur strictly in program order.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "What is the output printed by the following C program snippet?\n\n#include <stdio.h>\nint main() {\n    int a = 7, b = 2;\n    printf(\"%d\", a / b);\n    return 0;\n}",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "3.5"},
+        {"id": "B", "text": "3"},
+        {"id": "C", "text": "4"},
+        {"id": "D", "text": "0"}
+      ],
+      "correct_answer": "B",
+      "explanation": "In C, when both operands of '/' are integers (7 and 2), integer division is performed, which truncates the fractional portion and yields 3.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Programming and Data Structures",
+      "topic": "Programming in C & Recursion",
+      "question_text": "Consider the following recursive function in C:\n\nint f(int n) {\n    if (n <= 1) return 1;\n    return f(n - 1) + 2 * f(n - 2);\n}\n\nWhat is the return value of f(4)?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 11,
+      "explanation": "f(0) = 1, f(1) = 1. f(2) = f(1) + 2*f(0) = 1 + 2(1) = 3. f(3) = f(2) + 2*f(1) = 3 + 2(1) = 5. f(4) = f(3) + 2*f(2) = 5 + 2(3) = 11.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Programming and Data Structures",
+      "topic": "Arrays, Stacks & Queues",
+      "question_text": "A two-dimensional array A[10][20] is stored in row-major order starting at base address 2000. If each element occupies 4 bytes, what is the byte memory address of element A[4][5] (assuming 0-indexed rows and columns)?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 2340,
+      "explanation": "Row-major addressing formula: Base + (row_index * num_cols + col_index) * element_size = 2000 + (4 * 20 + 5) * 4 = 2000 + 85 * 4 = 2000 + 340 = 2340.",
+      "difficulty": "MEDIUM",
+      "marks": 1.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Algorithms",
+      "topic": "Asymptotic Analysis & Recurrences",
+      "question_text": "What is the worst-case time complexity of QuickSort when the pivot is always chosen as the first element and the input array is already sorted in ascending order?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "O(n log n)"},
+        {"id": "B", "text": "O(n)"},
+        {"id": "C", "text": "O(n^2)"},
+        {"id": "D", "text": "O(log n)"}]
+      ,
+      "correct_answer": "C",
+      "explanation": "When the array is already sorted and the first element is selected as pivot, each partition splits into 0 and n-1 elements. The recurrence T(n) = T(n-1) + O(n) yields O(n^2).",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Algorithms",
+      "topic": "Asymptotic Analysis & Recurrences",
+      "question_text": "Consider the recurrence relation T(n) = 2T(n/2) + n for n > 1 with base case T(1) = 1. What is the value of T(16)?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 80,
+      "explanation": "T(1)=1; T(2)=2(1)+2=4; T(4)=2(4)+4=12; T(8)=2(12)+8=32; T(16)=2(32)+16=80. Alternatively by Master Theorem: T(n) = n * (1 + log2 n) = 16 * 5 = 80.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Algorithms",
+      "topic": "Graph Traversals, MST & Shortest Paths",
+      "question_text": "Dijkstra's single-source shortest path algorithm executed on a directed graph with V vertices, E edges, and non-negative edge weights using a Fibonacci heap achieves a worst-case time complexity of:",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "O(V^2)"},
+        {"id": "B", "text": "O(E + V log V)"},
+        {"id": "C", "text": "O(E log V)"},
+        {"id": "D", "text": "O(V E)"}
+      ],
+      "correct_answer": "B",
+      "explanation": "With a Fibonacci heap, Extract-Min operations take O(log V) amortized time (V times) and Decrease-Key operations take O(1) amortized time (E times), giving total time O(E + V log V).",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "Algorithms",
+      "topic": "Dynamic Programming",
+      "question_text": "Which of the following algorithmic problems can be solved in polynomial time?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "Single-source shortest paths in a directed graph with no negative-weight cycles"},
+        {"id": "B", "text": "Minimum Spanning Tree in a connected weighted undirected graph"},
+        {"id": "C", "text": "Longest Common Subsequence of two sequences"},
+        {"id": "D", "text": "Decision version of the Traveling Salesperson Problem"}
+      ],
+      "correct_answer": ["A", "B", "C"],
+      "explanation": "Bellman-Ford / Dijkstra solves shortest paths in polynomial time. Kruskal/Prim computes MST in polynomial time. Dynamic programming solves LCS in O(m*n) time. Decision TSP is NP-Complete.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Theory of Computation",
+      "topic": "Context-Free Grammars & Pushdown Automata",
+      "question_text": "The language L = {a^n b^n | n >= 0} over the alphabet {a, b} is correctly classified as:",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "Regular and Context-Free"},
+        {"id": "B", "text": "Deterministic Context-Free but not Regular"},
+        {"id": "C", "text": "Context-Sensitive but not Context-Free"},
+        {"id": "D", "text": "Recursively Enumerable but not Recursive"}
+      ],
+      "correct_answer": "B",
+      "explanation": "L requires matching the count of a's with b's (violating pumping lemma for regular languages), but it is accepted by a deterministic pushdown automaton (DPDA), making it a DCFL.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Theory of Computation",
+      "topic": "Turing Machines & Decidability",
+      "question_text": "Which of the following decision problems are DECIDABLE?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "Emptiness problem for Deterministic Finite Automata (DFA)"},
+        {"id": "B", "text": "Equivalence problem for Deterministic Finite Automata (DFA)"},
+        {"id": "C", "text": "Halting problem for arbitrary Turing Machines"},
+        {"id": "D", "text": "Finiteness problem for Context-Free Grammars (CFG)"}
+      ],
+      "correct_answer": ["A", "B", "D"],
+      "explanation": "Emptiness of DFA is decidable via graph reachability. Equivalence of DFA is decidable by testing emptiness of symmetric difference. Finiteness of CFG is decidable using cycle detection on derivation graphs. The Halting Problem is undecidable.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Compiler Design",
+      "topic": "Lexical Analysis & Parsing",
+      "question_text": "In a programming language compiler, which data structure is most appropriately used by the symbol table for fast average-case identifier lookups and insertions?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "Hash Table"},
+        {"id": "B", "text": "FIFO Queue"},
+        {"id": "C", "text": "Linear Singly Linked List"},
+        {"id": "D", "text": "Circular Buffer"}
+      ],
+      "correct_answer": "A",
+      "explanation": "A hash table provides O(1) average-case time complexity for inserting and retrieving identifier tokens during compilation.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Compiler Design",
+      "topic": "Syntax Analysis & Parsing (LL/LR)",
+      "question_text": "Which of the following LR parsing techniques has the most powerful error detection capability and accepts the largest class of deterministic context-free grammars?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "LR(0)"},
+        {"id": "B", "text": "SLR(1)"},
+        {"id": "C", "text": "LALR(1)"},
+        {"id": "D", "text": "Canonical LR(1)"}
+      ],
+      "correct_answer": "D",
+      "explanation": "Canonical LR(1) parses the full class of LR(1) grammars without merging states with identical cores, avoiding reduce-reduce conflicts that can arise in LALR(1) and SLR(1).",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "Operating Systems",
+      "topic": "Process Synchronization & Deadlocks",
+      "question_text": "In Banker's algorithm for deadlock avoidance in an operating system, a system state is defined as SAFE if:",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "No process is currently requesting any system resources."},
+        {"id": "B", "text": "There exists at least one sequence of process executions that allows all processes to finish without deadlock."},
+        {"id": "C", "text": "All available system resources are currently allocated."},
+        {"id": "D", "text": "Deadlock has already occurred and can be detected."}
+      ],
+      "correct_answer": "B",
+      "explanation": "A state is safe if there exists a sequence <P1, P2, ..., Pn> such that for each Pi, its maximum remaining resource needs can be satisfied by current available resources plus resources held by prior processes.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    },
+    {
+      "subject": "Operating Systems",
+      "topic": "Virtual Memory & Paging",
+      "question_text": "Consider the page reference string: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. How many total page faults occur when using the First-In First-Out (FIFO) page replacement policy with 3 initially empty page frames?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 9,
+      "explanation": "Tracing with 3 frames: 1(fault,[1]), 2(fault,[1,2]), 3(fault,[1,2,3]), 4(fault,replaces 1->[4,2,3]), 1(fault,replaces 2->[4,1,3]), 2(fault,replaces 3->[4,1,2]), 5(fault,replaces 4->[5,1,2]), 1(hit), 2(hit), 3(fault,replaces 1->[5,3,2]), 4(fault,replaces 2->[5,3,4]), 5(hit). Total page faults = 9.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Database Management Systems",
+      "topic": "SQL & Relational Algebra",
+      "question_text": "Which of the following SQL integrity constraints guarantees that all attribute values in a column are mutually distinct and cannot contain NULL values?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "UNIQUE"},
+        {"id": "B", "text": "PRIMARY KEY"},
+        {"id": "C", "text": "CHECK"},
+        {"id": "D", "text": "FOREIGN KEY"}
+      ],
+      "correct_answer": "B",
+      "explanation": "A PRIMARY KEY constraint uniquely identifies each record in a table and implicitly enforces NOT NULL. In contrast, UNIQUE allows NULL values.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.33
+    },
+    {
+      "subject": "Database Management Systems",
+      "topic": "Transactions & Concurrency Control",
+      "question_text": "Which of the following concurrency anomalies are prevented under the SERIALIZABLE isolation level in standard SQL database engines?",
+      "question_type": "MSQ",
+      "options": [
+        {"id": "A", "text": "Dirty Read"},
+        {"id": "B", "text": "Non-Repeatable (Fuzzy) Read"},
+        {"id": "C", "text": "Phantom Read"},
+        {"id": "D", "text": "Write Skew"}
+      ],
+      "correct_answer": ["A", "B", "C", "D"],
+      "explanation": "Serializable is the highest isolation level in SQL. It guarantees that execution is equivalent to a completely serial order of transactions, preventing dirty reads, fuzzy reads, phantom reads, and write skew.",
+      "difficulty": "HARD",
+      "marks": 2.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Computer Networks",
+      "topic": "Routing Protocols & IP Subnetting",
+      "question_text": "An organization is assigned the IPv4 network block 192.168.10.0/27. What is the maximum number of usable host IP addresses that can be assigned to devices in this subnet?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 30,
+      "explanation": "With a /27 subnet prefix, there are 32 - 27 = 5 host bits. Total addresses = 2^5 = 32. Excluding network address (all 0s) and broadcast address (all 1s) leaves 32 - 2 = 30 usable host IP addresses.",
+      "difficulty": "EASY",
+      "marks": 1.0,
+      "negative_marking": 0.0
+    },
+    {
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP, UDP, Congestion Control)",
+      "question_text": "In a Stop-and-Wait ARQ protocol, the packet transmission time is 1 ms and the round-trip propagation delay (RTT) is 49 ms. Assuming negligible processing delays and negligible ACK transmission times, what is the channel utilization (efficiency)?",
+      "question_type": "MCQ",
+      "options": [
+        {"id": "A", "text": "2%"},
+        {"id": "B", "text": "1%"},
+        {"id": "C", "text": "10%"},
+        {"id": "D", "text": "50%"}
+      ],
+      "correct_answer": "A",
+      "explanation": "Total cycle time = T_tx + RTT = 1 ms + 49 ms = 50 ms. Efficiency eta = T_tx / Total cycle = 1 ms / 50 ms = 0.02 = 2%.",
+      "difficulty": "MEDIUM",
+      "marks": 2.0,
+      "negative_marking": 0.66
+    }
+  ]
+}

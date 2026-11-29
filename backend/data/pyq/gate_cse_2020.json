@@ -1,0 +1,35 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2020,
+  "paper_title": "GATE CSE 2020 Official Question Paper",
+  "test_id": "GATE-CSE-2020",
+  "questions": [
+    {
+      "id": "GATE-2020-CS-01",
+      "question_text": "In an undirected graph G with 15 edges and vertices of degree 3 and 2, if the number of vertices of degree 3 is 6, what is the number of vertices of degree 2?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 6,
+      "explanation": "By Euler's Handshaking Lemma: sum of degrees = 2 * |E|. Here 2 * 15 = 30. Sum of degrees = (6 * 3) + (k * 2) = 18 + 2k = 30 => 2k = 12 => k = 6 vertices of degree 2.",
+      "difficulty": "EASY",
+      "marks": "1.00",
+      "negative_marking": "0.00",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory"
+    },
+    {
+      "id": "GATE-2020-CS-02",
+      "question_text": "Consider three processes arriving at time 0 with CPU burst times P1=6 ms, P2=8 ms, and P3=2 ms. If the CPU scheduler uses Shortest Job First (SJF) non-preemptive scheduling, what is the average waiting time across all processes in milliseconds?",
+      "question_type": "NAT",
+      "options": [],
+      "correct_answer": 3.33,
+      "explanation": "Execution order in non-preemptive SJF: P3 (burst 2, wait 0), P1 (burst 6, wait 2), P2 (burst 8, wait 2+6=8). Total waiting time = 0 + 2 + 8 = 10 ms. Average waiting time = 10 / 3 = 3.33 ms.",
+      "difficulty": "MEDIUM",
+      "marks": "2.00",
+      "negative_marking": "0.00",
+      "subject": "Operating Systems",
+      "topic": "CPU Scheduling"
+    }
+  ]
+}
+

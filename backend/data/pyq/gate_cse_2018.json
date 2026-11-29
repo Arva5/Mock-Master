@@ -1,0 +1,26 @@
+{
+  "exam": "GATE-CSE",
+  "year": 2018,
+  "paper_title": "GATE CSE 2018 Official Question Paper",
+  "test_id": "GATE-CSE-2018",
+  "questions": [
+    {
+      "id": "GATE-2018-CS-01",
+      "question_text": "In a TCP Reno connection, suppose the slow start threshold (ssthresh) is 16 KB and the maximum segment size (MSS) is 1 KB. If a triple duplicate ACK is received when the congestion window (cwnd) is 32 KB, what are the new values of ssthresh and cwnd in KB during Fast Recovery?",
+      "question_type": "MCQ",
+      "options": [
+        "ssthresh = 16 KB, cwnd = 19 KB",
+        "ssthresh = 16 KB, cwnd = 1 KB",
+        "ssthresh = 8 KB, cwnd = 8 KB",
+        "ssthresh = 32 KB, cwnd = 16 KB"
+      ],
+      "correct_answer": "A",
+      "explanation": "Upon receiving triple duplicate ACKs in TCP Reno: ssthresh is halved to cwnd / 2 = 32 / 2 = 16 KB. In Fast Recovery, cwnd is set to ssthresh + 3 * MSS = 16 KB + 3 * 1 KB = 19 KB.",
+      "difficulty": "HARD",
+      "marks": "2.00",
+      "negative_marking": "0.66",
+      "subject": "Computer Networks",
+      "topic": "Transport Layer (TCP, UDP, Congestion Control)"
+    }
+  ]
+}
