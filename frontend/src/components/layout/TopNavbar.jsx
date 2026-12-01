@@ -73,7 +73,7 @@ export function TopNavbar({ backendHealth }) {
                         <div className="font-bold text-[#141413]">{exam.code}</div>
                         <div className="text-[11px] text-[#787872]">{exam.name}</div>
                       </div>
-                      {currentExam.id === exam.id && (
+                      {(currentExam.id === exam.id || currentExam.code === exam.code) && (
                         <Check className="w-4 h-4 text-[#FF4F17]" />
                       )}
                     </button>
@@ -186,10 +186,30 @@ export function TopNavbar({ backendHealth }) {
         {/* Mobile Dropdown Nav */}
         {mobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-[#E7E7E3] space-y-1 bg-[#F9F9F8]">
-            {/* Mobile Exam Tag */}
-            <div className="px-4 py-2 mb-2 text-xs font-bold text-[#FF4F17] bg-[#F0EFEB] rounded-xl flex items-center justify-between">
-              <span>Current Exam:</span>
-              <span>{currentExam.code}</span>
+            {/* Mobile Exam Selector */}
+            <div className="px-4 py-2.5 mb-2 bg-[#F0EFEB] rounded-xl">
+              <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#8C8C85] mb-1.5">
+                Switch Examination
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                {availableExams.map((exam) => (
+                  <button
+                    key={exam.id}
+                    type="button"
+                    onClick={() => {
+                      switchExam(exam.id)
+                      setMobileMenuOpen(false)
+                    }}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-center ${
+                      (currentExam.id === exam.id || currentExam.code === exam.code)
+                        ? 'bg-[#141413] text-white shadow-xs'
+                        : 'bg-white text-[#141413] border border-[#E2E2DC]'
+                    }`}
+                  >
+                    {exam.code}
+                  </button>
+                ))}
+              </div>
             </div>
 
             {navLinks.map((link) => (

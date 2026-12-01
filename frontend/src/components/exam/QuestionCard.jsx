@@ -109,8 +109,28 @@ export function QuestionCard({
           </div>
         </div>
 
+        {/* Stimulus / Reading Comprehension Passage / DILR Caselet */}
+        {question.set_content && (
+          <div className="my-5 p-5 sm:p-6 bg-[#FAF9F6] border border-[#E5E4DE] rounded-2xl max-h-[380px] overflow-y-auto">
+            <div className="flex items-center justify-between mb-3 pb-2 border-b border-[#EAEAE5]">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#FF4F17]">
+                {question.set_title || (question.set_type === 'RC' ? 'Reading Comprehension Passage' : 'Data Interpretation & Logical Reasoning Caselet')}
+              </span>
+              {question.set_order && (
+                <span className="text-xs font-mono text-[#7A7A73]">
+                  Question {question.set_order} of set
+                </span>
+              )}
+            </div>
+            <FormattedQuestionText
+              text={question.set_content}
+              className="font-['Plus_Jakarta_Sans'] text-sm sm:text-base text-[#2E2E2A] leading-relaxed whitespace-pre-wrap select-text"
+            />
+          </div>
+        )}
+
         {/* Question Statement */}
-        <div className="py-6">
+        <div className="py-5">
           <FormattedQuestionText
             text={question.question_text}
             className="font-['Plus_Jakarta_Sans'] text-base sm:text-lg text-[#141413] font-medium leading-relaxed whitespace-pre-wrap select-text"
@@ -195,22 +215,24 @@ export function QuestionCard({
             </div>
           )}
 
-          {question.question_type === 'NAT' && (
+          {(question.question_type === 'NAT' || question.question_type === 'TITA') && (
             <div className="space-y-3 max-w-md">
               <span className="text-[11px] font-mono text-[#8C8C85] uppercase block mb-1">
-                Enter numerical answer:
+                {question.question_type === 'TITA' ? 'Type in the answer (TITA / Non-MCQ):' : 'Enter numerical answer:'}
               </span>
               <div className="p-4 rounded-2xl bg-[#FAF9F6] border border-[#E5E4DE] space-y-3">
                 <input
-                  type="number"
+                  type={question.question_type === 'TITA' ? "text" : "number"}
                   step="any"
                   value={selectedResponse || ''}
                   onChange={handleChangeNAT}
-                  placeholder="e.g. 14 or 42.5"
+                  placeholder={question.question_type === 'TITA' ? "e.g. 15 or 3412" : "e.g. 14 or 42.5"}
                   className="w-full px-4 py-3 bg-white border border-[#D5D5CE] focus:border-[#141413] rounded-xl font-mono text-base font-bold text-[#141413] outline-none transition-colors"
                 />
                 <span className="text-xs text-[#6E6E67] block">
-                  Use the official onscreen input. Decimal numbers and negative values are permitted.
+                  {question.question_type === 'TITA'
+                    ? 'Type the numeric value or sequence. No negative marking for TITA questions.'
+                    : 'Use the official onscreen input. Decimal numbers and negative values are permitted.'}
                 </span>
               </div>
             </div>

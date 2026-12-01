@@ -30,6 +30,19 @@ export function PracticePage() {
   const navigate = useNavigate()
   const [searchParams] = useSearchParams()
   const { currentExam } = useExam()
+  const isCat = String(currentExam?.code || '').toUpperCase().includes('CAT')
+  const availableQuestionTypes = isCat
+    ? [
+        { label: 'All Types', val: 'ALL' },
+        { label: 'MCQ Only', val: 'MCQ' },
+        { label: 'TITA (Non-MCQ)', val: 'TITA' },
+      ]
+    : [
+        { label: 'All Types', val: 'ALL' },
+        { label: 'MCQ Only', val: 'MCQ' },
+        { label: 'MSQ Only', val: 'MSQ' },
+        { label: 'NAT Only', val: 'NAT' },
+      ]
 
   const [activeTab, setActiveTab] = useState('subject') // 'subject' | 'custom' | 'history'
 
@@ -501,13 +514,8 @@ export function PracticePage() {
                 <label className="block text-xs font-bold text-[#141413] uppercase tracking-wider">
                   4. Question Type
                 </label>
-                <div className="grid grid-cols-4 gap-2">
-                  {[
-                    { label: 'All Types', val: 'ALL' },
-                    { label: 'MCQ Only', val: 'MCQ' },
-                    { label: 'MSQ Only', val: 'MSQ' },
-                    { label: 'NAT Only', val: 'NAT' },
-                  ].map((item) => (
+                <div className={`grid ${isCat ? 'grid-cols-3' : 'grid-cols-4'} gap-2`}>
+                  {availableQuestionTypes.map((item) => (
                     <button
                       key={item.val}
                       type="button"
@@ -613,25 +621,36 @@ export function PracticePage() {
                       <div className="text-[11px] font-bold text-[#141413] uppercase tracking-wider">
                         Available Distribution
                       </div>
-                      <div className="grid grid-cols-3 gap-2 text-center text-xs">
+                      <div className={`grid ${isCat ? 'grid-cols-2' : 'grid-cols-3'} gap-2 text-center text-xs`}>
                         <div className="p-2 bg-[#FAF9F6] rounded-lg border border-[#ECECE6]">
                           <div className="text-[10px] text-[#6E6E67]">MCQ</div>
                           <div className="font-mono font-bold text-[#141413] mt-0.5">
-                            {preview.breakdown.types.MCQ}
+                            {preview.breakdown.types.MCQ || 0}
                           </div>
                         </div>
-                        <div className="p-2 bg-[#FAF9F6] rounded-lg border border-[#ECECE6]">
-                          <div className="text-[10px] text-[#6E6E67]">MSQ</div>
-                          <div className="font-mono font-bold text-[#141413] mt-0.5">
-                            {preview.breakdown.types.MSQ}
+                        {isCat ? (
+                          <div className="p-2 bg-[#FAF9F6] rounded-lg border border-[#ECECE6]">
+                            <div className="text-[10px] text-[#6E6E67]">TITA</div>
+                            <div className="font-mono font-bold text-[#141413] mt-0.5">
+                              {preview.breakdown.types.TITA || 0}
+                            </div>
                           </div>
-                        </div>
-                        <div className="p-2 bg-[#FAF9F6] rounded-lg border border-[#ECECE6]">
-                          <div className="text-[10px] text-[#6E6E67]">NAT</div>
-                          <div className="font-mono font-bold text-[#141413] mt-0.5">
-                            {preview.breakdown.types.NAT}
-                          </div>
-                        </div>
+                        ) : (
+                          <>
+                            <div className="p-2 bg-[#FAF9F6] rounded-lg border border-[#ECECE6]">
+                              <div className="text-[10px] text-[#6E6E67]">MSQ</div>
+                              <div className="font-mono font-bold text-[#141413] mt-0.5">
+                                {preview.breakdown.types.MSQ || 0}
+                              </div>
+                            </div>
+                            <div className="p-2 bg-[#FAF9F6] rounded-lg border border-[#ECECE6]">
+                              <div className="text-[10px] text-[#6E6E67]">NAT</div>
+                              <div className="font-mono font-bold text-[#141413] mt-0.5">
+                                {preview.breakdown.types.NAT || 0}
+                              </div>
+                            </div>
+                          </>
+                        )}
                       </div>
                     </div>
                   )}
@@ -747,13 +766,8 @@ export function PracticePage() {
                 <label className="block text-xs font-bold text-[#141413] uppercase tracking-wider">
                   3. Question Types
                 </label>
-                <div className="grid grid-cols-4 gap-2">
-                  {[
-                    { label: 'All Types', val: 'ALL' },
-                    { label: 'MCQ Only', val: 'MCQ' },
-                    { label: 'MSQ Only', val: 'MSQ' },
-                    { label: 'NAT Only', val: 'NAT' },
-                  ].map((item) => (
+                <div className={`grid ${isCat ? 'grid-cols-3' : 'grid-cols-4'} gap-2`}>
+                  {availableQuestionTypes.map((item) => (
                     <button
                       key={item.val}
                       type="button"

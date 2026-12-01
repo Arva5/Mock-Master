@@ -1,11 +1,40 @@
 from rest_framework import serializers
-from .models import Question, PracticeSession, Bookmark
+from .models import Question, QuestionSet, PracticeSession, Bookmark
+
+
+class QuestionSetSerializer(serializers.ModelSerializer):
+    subject_name = serializers.ReadOnlyField(source='subject.name')
+    exam_code = serializers.ReadOnlyField(source='subject.exam.code')
+    question_count = serializers.IntegerField(source='questions.count', read_only=True)
+
+    class Meta:
+        model = QuestionSet
+        fields = [
+            'id',
+            'subject',
+            'subject_name',
+            'exam_code',
+            'title',
+            'content',
+            'set_type',
+            'year',
+            'slot',
+            'source',
+            'verification_status',
+            'question_count',
+            'created_at',
+            'updated_at',
+        ]
 
 
 class QuestionSerializer(serializers.ModelSerializer):
     subject_name = serializers.ReadOnlyField(source='subject.name')
     topic_name = serializers.ReadOnlyField(source='topic.name')
     exam_code = serializers.ReadOnlyField(source='subject.exam.code')
+    set_id = serializers.ReadOnlyField(source='question_set.id')
+    set_title = serializers.ReadOnlyField(source='question_set.title')
+    set_content = serializers.ReadOnlyField(source='question_set.content')
+    set_type = serializers.ReadOnlyField(source='question_set.set_type')
 
     class Meta:
         model = Question
@@ -16,6 +45,16 @@ class QuestionSerializer(serializers.ModelSerializer):
             'topic',
             'topic_name',
             'exam_code',
+            'question_set',
+            'set_id',
+            'set_title',
+            'set_content',
+            'set_type',
+            'set_order',
+            'year',
+            'slot',
+            'source',
+            'verification_status',
             'question_text',
             'question_type',
             'options',
@@ -37,6 +76,10 @@ class PracticeQuestionSerializer(serializers.ModelSerializer):
     subject_name = serializers.ReadOnlyField(source='subject.name')
     topic_name = serializers.ReadOnlyField(source='topic.name')
     exam_code = serializers.ReadOnlyField(source='subject.exam.code')
+    set_id = serializers.ReadOnlyField(source='question_set.id')
+    set_title = serializers.ReadOnlyField(source='question_set.title')
+    set_content = serializers.ReadOnlyField(source='question_set.content')
+    set_type = serializers.ReadOnlyField(source='question_set.set_type')
 
     class Meta:
         model = Question
@@ -51,6 +94,14 @@ class PracticeQuestionSerializer(serializers.ModelSerializer):
             'subject_name',
             'topic_name',
             'exam_code',
+            'set_id',
+            'set_title',
+            'set_content',
+            'set_type',
+            'set_order',
+            'year',
+            'slot',
+            'source',
         ]
 
 
@@ -99,6 +150,9 @@ class BookmarkSerializer(serializers.ModelSerializer):
     subject_id = serializers.ReadOnlyField(source='question.subject.id')
     subject_name = serializers.ReadOnlyField(source='question.subject.name')
     subject_code = serializers.ReadOnlyField(source='question.subject.code')
+    set_title = serializers.ReadOnlyField(source='question.question_set.title')
+    set_content = serializers.ReadOnlyField(source='question.question_set.content')
+    set_type = serializers.ReadOnlyField(source='question.question_set.set_type')
     topic_id = serializers.ReadOnlyField(source='question.topic.id')
     topic_name = serializers.ReadOnlyField(source='question.topic.name')
     exam_code = serializers.ReadOnlyField(source='question.subject.exam.code')
@@ -118,6 +172,9 @@ class BookmarkSerializer(serializers.ModelSerializer):
             'difficulty',
             'marks',
             'negative_marking',
+            'set_title',
+            'set_content',
+            'set_type',
             'subject_id',
             'subject_name',
             'subject_code',

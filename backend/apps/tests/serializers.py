@@ -42,6 +42,10 @@ class CandidateQuestionSerializer(serializers.ModelSerializer):
     """
     subject_name = serializers.ReadOnlyField(source='subject.name')
     topic_name = serializers.ReadOnlyField(source='topic.name')
+    set_id = serializers.ReadOnlyField(source='question_set.id')
+    set_title = serializers.ReadOnlyField(source='question_set.title')
+    set_content = serializers.ReadOnlyField(source='question_set.content')
+    set_type = serializers.ReadOnlyField(source='question_set.set_type')
 
     class Meta:
         model = Question
@@ -54,6 +58,10 @@ class CandidateQuestionSerializer(serializers.ModelSerializer):
             'negative_marking',
             'subject_name',
             'topic_name',
+            'set_id',
+            'set_title',
+            'set_content',
+            'set_type',
         ]
 
 
@@ -114,6 +122,10 @@ class EvaluatedResponseDetailSerializer(serializers.ModelSerializer):
     options = serializers.ReadOnlyField(source='question.options')
     subject_name = serializers.ReadOnlyField(source='question.subject.name')
     topic_name = serializers.ReadOnlyField(source='question.topic.name')
+    set_id = serializers.ReadOnlyField(source='question.question_set.id')
+    set_title = serializers.ReadOnlyField(source='question.question_set.title')
+    set_content = serializers.ReadOnlyField(source='question.question_set.content')
+    set_type = serializers.ReadOnlyField(source='question.question_set.set_type')
     marks_available = serializers.ReadOnlyField(source='question.marks')
     negative_marking = serializers.ReadOnlyField(source='question.negative_marking')
     candidate_answer = serializers.ReadOnlyField(source='response_data')
@@ -134,6 +146,10 @@ class EvaluatedResponseDetailSerializer(serializers.ModelSerializer):
             'topic_name',
             'marks_available',
             'negative_marking',
+            'set_id',
+            'set_title',
+            'set_content',
+            'set_type',
             'candidate_answer',
             'correct_answer',
             'explanation',

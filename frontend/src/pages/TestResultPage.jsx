@@ -497,6 +497,26 @@ export function TestResultPage() {
                 )}
               </div>
 
+              {/* Stimulus / Reading Comprehension Passage / DILR Caselet */}
+              {currentQuestion.set_content && (
+                <div className="p-4 sm:p-5 bg-[#FAF9F6] border border-[#E5E4DE] rounded-2xl max-h-[300px] overflow-y-auto">
+                  <div className="flex items-center justify-between mb-2 pb-1.5 border-b border-[#EAEAE5]">
+                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#FF4F17]">
+                      {currentQuestion.set_title || (currentQuestion.set_type === 'RC' ? 'Reading Comprehension Passage' : 'DILR Caselet')}
+                    </span>
+                    {currentQuestion.set_order && (
+                      <span className="text-[11px] font-mono text-[#7A7A73]">
+                        Question {currentQuestion.set_order} of set
+                      </span>
+                    )}
+                  </div>
+                  <FormattedQuestionText
+                    text={currentQuestion.set_content}
+                    className="font-['Plus_Jakarta_Sans'] text-xs sm:text-sm text-[#2E2E2A] leading-relaxed whitespace-pre-wrap select-text"
+                  />
+                </div>
+              )}
+
               {/* Question Text */}
               <div className="text-sm sm:text-base text-[#141413] leading-relaxed whitespace-pre-line font-medium">
                 <FormattedQuestionText text={currentQuestion.question_text} />
@@ -551,8 +571,8 @@ export function TestResultPage() {
                 </div>
               )}
 
-              {/* NAT Answer Evaluation */}
-              {currentQuestion.question_type === 'NAT' && (
+              {/* NAT / TITA Answer Evaluation */}
+              {(currentQuestion.question_type === 'NAT' || currentQuestion.question_type === 'TITA') && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4 rounded-2xl bg-[#FAF9F6] border border-[#EAEAE5] font-mono text-xs">
                   <div>
                     <span className="text-[#8C8C85] text-[10px] uppercase block">

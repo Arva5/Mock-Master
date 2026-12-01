@@ -7,7 +7,18 @@ export function ExamOverview() {
   const subjects = currentExam.subjects || []
 
   const totalAttempted = subjects.filter((s) => s.attempted > 0).length
-  const preparationPercent = Math.round((totalAttempted / subjects.length) * 100)
+  const preparationPercent = subjects.length > 0 ? Math.round((totalAttempted / subjects.length) * 100) : 0
+
+  const specs = currentExam.specs || {
+    questionCount: '65 Qs',
+    questionBreakdown: '10 GA + 55 CS',
+    duration: '180 Mins',
+    durationNote: '3.0 Hours Timed',
+    maxMarks: '100',
+    maxMarksNote: 'Full Scaled Score',
+    negativeRule: '1/3rd & 2/3rd',
+    negativeRuleNote: 'No penalty on NAT',
+  }
 
   return (
     <section className="space-y-6">
@@ -51,9 +62,9 @@ export function ExamOverview() {
                   Question Count
                 </span>
                 <span className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold text-[#141413] mt-1 block">
-                  65 Qs
+                  {specs.questionCount}
                 </span>
-                <span className="text-[11px] text-[#7A7A73]">10 GA + 55 CS</span>
+                <span className="text-[11px] text-[#7A7A73]">{specs.questionBreakdown}</span>
               </div>
 
               <div>
@@ -61,9 +72,9 @@ export function ExamOverview() {
                   Total Duration
                 </span>
                 <span className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold text-[#141413] mt-1 block">
-                  180 Mins
+                  {specs.duration}
                 </span>
-                <span className="text-[11px] text-[#7A7A73]">3.0 Hours Timed</span>
+                <span className="text-[11px] text-[#7A7A73]">{specs.durationNote}</span>
               </div>
 
               <div>
@@ -71,9 +82,9 @@ export function ExamOverview() {
                   Maximum Marks
                 </span>
                 <span className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold text-[#141413] mt-1 block">
-                  100
+                  {specs.maxMarks}
                 </span>
-                <span className="text-[11px] text-[#7A7A73]">Full Scaled Score</span>
+                <span className="text-[11px] text-[#7A7A73]">{specs.maxMarksNote}</span>
               </div>
 
               <div>
@@ -81,9 +92,9 @@ export function ExamOverview() {
                   Negative Rule
                 </span>
                 <span className="font-['Space_Grotesk'] text-xl sm:text-2xl font-bold text-[#141413] mt-1 block">
-                  1/3rd &amp; 2/3rd
+                  {specs.negativeRule}
                 </span>
-                <span className="text-[11px] text-[#7A7A73]">No penalty on NAT</span>
+                <span className="text-[11px] text-[#7A7A73]">{specs.negativeRuleNote}</span>
               </div>
             </div>
           </div>

@@ -2,6 +2,7 @@ from decimal import Decimal
 from django.utils import timezone
 from django.shortcuts import get_object_or_404
 from django.db import transaction
+from django.db.models import Q
 from rest_framework import generics, status
 from rest_framework.views import APIView
 from rest_framework.response import Response
@@ -34,11 +35,116 @@ STANDARD_GATE_INSTRUCTIONS = [
     "The examination auto-submits when the countdown reaches 00:00:00."
 ]
 
+STANDARD_CAT_INSTRUCTIONS = [
+    "Total examination duration is 120 minutes across 3 sections: VARC (40 min), DILR (40 min), and QA (40 min).",
+    "The test contains 66 questions: 24 in VARC, 20 in DILR, and 22 in QA, totaling 198 marks.",
+    "Multiple Choice Questions (MCQ) carry +3 marks for correct responses and -1 mark penalty for incorrect responses.",
+    "Type In The Answer (TITA / Non-MCQ) questions carry +3 marks for correct responses with NO negative marking penalty.",
+    "Reading Comprehension (RC) passages and DILR caselets are linked with complete sets of questions sharing the same stimulus.",
+    "On-screen virtual scientific calculator is accessible during Quantitative Ability and DILR sections.",
+    "Questions can be navigated freely; use 'Save & Next' to record choices and 'Clear Response' to reset.",
+    "The examination auto-submits upon completion of time or candidate submission."
+]
 
-def ensure_mock_test(exam, test_id, title=None, duration_mins=180, total_questions=65, total_marks=100.0, test_type='Full-Length', difficulty='Moderate to Hard', overview='', marking_scheme=''):
+
+def select_cat_flt_questions(exam, seed=1):
+    """
+    Selects 66 questions for CAT Full-Length Mock Test with mixed-year distribution:
+    - VARC: 24 questions (4 complete RC sets of 4 questions each = 16 Qs, plus 8 standalone VA questions)
+    - DILR: 20 questions (4 complete DILR sets of 5 questions each = 20 Qs)
+    - QA: 22 questions across imported years and slots
+    Preserves complete sets without separating linked questions.
+    """
+    from apps.questions.models import QuestionSet
+
+    varc_subj = exam.subjects.filter(code='VARC').first()
+    dilr_subj = exam.subjects.filter(code='DILR').first()
+    qa_subj = exam.subjects.filter(code='QA').first()
+
+    # 1. VARC RC Sets (4 sets * 4 Qs = 16 Qs)
+    rc_sets = list(QuestionSet.objects.filter(subject=varc_subj, set_type='RC').order_by('year', 'slot', 'id'))
+    rc_sets_4 = [s for s in rc_sets if s.questions.count() == 4] or rc_sets
+
+    step_rc = max(1, len(rc_sets_4) // 4)
+    chosen_rc = []
+    for i in range(4):
+        candidate = rc_sets_4[(seed * 2 + i * step_rc) % len(rc_sets_4)]
+        if candidate not in chosen_rc:
+            chosen_rc.append(candidate)
+    for s in rc_sets_4:
+        if len(chosen_rc) >= 4:
+            break
+        if s not in chosen_rc:
+            chosen_rc.append(s)
+
+    varc_qs = []
+    for s in chosen_rc:
+        varc_qs.extend(list(s.questions.filter(is_active=True).order_by('set_order', 'id')))
+
+    needed_va = max(0, 24 - len(varc_qs))
+    va_pool = list(Question.objects.filter(subject=varc_subj, question_set__isnull=True, is_active=True).order_by('year', 'slot', 'id'))
+    if va_pool:
+        va_offset = (seed * 8) % len(va_pool)
+        va_selected = va_pool[va_offset:va_offset+needed_va]
+        if len(va_selected) < needed_va:
+            va_selected += va_pool[:needed_va - len(va_selected)]
+        varc_qs.extend(va_selected)
+
+    # 2. DILR Sets (4 sets of 5 Qs = 20 Qs)
+    dilr_sets = [s for s in QuestionSet.objects.filter(subject=dilr_subj, set_type='DILR').order_by('year', 'slot', 'id') if s.questions.count() == 5]
+    if len(dilr_sets) < 4:
+        dilr_sets = list(QuestionSet.objects.filter(subject=dilr_subj, set_type='DILR').order_by('year', 'slot', 'id'))
+
+    step_dilr = max(1, len(dilr_sets) // 4)
+    chosen_dilr = []
+    for i in range(4):
+        candidate = dilr_sets[(seed * 3 + i * step_dilr) % len(dilr_sets)]
+        if candidate not in chosen_dilr:
+            chosen_dilr.append(candidate)
+    for s in dilr_sets:
+        if len(chosen_dilr) >= 4:
+            break
+        if s not in chosen_dilr:
+            chosen_dilr.append(s)
+
+    dilr_qs = []
+    for s in chosen_dilr:
+        dilr_qs.extend(list(s.questions.filter(is_active=True).order_by('set_order', 'id')))
+
+    needed_dilr = max(0, 20 - len(dilr_qs))
+    if needed_dilr > 0:
+        extra_dilr = list(Question.objects.filter(subject=dilr_subj, is_active=True).exclude(id__in=[q.id for q in dilr_qs])[:needed_dilr])
+        dilr_qs.extend(extra_dilr)
+    elif len(dilr_qs) > 20:
+        dilr_qs = dilr_qs[:20]
+
+    # 3. QA Questions (target 22)
+    needed_qa = max(0, 66 - len(varc_qs) - len(dilr_qs))
+    qa_pool = list(Question.objects.filter(subject=qa_subj, is_active=True).order_by('year', 'slot', 'id'))
+    qa_offset = (seed * 22) % len(qa_pool) if qa_pool else 0
+    qa_selected = qa_pool[qa_offset:qa_offset+needed_qa]
+    if len(qa_selected) < needed_qa and qa_pool:
+        qa_selected += qa_pool[:needed_qa - len(qa_selected)]
+
+    all_qs = varc_qs + dilr_qs + qa_selected
+    return all_qs
+
+
+def ensure_mock_test(exam, test_id, title=None, duration_mins=None, total_questions=None, total_marks=None, test_type='Full-Length', difficulty='Moderate to Hard', overview='', marking_scheme=''):
     """
     Retrieves or initializes a MockTest in the database, associating questions from the Question Bank.
     """
+    is_cat = (exam.code == 'CAT')
+    default_duration = 120 if is_cat else 180
+    default_questions = 66 if is_cat else 65
+    default_marks = Decimal("198.00") if is_cat else Decimal("100.00")
+    default_instructions = STANDARD_CAT_INSTRUCTIONS if is_cat else STANDARD_GATE_INSTRUCTIONS
+    default_marking = "MCQ: +3.00 / -1.00. Non-MCQ (TITA): +3.00 / 0.00." if is_cat else "MCQ 1-Mark: +1.00 / -0.33. MCQ 2-Mark: +2.00 / -0.66. NAT/MSQ carry no negative penalty."
+
+    final_duration = duration_mins if duration_mins is not None else default_duration
+    final_questions = total_questions if total_questions is not None else default_questions
+    final_marks = Decimal(str(total_marks)) if total_marks is not None else default_marks
+
     test = MockTest.objects.filter(test_id=test_id).first()
     if not test:
         test = MockTest.objects.create(
@@ -46,39 +152,52 @@ def ensure_mock_test(exam, test_id, title=None, duration_mins=180, total_questio
             test_id=test_id,
             title=title or f"{exam.code} Mock Examination ({test_id})",
             test_type=test_type,
-            duration_mins=duration_mins,
-            total_questions=total_questions,
-            total_marks=Decimal(str(total_marks)),
+            duration_mins=final_duration,
+            total_questions=final_questions,
+            total_marks=final_marks,
             difficulty=difficulty,
             overview=overview or f"Standardized {test_type} examination aligned with {exam.code} benchmarks.",
-            marking_scheme=marking_scheme or "MCQ 1-Mark: +1.00 / -0.33. MCQ 2-Mark: +2.00 / -0.66. NAT/MSQ carry no negative penalty.",
-            instructions=STANDARD_GATE_INSTRUCTIONS,
+            marking_scheme=marking_scheme or default_marking,
+            instructions=default_instructions,
             is_active=True
         )
 
     # Ensure test has target number of questions linked from available active questions
-    target_count = test.total_questions if test.total_questions else total_questions
-    if test.test_type == 'Full-Length' and ('FLT' in test.test_id or test_id.startswith('GATE-FLT')):
-        target_count = max(target_count, 65)
+    if is_cat:
+        if test.test_type == 'Full-Length':
+            target_count = 66
+            current_count = test.questions.count()
+            if current_count < target_count:
+                seed = sum(ord(c) for c in test_id)
+                cat_questions = select_cat_flt_questions(exam, seed=seed)
+                if cat_questions:
+                    test.questions.set(cat_questions)
+                    test.total_questions = len(cat_questions)
+                    test.total_marks = Decimal("198.00")
+                    test.save(update_fields=['total_questions', 'total_marks'])
+    else:
+        target_count = test.total_questions if test.total_questions else final_questions
+        if test.test_type == 'Full-Length' and ('FLT' in test.test_id or test_id.startswith('GATE-FLT')):
+            target_count = max(target_count, 65)
 
-    current_count = test.questions.count()
-    if current_count < target_count:
-        existing_ids = set(test.questions.values_list('id', flat=True))
-        needed = target_count - current_count
-        additional_qs = list(
-            Question.objects.filter(subject__exam=exam, is_active=True)
-            .exclude(id__in=existing_ids)[:needed]
-        )
-        if additional_qs:
-            test.questions.add(*additional_qs)
-            test.total_questions = test.questions.count()
-            test.save(update_fields=['total_questions'])
-        elif current_count > 0 and test.total_questions != current_count:
+        current_count = test.questions.count()
+        if current_count < target_count:
+            existing_ids = set(test.questions.values_list('id', flat=True))
+            needed = target_count - current_count
+            additional_qs = list(
+                Question.objects.filter(subject__exam=exam, is_active=True)
+                .exclude(id__in=existing_ids)[:needed]
+            )
+            if additional_qs:
+                test.questions.add(*additional_qs)
+                test.total_questions = test.questions.count()
+                test.save(update_fields=['total_questions'])
+            elif current_count > 0 and test.total_questions != current_count:
+                test.total_questions = current_count
+                test.save(update_fields=['total_questions'])
+        elif test.total_questions != current_count:
             test.total_questions = current_count
             test.save(update_fields=['total_questions'])
-    elif test.total_questions != current_count:
-        test.total_questions = current_count
-        test.save(update_fields=['total_questions'])
 
     return test
 
@@ -88,18 +207,37 @@ class MockTestListView(generics.ListAPIView):
     List all active mock tests, optionally filtered by exam.
     GET /api/tests/
     GET /api/tests/?exam=GATE-CSE
+    GET /api/tests/?exam=CAT
     """
     permission_classes = [AllowAny]
     serializer_class = MockTestSerializer
 
     def get_queryset(self):
-        queryset = MockTest.objects.filter(is_active=True)
         exam_param = self.request.query_params.get('exam')
+        if exam_param and 'CAT' in str(exam_param).upper():
+            cat_exam = Exam.objects.filter(code='CAT').first()
+            if cat_exam:
+                for i in range(1, 5):
+                    tid = f"CAT-FLT-0{i}"
+                    ensure_mock_test(
+                        exam=cat_exam,
+                        test_id=tid,
+                        title=f"CAT Full-Length Mock Test {i:02d}",
+                        duration_mins=120,
+                        total_questions=66,
+                        total_marks=198.0,
+                        test_type='Full-Length',
+                        difficulty='Competitive CAT Standard',
+                        overview=f"Comprehensive full-length CAT mock test #{i} calibrated across VARC, DILR, and QA disciplines with mixed-year questions."
+                    )
+
+        queryset = MockTest.objects.filter(is_active=True)
         if exam_param:
             if str(exam_param).isdigit():
                 queryset = queryset.filter(exam_id=int(exam_param))
             else:
-                queryset = queryset.filter(exam__code__iexact=exam_param)
+                norm = exam_param.strip().replace(' ', '-')
+                queryset = queryset.filter(Q(exam__code__iexact=exam_param) | Q(exam__code__iexact=norm))
         return queryset.order_by('test_id')
 
 
@@ -160,9 +298,12 @@ class StartTestAttemptView(APIView):
             )
 
         # Resolve or create test
+        is_cat = (exam.code == 'CAT')
+        default_dur = 120 if is_cat else 180
+        default_cnt = 66 if is_cat else 65
         custom_title = request.data.get('title')
-        custom_duration = int(request.data.get('duration_mins', 180))
-        custom_qs_count = int(request.data.get('total_questions', 65))
+        custom_duration = int(request.data.get('duration_mins', default_dur))
+        custom_qs_count = int(request.data.get('total_questions', default_cnt))
         custom_type = request.data.get('test_type', 'Full-Length')
         custom_difficulty = request.data.get('difficulty', 'Moderate to Hard')
 

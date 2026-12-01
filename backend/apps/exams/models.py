@@ -57,6 +57,11 @@ class Exam(models.Model):
     def total_subjects(self):
         return self.subjects.count()
 
+    @property
+    def total_questions(self):
+        from apps.questions.models import Question
+        return Question.objects.filter(subject__exam=self, is_active=True).count()
+
 
 class Subject(models.Model):
     """

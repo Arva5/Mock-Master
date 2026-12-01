@@ -21,5 +21,5 @@ class ExamSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Exam
-        fields = ['id', 'name', 'code', 'description', 'is_active', 'total_subjects', 'subjects', 'created_at']
+        fields = ['id', 'name', 'code', 'description', 'is_active', 'total_subjects', 'total_questions', 'subjects', 'created_at']
 

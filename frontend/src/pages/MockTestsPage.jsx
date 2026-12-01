@@ -12,7 +12,7 @@ import {
   History,
 } from 'lucide-react'
 import { useExam } from '../context/ExamContext'
-import { fetchMockTests } from '../services/api'
+import { fetchMockTests, fetchExamSubjects } from '../services/api'
 import { TestCard } from '../components/mockTests/TestCard'
 import { TestFilters } from '../components/mockTests/TestFilters'
 import { TestDetailsModal } from '../components/mockTests/TestDetailsModal'
@@ -22,7 +22,7 @@ export function MockTestsPage() {
   const navigate = useNavigate()
   const { currentExam } = useExam()
   const initialTests = currentExam.mockTests || []
-  const subjects = currentExam.subjects || []
+  const [subjectsList, setSubjectsList] = useState(currentExam.subjects || [])
 
   // Dynamic test list state allowing candidates to add newly generated custom tests
   const [testsList, setTestsList] = useState(initialTests)
@@ -36,27 +36,56 @@ export function MockTestsPage() {
     let isMounted = true
     const examCode = currentExam?.code || 'GATE-CSE'
 
+    fetchExamSubjects(examCode)
+      .then((data) => {
+        if (!isMounted) return
+        const list = Array.isArray(data) ? data : data.results || []
+        if (list.length > 0) setSubjectsList(list)
+      })
+      .catch(() => {})
+
     fetchMockTests(examCode)
       .then((backendTests) => {
         if (!isMounted || !Array.isArray(backendTests) || backendTests.length === 0) return
 
         setTestsList((prevList) => {
           const backendMap = new Map(backendTests.map((bt) => [bt.test_id, bt]))
-          return prevList.map((test) => {
-            const testId = test.id || test.test_id
-            const backendTest = backendMap.get(testId)
-            if (backendTest) {
-              const actualQuestions = backendTest.total_questions ?? backendTest.questions
-              return {
-                ...test,
-                total_questions: actualQuestions,
-                questions: actualQuestions,
-                totalMarks: Number(backendTest.total_marks) || test.totalMarks,
-                durationMins: backendTest.duration_mins || test.durationMins,
-              }
+
+          const formattedBackend = backendTests.map((bt) => {
+            const existing =
+              prevList.find((p) => (p.id || p.test_id) === bt.test_id) ||
+              (initialTests || []).find((t) => (t.id || t.test_id) === bt.test_id)
+            const actualQuestions =
+              bt.total_questions ?? bt.questions ?? (bt.test_type === 'Full-Length' ? (examCode === 'CAT' ? 66 : 65) : 30)
+
+            return {
+              id: bt.test_id,
+              test_id: bt.test_id,
+              title: bt.title,
+              type: bt.test_type || 'Full-Length',
+              questions: actualQuestions,
+              total_questions: actualQuestions,
+              durationMins: bt.duration_mins || (examCode === 'CAT' ? 120 : 180),
+              totalMarks: Number(bt.total_marks) || (examCode === 'CAT' ? 198 : 100),
+              difficulty: bt.difficulty || 'Moderate to Hard',
+              attemptsCount: existing?.attemptsCount || 0,
+              isAttempted: existing?.isAttempted || false,
+              score: existing?.score || null,
+              overview: bt.overview || '',
+              markingScheme: bt.marking_scheme || '',
+              instructions: bt.instructions || [],
+              ...existing,
+              id: bt.test_id,
+              test_id: bt.test_id,
+              total_questions: actualQuestions,
+              questions: actualQuestions,
+              totalMarks: Number(bt.total_marks) || (examCode === 'CAT' ? 198 : 100),
+              durationMins: bt.duration_mins || (examCode === 'CAT' ? 120 : 180),
             }
-            return test
           })
+
+          const customTests = prevList.filter((p) => p.type === 'Custom' && !backendMap.has(p.id || p.test_id))
+          return [...customTests, ...formattedBackend]
         })
       })
       .catch((err) => {
@@ -254,7 +283,8 @@ export function MockTestsPage() {
       {/* 3. Custom Mock Configurator Panel */}
       {showConfigurator && (
         <CustomMockConfigurator
-          subjects={subjects}
+          subjects={subjectsList}
+          examCode={currentExam?.code}
           onCustomMockCreated={handleCustomMockCreated}
         />
       )}

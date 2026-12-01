@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { Sliders, Check, Plus, Sparkles } from 'lucide-react'
 
-export function CustomMockConfigurator({ subjects = [], onCustomMockCreated }) {
-  const [questionCount, setQuestionCount] = useState(35)
-  const [durationMins, setDurationMins] = useState(90)
+export function CustomMockConfigurator({ subjects = [], examCode = 'GATE-CSE', onCustomMockCreated }) {
+  const isCat = String(examCode).toUpperCase().includes('CAT')
+  const [questionCount, setQuestionCount] = useState(isCat ? 30 : 35)
+  const [durationMins, setDurationMins] = useState(isCat ? 60 : 90)
   const [difficulty, setDifficulty] = useState('Standard Competitive')
   const [selectedSubjects, setSelectedSubjects] = useState(
     subjects.map((s) => s.name)
@@ -29,12 +30,16 @@ export function CustomMockConfigurator({ subjects = [], onCustomMockCreated }) {
   }
 
   const handleGenerate = () => {
-    const calculatedMarks = questionCount <= 25 ? questionCount * 1.5 : questionCount <= 35 ? 50 : 100
+    const calculatedMarks = isCat
+      ? Number(questionCount) * 3
+      : questionCount <= 25 ? questionCount * 1.5 : questionCount <= 35 ? 50 : 100
+    const prefix = isCat ? 'CAT' : 'GATE'
     const newCustomTest = {
-      id: `GATE-CST-${String(Math.floor(Math.random() * 900) + 100)}`,
+      id: `${prefix}-CST-${String(Math.floor(Math.random() * 900) + 100)}`,
       title: `Custom ${selectedSubjects.length === subjects.length ? 'Full-Syllabus' : 'Targeted'} Mock (${questionCount} Qs)`,
       type: 'Custom',
       questions: Number(questionCount),
+      total_questions: Number(questionCount),
       durationMins: Number(durationMins),
       totalMarks: calculatedMarks,
       difficulty: difficulty,
@@ -42,11 +47,13 @@ export function CustomMockConfigurator({ subjects = [], onCustomMockCreated }) {
       isAttempted: false,
       subjectsSelected: selectedSubjects,
       overview: `Custom mock test configured by candidate with ${questionCount} questions across ${selectedSubjects.length} selected subjects. Timed for ${durationMins} minutes.`,
-      markingScheme: 'Standard official marking scheme adapted to customized test duration (+1/+2 marks, -33% negative marking on single choice options).',
+      markingScheme: isCat
+        ? 'CAT official marking: +3.00 for correct MCQ (-1.00 penalty), +3.00 for correct TITA (zero penalty).'
+        : 'Standard official marking scheme adapted to customized test duration (+1/+2 marks, -33% negative marking on single choice options).',
       instructions: [
         `Custom session duration is ${durationMins} minutes for ${questionCount} questions.`,
         `Question distribution reflects your selected ${selectedSubjects.length} syllabus disciplines.`,
-        'TCS iON virtual scientific calculator enabled.',
+        isCat ? 'On-screen virtual scientific calculator accessible during DILR and QA sections.' : 'TCS iON virtual scientific calculator enabled.',
         'Immediate performance analytics and answer keys accessible upon completion.',
       ],
     }

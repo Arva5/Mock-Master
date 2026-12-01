@@ -1,4 +1,5 @@
 from django.shortcuts import get_object_or_404
+from django.db.models import Q
 from rest_framework import generics, status
 from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
@@ -51,7 +52,8 @@ class SubjectListView(generics.ListAPIView):
             if str(exam_param).isdigit():
                 queryset = queryset.filter(exam_id=int(exam_param))
             else:
-                queryset = queryset.filter(exam__code__iexact=exam_param)
+                norm = exam_param.strip().replace(' ', '-')
+                queryset = queryset.filter(Q(exam__code__iexact=exam_param) | Q(exam__code__iexact=norm))
         return queryset.order_by('order', 'name')
 
 

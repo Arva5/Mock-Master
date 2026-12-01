@@ -2,7 +2,7 @@ import json
 from decimal import Decimal
 from django import forms
 from django.contrib import admin
-from .models import Question, QuestionType, PracticeSession, Bookmark
+from .models import Question, QuestionType, QuestionSet, PracticeSession, Bookmark
 
 
 class LenientJSONFormField(forms.CharField):
@@ -187,6 +187,14 @@ class BookmarkAdmin(admin.ModelAdmin):
     @admin.display(description='Difficulty')
     def get_difficulty(self, obj):
         return obj.question.difficulty if obj.question else '-'
+
+
+@admin.register(QuestionSet)
+class QuestionSetAdmin(admin.ModelAdmin):
+    list_display = ('id', 'title', 'set_type', 'subject', 'year', 'slot', 'verification_status', 'created_at')
+    list_filter = ('set_type', 'subject__exam', 'year', 'slot', 'verification_status')
+    search_fields = ('title', 'content', 'source')
+    readonly_fields = ('created_at', 'updated_at')
 
 
 @admin.register(PracticeSession)

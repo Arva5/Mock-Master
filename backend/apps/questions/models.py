@@ -11,7 +11,9 @@ __all__ = [
     'Subject',
     'Topic',
     'QuestionType',
+    'VerificationStatus',
     'DifficultyLevel',
+    'QuestionSet',
     'Question',
     'PracticeSession',
     'Bookmark',
@@ -22,6 +24,13 @@ class QuestionType(models.TextChoices):
     MCQ = 'MCQ', 'Multiple Choice Question (MCQ)'
     MSQ = 'MSQ', 'Multiple Select Question (MSQ)'
     NAT = 'NAT', 'Numerical Answer Type (NAT)'
+    TITA = 'TITA', 'Type In The Answer (TITA)'
+
+
+class VerificationStatus(models.TextChoices):
+    VERIFIED = 'VERIFIED', 'Verified'
+    PENDING_REVIEW = 'PENDING_REVIEW', 'Pending Review'
+    FLAGGED = 'FLAGGED', 'Flagged'
 
 
 class DifficultyLevel(models.TextChoices):
@@ -63,12 +72,75 @@ def extract_option_identifiers(options):
     return keys, values
 
 
+class QuestionSet(models.Model):
+    """
+    Groups linked questions sharing a stimulus, such as Reading Comprehension (RC)
+    passages or Data Interpretation & Logical Reasoning (DILR) caselets/tables.
+    """
+    subject = models.ForeignKey(
+        Subject,
+        on_delete=models.CASCADE,
+        related_name="question_sets",
+        help_text="Associated subject discipline."
+    )
+    title = models.CharField(
+        max_length=255,
+        blank=True,
+        default="",
+        help_text="Title or label for this set (e.g. Reading Comprehension 1, DILR Caselet 2)."
+    )
+    content = models.TextField(
+        help_text="Passage text, data table, graph description, or caselet context."
+    )
+    set_type = models.CharField(
+        max_length=50,
+        default="GENERAL",
+        help_text="Type of set: RC, DILR, CASELET, etc."
+    )
+    year = models.PositiveIntegerField(
+        null=True,
+        blank=True,
+        db_index=True,
+        help_text="Exam year (e.g. 2023, 2024, 2025)."
+    )
+    slot = models.PositiveIntegerField(
+        null=True,
+        blank=True,
+        db_index=True,
+        help_text="Exam session slot (e.g. 1, 2, 3)."
+    )
+    source = models.CharField(
+        max_length=150,
+        blank=True,
+        default="",
+        help_text="Source identifier (e.g. CAT 2024 Slot 1)."
+    )
+    verification_status = models.CharField(
+        max_length=30,
+        choices=VerificationStatus.choices,
+        default=VerificationStatus.VERIFIED,
+        blank=True,
+        db_index=True
+    )
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = "Question Set"
+        verbose_name_plural = "Question Sets"
+        ordering = ["year", "slot", "id"]
+
+    def __str__(self):
+        return f"[{self.set_type}] {self.title or f'Set #{self.id}'} ({self.source})"
+
+
 class Question(models.Model):
     """
     Question Bank Model supporting multiple examination patterns:
     - MCQ: Multiple Choice Question (single correct answer)
     - MSQ: Multiple Select Question (one or more correct answers)
     - NAT: Numerical Answer Type (numerical value or acceptable range)
+    - TITA: Type In The Answer / Non-MCQ (string or numerical entry)
     """
     subject = models.ForeignKey(
         Subject,
@@ -84,6 +156,19 @@ class Question(models.Model):
         related_name="questions",
         help_text="Associated topic within the subject (optional)."
     )
+    question_set = models.ForeignKey(
+        QuestionSet,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="questions",
+        help_text="Linked stimulus set or reading comprehension passage."
+    )
+    set_order = models.PositiveIntegerField(
+        default=1,
+        blank=True,
+        help_text="Sequence order of the question within the QuestionSet."
+    )
     question_text = models.TextField(
         help_text="Full question text or problem statement."
     )
@@ -92,7 +177,7 @@ class Question(models.Model):
         choices=QuestionType.choices,
         default=QuestionType.MCQ,
         db_index=True,
-        help_text="Type of question: MCQ, MSQ, or NAT."
+        help_text="Type of question: MCQ, MSQ, NAT, or TITA."
     )
     options = models.JSONField(
         default=list,
@@ -138,6 +223,32 @@ class Question(models.Model):
         default=True,
         db_index=True,
         help_text="Designates whether this question is active in question bank."
+    )
+    year = models.PositiveIntegerField(
+        null=True,
+        blank=True,
+        db_index=True,
+        help_text="Examination year."
+    )
+    slot = models.PositiveIntegerField(
+        null=True,
+        blank=True,
+        db_index=True,
+        help_text="Examination slot."
+    )
+    source = models.CharField(
+        max_length=150,
+        blank=True,
+        default="",
+        help_text="Source citation / exam paper."
+    )
+    verification_status = models.CharField(
+        max_length=30,
+        choices=VerificationStatus.choices,
+        default=VerificationStatus.VERIFIED,
+        blank=True,
+        db_index=True,
+        help_text="Answer key and question verification status."
     )
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
@@ -237,10 +348,21 @@ class Question(models.Model):
         # 5. Question Type specific validation
         if self.question_type == QuestionType.NAT:
             self._validate_nat()
+        elif self.question_type == QuestionType.TITA:
+            self._validate_tita()
         elif self.question_type == QuestionType.MCQ:
             self._validate_mcq()
         elif self.question_type == QuestionType.MSQ:
             self._validate_msq()
+
+    def _validate_tita(self):
+        # TITA (Type In The Answer / Non-MCQ) questions cannot have options
+        self.options = []
+        if self.correct_answer is None or str(self.correct_answer).strip() == "":
+            raise ValidationError({'correct_answer': 'Correct answer is required for TITA questions.'})
+        # For TITA, negative marking is always 0
+        if self.negative_marking is None or self.negative_marking != Decimal("0.00"):
+            self.negative_marking = Decimal("0.00")
 
     def _validate_nat(self):
         # NAT questions must not have options

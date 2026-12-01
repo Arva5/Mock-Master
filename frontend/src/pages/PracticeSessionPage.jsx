@@ -482,6 +482,26 @@ export function PracticeSessionPage() {
           </div>
         </div>
 
+        {/* Stimulus / Reading Comprehension Passage / DILR Caselet */}
+        {currentQ.set_content && (
+          <div className="p-5 sm:p-6 bg-[#FAF9F6] border border-[#E5E4DE] rounded-2xl max-h-[380px] overflow-y-auto">
+            <div className="flex items-center justify-between mb-3 pb-2 border-b border-[#EAEAE5]">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#FF4F17]">
+                {currentQ.set_title || (currentQ.set_type === 'RC' ? 'Reading Comprehension Passage' : 'Data Interpretation & Logical Reasoning Caselet')}
+              </span>
+              {currentQ.set_order && (
+                <span className="text-xs font-mono text-[#7A7A73]">
+                  Question {currentQ.set_order} of set
+                </span>
+              )}
+            </div>
+            <FormattedQuestionText
+              text={currentQ.set_content}
+              className="font-['Plus_Jakarta_Sans'] text-sm sm:text-base text-[#2E2E2A] leading-relaxed whitespace-pre-wrap select-text"
+            />
+          </div>
+        )}
+
         {/* Question Text */}
         <div className="text-base sm:text-lg text-[#141413] leading-relaxed whitespace-pre-line font-serif font-normal">
           <FormattedQuestionText text={currentQ.question_text} />
@@ -605,11 +625,11 @@ export function PracticeSessionPage() {
             </div>
           )}
 
-          {/* NAT Numeric Input */}
-          {currentQ.question_type === 'NAT' && (
+          {/* NAT / TITA Input */}
+          {(currentQ.question_type === 'NAT' || currentQ.question_type === 'TITA') && (
             <div className="space-y-3 max-w-md">
               <label className="block text-xs font-mono font-bold text-[#6E6E67] uppercase tracking-wider">
-                Enter Numerical Answer:
+                {currentQ.question_type === 'TITA' ? 'Enter Type In The Answer (TITA):' : 'Enter Numerical Answer:'}
               </label>
               <div className="flex items-center gap-3">
                 <input
@@ -617,12 +637,14 @@ export function PracticeSessionPage() {
                   disabled={isEvaluated}
                   value={currentResponse !== undefined ? currentResponse : ''}
                   onChange={(e) => handleNATChange(e.target.value)}
-                  placeholder="e.g. 42 or 3.14"
+                  placeholder={currentQ.question_type === 'TITA' ? "e.g. 15 or 3412" : "e.g. 42 or 3.14"}
                   className="flex-1 px-4 py-3 bg-[#FAF9F6] border border-[#E7E7E3] focus:border-[#141413] focus:outline-none rounded-xl font-mono text-sm text-[#141413]"
                 />
               </div>
               <div className="text-[11px] text-[#6E6E67]">
-                Numerical answers may be exact integers or decimal numbers within an accepted range.
+                {currentQ.question_type === 'TITA'
+                  ? 'Type the numerical value or sequence. Non-MCQ / TITA questions carry no negative marking.'
+                  : 'Numerical answers may be exact integers or decimal numbers within an accepted range.'}
               </div>
             </div>
           )}

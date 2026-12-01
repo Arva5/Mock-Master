@@ -1,5 +1,11 @@
 const API_BASE = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
+export async function fetchExams() {
+  const res = await fetch(`${API_BASE}/api/exams/`)
+  if (!res.ok) throw new Error(`Failed to fetch exams: ${res.statusText}`)
+  return res.json()
+}
+
 export async function fetchMockTests(examCode = 'GATE-CSE') {
   const res = await fetch(`${API_BASE}/api/tests/?exam=${encodeURIComponent(examCode)}`)
   if (!res.ok) throw new Error(`Failed to fetch mock tests: ${res.statusText}`)

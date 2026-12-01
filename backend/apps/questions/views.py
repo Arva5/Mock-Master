@@ -165,7 +165,8 @@ def filter_practice_questions(exam_code='GATE-CSE', subjects=None, topics=None, 
     )
 
     if exam_code:
-        queryset = queryset.filter(subject__exam__code__iexact=exam_code)
+        norm_code = exam_code.strip().replace(' ', '-')
+        queryset = queryset.filter(Q(subject__exam__code__iexact=exam_code) | Q(subject__exam__code__iexact=norm_code))
 
     if subjects:
         if isinstance(subjects, str):
@@ -246,6 +247,7 @@ class PracticePreviewView(APIView):
         mcq_count = queryset.filter(question_type=QuestionType.MCQ).count()
         msq_count = queryset.filter(question_type=QuestionType.MSQ).count()
         nat_count = queryset.filter(question_type=QuestionType.NAT).count()
+        tita_count = queryset.filter(question_type=QuestionType.TITA).count()
 
         easy_count = queryset.filter(difficulty=DifficultyLevel.EASY).count()
         med_count = queryset.filter(difficulty=DifficultyLevel.MEDIUM).count()
@@ -260,6 +262,7 @@ class PracticePreviewView(APIView):
                     'MCQ': mcq_count,
                     'MSQ': msq_count,
                     'NAT': nat_count,
+                    'TITA': tita_count,
                 },
                 'difficulty': {
                     'EASY': easy_count,

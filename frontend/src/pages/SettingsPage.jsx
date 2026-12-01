@@ -114,7 +114,7 @@ export function SettingsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
             {availableExams.map((exam) => {
-              const isSelected = currentExam.id === exam.id
+              const isSelected = currentExam.id === exam.id || currentExam.code === exam.code
               return (
                 <button
                   key={exam.id}

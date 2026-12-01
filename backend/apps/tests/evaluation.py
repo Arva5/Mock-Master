@@ -201,6 +201,46 @@ def evaluate_nat(question, response_data):
         return False, Decimal("0.00"), neg
 
 
+def evaluate_tita(question, response_data):
+    """
+    Evaluates CAT TITA (Type In The Answer / Non-MCQ) question.
+    Candidate enters a numerical value (e.g. 15, 31) or string (e.g. 4123).
+    Full marks (e.g. +3.00) awarded for matching answer; zero negative marking.
+    Returns: (is_correct, marks_awarded, negative_applied)
+    """
+    if response_data is None:
+        return None, Decimal("0.00"), Decimal("0.00")
+
+    cand_str = str(response_data).strip()
+    if not cand_str:
+        return None, Decimal("0.00"), Decimal("0.00")
+
+    corr = question.correct_answer
+    is_correct = False
+
+    # 1. Numerical equivalence check (e.g. 15 == 15.0 or tolerance)
+    cand_float, cand_dec = parse_numerical_value(cand_str)
+    if cand_float is not None:
+        corr_float, corr_dec = parse_numerical_value(corr)
+        if corr_float is not None:
+            if cand_dec is not None and corr_dec is not None and cand_dec == corr_dec:
+                is_correct = True
+            elif math.isclose(cand_float, corr_float, rel_tol=1e-5, abs_tol=1e-4):
+                is_correct = True
+
+    # 2. Exact string match (e.g. "4123" for sentence order / jumbles)
+    if not is_correct:
+        corr_str = str(corr).strip()
+        if cand_str.lower() == corr_str.lower():
+            is_correct = True
+
+    # Zero negative marking for TITA
+    if is_correct:
+        return True, question.marks, Decimal("0.00")
+    else:
+        return False, Decimal("0.00"), Decimal("0.00")
+
+
 def evaluate_question_response(question, response_data, status=None):
     """
     Dispatches evaluation to question type specific logic.
@@ -216,6 +256,8 @@ def evaluate_question_response(question, response_data, status=None):
         return evaluate_msq(question, response_data)
     elif q_type == QuestionType.NAT:
         return evaluate_nat(question, response_data)
+    elif q_type == QuestionType.TITA:
+        return evaluate_tita(question, response_data)
     return None, Decimal("0.00"), Decimal("0.00")
 
 
